@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-23-pm",
+  "date": "2026-12-23",
+  "session": "PM",
+  "price": 56.87,
+  "change_pct": -3.9,
+  "full": true
+ },
+ {
+  "id": "2026-12-23-am",
+  "date": "2026-12-23",
+  "session": "AM",
+  "price": 56.87,
+  "change_pct": -3.9,
+  "full": true
+ },
+ {
+  "id": "2026-12-22-pm",
+  "date": "2026-12-22",
+  "session": "PM",
+  "price": 59.2,
+  "change_pct": 0.7,
+  "full": true
+ },
+ {
+  "id": "2026-12-22-am",
+  "date": "2026-12-22",
+  "session": "AM",
+  "price": 59.2,
+  "change_pct": 0.7,
+  "full": true
+ },
+ {
+  "id": "2026-12-21-pm",
+  "date": "2026-12-21",
+  "session": "PM",
+  "price": 58.8,
+  "change_pct": 0.4,
+  "full": true
+ },
+ {
+  "id": "2026-12-21-am",
+  "date": "2026-12-21",
+  "session": "AM",
+  "price": 58.8,
+  "change_pct": 0.4,
+  "full": true
+ },
+ {
+  "id": "2026-12-20-pm",
+  "date": "2026-12-20",
+  "session": "PM",
+  "price": 58.8,
+  "change_pct": 0.4,
+  "full": true
+ }
+]
