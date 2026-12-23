@@ -154,5 +154,156 @@
   ],
   "peers_note": "各公司最新一季（英伟达的季度截至10月25日）。毛利率尽量用公司公布的调整后数字（台积电为报告值）。",
   "peers_takeaway": "英特尔的增长和毛利率都低于这里的每个对手。AMD 的数据中心芯片销售额已超过英特尔，台积电的毛利率显示了领先代工厂的赚钱能力。"
+ },
+ "products": {
+  "checked": "23 Dec 2026",
+  "on_sale": [
+   {
+    "name": "Core Ultra Series 3 (Panther Lake)",
+    "kind": "Laptop chips",
+    "kind_zh": "笔记本处理器",
+    "what": "Intel's first chips built on its own 18A process. Launched at CES and now in laptops.",
+    "what_zh": "首款采用英特尔自家18A工艺的芯片。在CES发布，现已用于笔记本电脑。",
+    "date": "Launched Jan 2026",
+    "date_zh": "2026年1月发布",
+    "src": "Intel newsroom",
+    "url": "https://newsroom.intel.com/client-computing/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a"
+   },
+   {
+    "name": "Core Ultra 200S Plus (Arrow Lake Refresh)",
+    "kind": "Desktop chips",
+    "kind_zh": "台式机处理器",
+    "what": "Core Ultra 7 270K Plus ($299) and Core Ultra 5 250K Plus ($199). More cores and about 15% faster in games.",
+    "what_zh": "Core Ultra 7 270K Plus（299美元）和 Core Ultra 5 250K Plus（199美元）。核心更多，游戏性能约提升15%。",
+    "date": "On sale since 26 Mar 2026",
+    "date_zh": "2026年3月26日开售",
+    "src": "Thurrott",
+    "url": "https://www.thurrott.com/hardware/333634/intel-announces-core-ultra-200s-plus-desktop-processors"
+   },
+   {
+    "name": "Wildcat Lake",
+    "kind": "Low-cost laptop chips",
+    "kind_zh": "低价笔记本处理器",
+    "what": "A cheaper 18A chip. Units rose 70% in Q3 and Intel says supply is sold out.",
+    "what_zh": "更便宜的18A芯片。第三季出货量环比增长70%，英特尔表示供应已售罄。",
+    "date": "Shipping",
+    "date_zh": "出货中",
+    "src": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/11/02/news-intel-cuts-intel-3-18a-costs-by-15-40-since-1q-confirms-nova-lake-to-use-18a-p/"
+   },
+   {
+    "name": "Xeon 6+ (Clearwater Forest)",
+    "kind": "Server chips",
+    "kind_zh": "服务器处理器",
+    "what": "Intel's first 18A server chip. Already shipping for revenue, with big demand expected in 2027.",
+    "what_zh": "英特尔首款18A服务器芯片。已开始出货创收，预计2027年需求旺盛。",
+    "date": "Introduced 3 Mar 2026",
+    "date_zh": "2026年3月3日推出",
+    "src": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/11/02/news-intel-cuts-intel-3-18a-costs-by-15-40-since-1q-confirms-nova-lake-to-use-18a-p/"
+   },
+   {
+    "name": "Xeon 6 (Granite Rapids, Sierra Forest)",
+    "kind": "Server chips",
+    "kind_zh": "服务器处理器",
+    "what": "The main data center CPUs behind DCAI's $7.3B quarter.",
+    "what_zh": "支撑DCAI单季73亿美元营收的主力数据中心处理器。",
+    "date": "Since 2024",
+    "date_zh": "2024年起",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-chip-roadmap-2026-2028"
+   },
+   {
+    "name": "Gaudi 3",
+    "kind": "AI accelerator",
+    "kind_zh": "AI加速器",
+    "what": "Available through cloud partners, but it has won little market share.",
+    "what_zh": "可通过云合作伙伴使用，但市场份额很小。",
+    "date": "Since late 2024",
+    "date_zh": "2024年底起",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-chip-roadmap-2026-2028"
+   }
+  ],
+  "coming": [
+   {
+    "name": "GPU D-series D270 (Crescent Island)",
+    "kind": "Data center AI GPU",
+    "kind_zh": "数据中心AI GPU",
+    "status": "Sampling",
+    "status_zh": "送样中",
+    "what": "An AI inference GPU. Customer sampling started Oct 2026. Intel calls early feedback encouraging but has given no volume date.",
+    "what_zh": "AI推理GPU。2026年10月开始向客户送样。英特尔称早期反馈令人鼓舞，但未公布量产日期。",
+    "date": "Sampling since Oct 2026",
+    "date_zh": "2026年10月起送样",
+    "src": "Tech Insider",
+    "url": "https://tech-insider.org/intel-crescent-island-ai-gpu-delay-2026/"
+   },
+   {
+    "name": "CES 2027 keynote",
+    "kind": "Event",
+    "kind_zh": "发布会",
+    "status": "Confirmed",
+    "status_zh": "已确认",
+    "what": "Intel's flagship CES event. The invite names no product, but Nova Lake is widely expected. Livestream at Intel.com/CES.",
+    "what_zh": "英特尔CES旗舰发布会。邀请函未点名产品，但外界普遍预期会发布 Nova Lake。可在 Intel.com/CES 观看直播。",
+    "date": "6 Jan 2027, 7:00 AM MYT",
+    "date_zh": "2027年1月6日 早上7:00（马来西亚时间）",
+    "src": "Hardware Busters",
+    "url": "https://hwbusters.com/news/intel-ces-2027-keynote-january-5-schedule/"
+   },
+   {
+    "name": "Core Ultra Series 4 (Nova Lake)",
+    "kind": "Desktop and laptop chips",
+    "kind_zh": "台式机和笔记本处理器",
+    "status": "Expected",
+    "status_zh": "预计",
+    "what": "First product on 18A-P. CEO Lip-Bu Tan says it is ahead of schedule, with details expected at CES. Needs a new socket.",
+    "what_zh": "首款采用18A-P的产品。CEO陈立武称进度超前，预计在CES公布细节。需要新插槽。",
+    "date": "Details expected Jan 2027",
+    "date_zh": "预计2027年1月公布细节",
+    "src": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/11/02/news-intel-cuts-intel-3-18a-costs-by-15-40-since-1q-confirms-nova-lake-to-use-18a-p/"
+   },
+   {
+    "name": "Xeon 7 (Diamond Rapids)",
+    "kind": "Server chips",
+    "kind_zh": "服务器处理器",
+    "status": "Announced",
+    "status_zh": "已公布",
+    "what": "Next big server chip on 18A-P. Some reports point to mid-2027.",
+    "what_zh": "下一代主力服务器芯片，采用18A-P。部分报道指向2027年年中。",
+    "date": "2027",
+    "date_zh": "2027年",
+    "src": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/11/02/news-intel-cuts-intel-3-18a-costs-by-15-40-since-1q-confirms-nova-lake-to-use-18a-p/"
+   },
+   {
+    "name": "Jaguar Shores",
+    "kind": "Rack-scale AI system",
+    "kind_zh": "机柜级AI系统",
+    "status": "Announced",
+    "status_zh": "已公布",
+    "what": "Intel's next big AI accelerator after Falcon Shores was dropped. Few details so far.",
+    "what_zh": "Falcon Shores 取消后英特尔的下一代AI加速器，目前细节很少。",
+    "date": "Not before 2027",
+    "date_zh": "不早于2027年",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-chip-roadmap-2026-2028"
+   },
+   {
+    "name": "Coral Rapids",
+    "kind": "Server chips",
+    "kind_zh": "服务器处理器",
+    "status": "Planned",
+    "status_zh": "规划中",
+    "what": "Diamond Rapids' successor, expected to be built on Intel 14A.",
+    "what_zh": "Diamond Rapids 的继任者，预计采用 Intel 14A 工艺。",
+    "date": "2028",
+    "date_zh": "2028年",
+    "src": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/11/02/news-intel-cuts-intel-3-18a-costs-by-15-40-since-1q-confirms-nova-lake-to-use-18a-p/"
+   }
+  ]
  }
 }
