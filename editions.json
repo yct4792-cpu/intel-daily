@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-24-am",
+  "date": "2026-12-24",
+  "session": "AM",
+  "price": 58.0,
+  "change_pct": 2.0,
+  "full": true
+ },
+ {
   "id": "2026-12-23-pm",
   "date": "2026-12-23",
   "session": "PM",
