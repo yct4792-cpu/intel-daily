@@ -91,7 +91,61 @@
    "Hold": 6,
    "Sell": 1
   },
-  "note": "Targets from MarketScreener (63 analysts); rating counts as of 1 Dec (24/7 Wall St.). Most recent moves were target cuts: KeyBanc $880 (from $905), Wells Fargo $900 (from $995), JPMorgan $775 (from $940), Morgan Stanley $720 (from $820); Scotiabank upgraded to Sector Outperform ($750)."
+  "note": "Targets from MarketScreener (63 analysts); rating counts as of 1 Dec (24/7 Wall St.). Most recent moves were target cuts: KeyBanc $880 (from $905), Wells Fargo $900 (from $995), JPMorgan $775 (from $940), Morgan Stanley $720 (from $820); Scotiabank upgraded to Sector Outperform ($750).",
+  "calls": [
+   {
+    "firm": "Wells Fargo",
+    "analyst": "Ken Gawrelski",
+    "rating": "Overweight",
+    "target": 900.0,
+    "change": "Cut to $900 from $995",
+    "date": "14 Dec 2026",
+    "why": [
+     "New AI features in messaging, ad tools and consumer apps should lift growth",
+     "A new focus on costs should help earnings keep compounding"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/could-meta-actually-climb-37-or-is-wells-fargo-totally-wrong"
+   },
+   {
+    "firm": "Scotiabank",
+    "analyst": "Nat Schindler",
+    "rating": "Sector Outperform",
+    "target": 750.0,
+    "change": "Upgraded from Sector Perform, raised to $750 from $650",
+    "date": "1 Dec 2026",
+    "why": [
+     "Meta has the fastest growing core ad business among large internet firms",
+     "The share price counts the cost of the AI build out but gives little credit for what it may earn",
+     "Still has some worries about AI spending, but the risk and reward now look better"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/scotiabank-just-upgraded-meta-and-raised-its-target-to-750-heres-what-changed"
+   },
+   {
+    "firm": "JPMorgan",
+    "analyst": "Doug Anmuth",
+    "rating": "Overweight",
+    "target": 775.0,
+    "change": "Cut to $775 from $940",
+    "date": "24 Nov 2026",
+    "why": [
+     "Expects 2027 capital spending of about $255B, far above this year",
+     "Lowered 2027 and 2028 earnings estimates by 8% to 9% for higher costs",
+     "Sees heavy 2027 spending as the main weight on the stock, yet calls the lower price a good chance to buy"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/could-meta-actually-climb-30-or-is-j-p-morgan-totally-wrong"
+   }
+  ],
+  "my_view": {
+   "text": "At about $732, Meta sits close to the lower targets from Scotiabank ($750) and JPMorgan ($775), while Wells Fargo still sees $900. The clear trend since November is target cuts driven by much bigger 2027 spending plans, so the cuts from JPMorgan and Wells Fargo matter most. The average near $841 still includes older, higher targets set before those cuts and looks somewhat stale.",
+   "points": [
+    "What could push targets up: strong ad growth in the next results, Muse and other AI products gaining users and money, or spending plans that come in lower than feared.",
+    "What could push them down: 2027 capital spending rising further, softer ad demand, or new financing needs for data centres.",
+    "What to expect meanwhile: more firms may trim targets toward the high $700s while keeping Buy ratings, until the January results and 2027 spending guidance."
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported late Oct 2026)",
  "fundamentals": [
@@ -324,6 +378,48 @@
     "2027年春季",
     "Meta VR眼镜上市"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "富国银行",
+    "rating": "增持",
+    "change": "从995美元下调至900美元",
+    "date": "2026年12月14日",
+    "why": [
+     "消息、广告工具和消费类应用中的新AI功能有望带动增长",
+     "新一轮控制成本有助于盈利持续增长"
+    ]
+   },
+   {
+    "firm": "丰业银行",
+    "rating": "行业跑赢",
+    "change": "由行业持平上调评级，目标价从650美元上调至750美元",
+    "date": "2026年12月1日",
+    "why": [
+     "Meta核心广告业务增速在大型互联网公司中最快",
+     "股价已计入AI建设成本，但几乎没有计入其潜在收益",
+     "仍对AI支出有些担忧，但风险回报已改善"
+    ]
+   },
+   {
+    "firm": "摩根大通",
+    "rating": "增持",
+    "change": "从940美元下调至775美元",
+    "date": "2026年11月24日",
+    "why": [
+     "预计2027年资本开支约2550亿美元，远高于今年",
+     "因成本上升将2027和2028年盈利预测下调8%至9%",
+     "认为2027年的高额支出是股价主要压力，但股价回落提供了买入机会"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "Meta股价约732美元，接近丰业银行（750美元）和摩根大通（775美元）的较低目标价，而富国银行仍看900美元。自11月以来的明显趋势是因2027年支出计划大增而下调目标价，所以摩根大通和富国银行的下调最值得关注。约841美元的平均目标价仍包含下调前设定的较高旧目标，显得有些滞后。",
+   "points": [
+    "可能推高目标价的因素：下次财报广告增长强劲、Muse等AI产品用户和收入增加，或支出计划低于担忧。",
+    "可能拉低目标价的因素：2027年资本开支进一步上升、广告需求转弱，或数据中心需要新的融资。",
+    "在此期间可预期：在1月财报和2027年支出指引公布前，更多机构可能把目标价下调到700多美元高位，同时维持买入评级。"
+   ]
+  }
  }
 }

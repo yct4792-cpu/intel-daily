@@ -91,7 +91,79 @@
    "Hold": 7,
    "Sell": 1
   },
-  "note": "Berenberg (Hold, $30) and Barclays (Equal Weight, $30) cut targets in late November. Consensus and counts are from 24/7 Wall St.; the $30-$93 target range is from Benzinga's 9-analyst set."
+  "note": "Berenberg (Hold, $30) and Barclays (Equal Weight, $30) cut targets in late November. Consensus and counts are from 24/7 Wall St.; the $30-$93 target range is from Benzinga's 9-analyst set.",
+  "calls": [
+   {
+    "firm": "Barclays",
+    "analyst": "Mathieu Robilliard",
+    "rating": "Equal Weight",
+    "target": 30.0,
+    "change": "Upgraded from Underweight, target cut to $30 from $60",
+    "date": "30 Nov 2026",
+    "why": [
+     "Lowered revenue and profit forecasts for 2027 to 2030",
+     "Launch delays and tougher competition weigh on the plan",
+     "Government work and Japan's low orbit satellite project may make up part of the gap",
+     "Still sees a role for AST in direct to phone service"
+    ],
+    "source": "The Motley Fool",
+    "url": "https://fool.com/investing/2026/11/30/why-ast-spacemobile-stock-just-popped"
+   },
+   {
+    "firm": "Berenberg",
+    "analyst": null,
+    "rating": "Hold",
+    "target": 30.0,
+    "change": "Downgraded from Buy, target cut to $30 from $92",
+    "date": "27 Nov 2026",
+    "why": [
+     "Launch delays push back when satellite revenue starts to grow",
+     "Now expects about 100 satellites by 2028 instead of 248, and positive free cash flow only in 2030",
+     "Much depends on Blue Origin's New Glenn rocket getting back to flying",
+     "Still likes the technology and the long term story"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/asts-stock-new-target-by-berenberg-shows-a-67-cut-analyst-says-satellite-launch-delays-hurt-revenue-ramp/cNbCHQXR9N6"
+   },
+   {
+    "firm": "B. Riley",
+    "analyst": "Mike Crawford",
+    "rating": "Buy",
+    "target": 48.0,
+    "change": "Upgraded from Neutral, target kept at $48",
+    "date": "19 Nov 2026",
+    "why": [
+     "Thinks the selloff already prices in rocket and launch delay risks",
+     "Third quarter revenue of $42 million rose about 187% from a year earlier",
+     "Full year 2026 revenue guidance of $150 to $200 million was kept"
+    ],
+    "source": "InsiderFinance",
+    "url": "https://www.insiderfinance.io/news/ast-spacemobile-upgraded-to-buy-by-b-riley-48-target"
+   },
+   {
+    "firm": "BofA Securities",
+    "analyst": null,
+    "rating": "Neutral",
+    "target": 45.0,
+    "change": "Target cut to $45 from $80",
+    "date": "10 Nov 2026",
+    "why": [
+     "Satellites are going up more slowly than hoped, so service starts later",
+     "Building its own rockets with Firefly engines adds execution risk",
+     "The goal of 45 satellites by mid 2027 could slip if rockets are not available"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/bof-a-cuts-asts-price-target-to-45-from-80-maintains-neutral-rating/cNGuKmHR97C"
+   }
+  ],
+  "my_view": {
+   "text": "All four recent calls cut targets or sat at the low end, landing between $30 and $48, which is close to the $32.83 price. The consensus near $53 still carries older, higher targets set before the launch delays, so it looks stale. The Berenberg and Barclays cuts to $30 are the freshest and matter most, though neither yet reflects the late December carrier win with AT&T, Verizon and T-Mobile.",
+   "points": [
+    "What could push targets up: a successful New Glenn return to flight, steady launches, and firm revenue terms from the big three carriers",
+    "What could push them down: more rocket failures or delays, extra share sales, and stronger competition from SpaceX direct to cell",
+    "What to expect meanwhile: big price swings around launch news, and a slow drift of old high targets down toward the newer $30 to $48 range"
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 9 Nov 2026)",
  "fundamentals": [
@@ -311,6 +383,62 @@
     "2027年中",
     "约45颗卫星及商业服务"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "巴克莱",
+    "rating": "持平",
+    "change": "从减持上调评级，目标价从60美元下调至30美元",
+    "date": "2026年11月30日",
+    "why": [
+     "下调2027至2030年的收入和利润预测",
+     "发射延误和竞争加剧拖累计划",
+     "政府业务和日本低轨卫星项目可弥补部分缺口",
+     "仍认为AST在卫星直连手机服务中有一席之地"
+    ]
+   },
+   {
+    "firm": "贝伦贝格",
+    "rating": "持有",
+    "change": "从买入下调评级，目标价从92美元下调至30美元",
+    "date": "2026年11月27日",
+    "why": [
+     "发射延误推迟了卫星收入的增长",
+     "现预计2028年约100颗卫星而非248颗，2030年才实现正自由现金流",
+     "很大程度取决于蓝色起源New Glenn火箭恢复发射",
+     "仍看好其技术和长期前景"
+    ]
+   },
+   {
+    "firm": "B. Riley",
+    "rating": "买入",
+    "change": "从中性上调评级，目标价维持48美元",
+    "date": "2026年11月19日",
+    "why": [
+     "认为此前的抛售已反映火箭和发射延误风险",
+     "第三季度收入4200万美元，同比增长约187%",
+     "维持2026年全年收入1.5亿至2亿美元的指引"
+    ]
+   },
+   {
+    "firm": "美银证券",
+    "rating": "中性",
+    "change": "目标价从80美元下调至45美元",
+    "date": "2026年11月10日",
+    "why": [
+     "卫星发射节奏慢于预期，商业服务推迟",
+     "借助Firefly发动机自建火箭增加执行风险",
+     "若火箭不到位，2027年年中45颗卫星的目标可能推迟"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "近期四家机构均下调目标价或处于低位，区间为30至48美元，接近当前32.83美元的股价。约53美元的一致目标价仍包含发射延误前设定的较高旧目标，显得过时。贝伦贝格和巴克莱下调至30美元是最新也最重要的观点，但两者尚未反映12月下旬与AT&T、Verizon和T-Mobile的合作消息。",
+   "points": [
+    "推高目标价的因素：New Glenn成功复飞、发射稳步推进、三大运营商给出明确收入条款",
+    "压低目标价的因素：更多火箭失败或延误、增发股票、SpaceX卫星直连竞争加剧",
+    "期间预期：股价随发射消息大幅波动，旧的高目标价逐步向30至48美元的新区间回落"
+   ]
+  }
  }
 }

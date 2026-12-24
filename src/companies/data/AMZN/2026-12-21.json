@@ -84,7 +84,76 @@
    "Hold": 3,
    "Sell": 0
   },
-  "note": "TD Cowen raised to $360 (from $340); RBC ($330) and Rosenblatt ($360) reiterated after re:Invent; Goldman keeps a $370 target. Counts are from Longbridge's 67-firm survey (4 with no rating)."
+  "note": "TD Cowen raised to $360 (from $340); RBC ($330) and Rosenblatt ($360) reiterated after re:Invent; Goldman keeps a $370 target. Counts are from Longbridge's 67-firm survey (4 with no rating).",
+  "calls": [
+   {
+    "firm": "Wells Fargo",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 360.0,
+    "change": "Raised to $360 from $326",
+    "date": "14 Dec 2026",
+    "why": [
+     "New AWS data center capacity should keep cloud growth speeding up",
+     "Advertising should help profit margins in the online store business"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/wells-fargo-raises-its-amazon-target-to-360-is-it-still-too-low"
+   },
+   {
+    "firm": "TD Cowen",
+    "analyst": "John Blackledge",
+    "rating": "Buy",
+    "target": 360.0,
+    "change": "Raised to $360 from $340",
+    "date": "7 Dec 2026",
+    "why": [
+     "Named Amazon its top large internet pick for 2027",
+     "Expects AWS sales growth to climb into the low 40% range in 2027",
+     "Sees overall margins widening thanks to AWS and advertising"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/td-cowen-names-amzn-stock-its-top-2027-mega-cap-internet-pick-here-s-what-the-analyst-expects/cN5WLtSR9Me"
+   },
+   {
+    "firm": "Deutsche Bank",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 325.0,
+    "change": "Reiterated at $325",
+    "date": "7 Dec 2026",
+    "why": [
+     "Better AWS growth outlook after the re:Invent conference",
+     "More Trainium3 chips and more NVIDIA GPU capacity coming online",
+     "Company budgets for AI keep rising"
+    ],
+    "source": "Journal Arta",
+    "url": "https://journalarta.com/en/2026/12/07/deutsche-bank-backs-amazon-with-325-target-after-aws-reinvent/"
+   },
+   {
+    "firm": "Rosenblatt",
+    "analyst": "Scott Devitt",
+    "rating": "Buy",
+    "target": 360.0,
+    "change": "Reiterated at $360",
+    "date": "2 Dec 2026",
+    "why": [
+     "Progress on Amazon's own Trainium chips was the biggest new update since earnings",
+     "Sees AWS operating margin nearing 40% by 2028 thanks to cheaper in house computing",
+     "Trainium should help offset higher memory costs"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/amzn-stock-rises-pre-market-rosenblatt-sees-aws-margins-nearing-40-by-2028-encouraged-by-trainium-progress/cN5TmQUR9pZ"
+   }
+  ],
+  "my_view": {
+   "text": "The recent calls cluster at $325 to $360, roughly 20% to 30% above the $272.83 price, and they all hinge on AWS growth speeding up in 2027. The consensus near $327 sits at the low end of these fresh targets, so it looks a little stale rather than too high. Wells Fargo and TD Cowen raising to $360 are the calls that matter most, since they moved up rather than just repeating.",
+   "points": [
+    "What could push targets up: AWS growth reaching the low 40s, Trainium chips lowering costs, and ads lifting store margins",
+    "What could push them down: heavy AI spending squeezing free cash flow, AWS capacity coming online late, or weaker shoppers",
+    "What to expect meanwhile: more targets drifting toward $360 ahead of fourth quarter results in early February"
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 29 Oct 2026)",
  "fundamentals": [
@@ -279,6 +348,59 @@
     "2027年下半年",
     "Trainium4 放量出货"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "富国银行",
+    "rating": "增持",
+    "change": "目标价从326美元上调至360美元",
+    "date": "2026年12月14日",
+    "why": [
+     "AWS新增数据中心产能将推动云业务加速增长",
+     "广告业务有助于提升网上商店业务的利润率"
+    ]
+   },
+   {
+    "firm": "TD Cowen",
+    "rating": "买入",
+    "change": "目标价从340美元上调至360美元",
+    "date": "2026年12月7日",
+    "why": [
+     "将亚马逊列为2027年首选大型互联网股",
+     "预计2027年AWS收入增速升至40%出头",
+     "AWS和广告业务将带动整体利润率扩大"
+    ]
+   },
+   {
+    "firm": "德意志银行",
+    "rating": "买入",
+    "change": "重申目标价325美元",
+    "date": "2026年12月7日",
+    "why": [
+     "re:Invent大会后AWS增长前景改善",
+     "更多Trainium3芯片和英伟达GPU产能上线",
+     "企业AI预算持续增加"
+    ]
+   },
+   {
+    "firm": "Rosenblatt",
+    "rating": "买入",
+    "change": "重申目标价360美元",
+    "date": "2026年12月2日",
+    "why": [
+     "自研Trainium芯片的进展是财报后最重要的新消息",
+     "自有算力成本优势下，预计2028年AWS营业利润率接近40%",
+     "Trainium有助于抵消内存成本上升"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "近期机构目标价集中在325至360美元，比272.83美元的股价高约20%至30%，核心都押注2027年AWS加速增长。约327美元的一致目标价处于这些新目标的低端，显得有些过时而非过高。富国银行和TD Cowen上调至360美元最重要，因为它们是上调而非简单重申。",
+   "points": [
+    "推高目标价的因素：AWS增速升至40%出头、Trainium芯片降低成本、广告提升零售利润率",
+    "压低目标价的因素：AI巨额投入挤压自由现金流、AWS产能上线延迟、消费疲软",
+    "期间预期：在2月初第四季度财报前，更多目标价向360美元靠拢"
+   ]
+  }
  }
 }

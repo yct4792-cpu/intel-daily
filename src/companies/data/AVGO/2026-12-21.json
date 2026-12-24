@@ -90,7 +90,90 @@
    "Hold": 6,
    "Sell": 0
   },
-  "note": "MarketBeat data (39 analysts; Buy includes Strong Buy). The average target slipped from $525.19 a month ago. Citi named Broadcom its top compute chip pick for 2027; Baird's target is $690."
+  "note": "MarketBeat data (39 analysts; Buy includes Strong Buy). The average target slipped from $525.19 a month ago. Citi named Broadcom its top compute chip pick for 2027; Baird's target is $690.",
+  "calls": [
+   {
+    "firm": "Citi",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 515.0,
+    "change": "Kept at $515, named top compute chip pick for 2027",
+    "date": "10 Dec 2026",
+    "why": [
+     "Expects Google to keep ordering more TPU chips and Ethernet gear through fiscal 2028",
+     "AI labs could make up more than half of sales by fiscal 2028",
+     "Sees little risk from China exposure"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf"
+   },
+   {
+    "firm": "JPMorgan",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 600.0,
+    "change": "Raised to $600 from $580",
+    "date": "10 Dec 2026",
+    "why": [
+     "Management's comments on its custom chip customers among top AI labs were the key point of the call",
+     "Keeps Broadcom as its top chip pick"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf"
+   },
+   {
+    "firm": "Jefferies",
+    "analyst": "Blayne Curtis",
+    "rating": "Buy",
+    "target": 500.0,
+    "change": "Cut to $500 from $550",
+    "date": "10 Dec 2026",
+    "why": [
+     "Demand for custom AI chips is speeding up",
+     "More chip content per customer plus Ethernet networking gains",
+     "Sees the balance of risk and reward getting better"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf"
+   },
+   {
+    "firm": "Wells Fargo",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 475.0,
+    "change": "Cut to $475 from $545",
+    "date": "10 Dec 2026",
+    "why": [
+     "Chip stocks in general now trade at lower valuations",
+     "Still expects strong business through fiscal 2028 with clearer visibility"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf"
+   },
+   {
+    "firm": "Baird",
+    "analyst": "Tristan Gerra",
+    "rating": "Outperform",
+    "target": 690.0,
+    "change": "Raised to $690 from $630",
+    "date": "10 Dec 2026",
+    "why": [
+     "AI chip revenue jumped 245% in the quarter",
+     "Lifted its fiscal 2027 AI revenue forecast to $125B from $115B",
+     "Expects Google to lead AI chips by units by late 2027, even if some work moves to MediaTek"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong"
+   }
+  ],
+  "my_view": {
+   "text": "At about $389, Broadcom trades well below all five recent targets, which range from $475 to $690. The split after earnings is telling: firms raised their views on the business, yet several cut targets because chip stocks overall got cheaper, so Wells Fargo's and Jefferies' cuts matter as much as Baird's raise. The average near $519 has slipped only a little, and the gap to the price is mostly about fear over export rules and chip valuations rather than doubts about AI demand.",
+   "points": [
+    "What could push targets up: more orders from Google and AI labs, faster AI revenue growth, or calm on China export rules.",
+    "What could push them down: tighter AI chip export limits, a customer moving work to a rival like MediaTek, or worry over Broadcom backing OpenAI's chip financing.",
+    "What to expect meanwhile: the stock may stay swingy on policy headlines, with targets mostly steady until the next results in March."
+   ]
+  }
  },
  "fundamentals_period": "Q4 FY2026 (reported 9 Dec 2026)",
  "fundamentals": [
@@ -293,6 +376,69 @@
     "2027年",
     "OpenAI 1.3吉瓦定制芯片部署"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "花旗",
+    "rating": "买入",
+    "change": "维持515美元，列为2027年算力芯片首选",
+    "date": "2026年12月10日",
+    "why": [
+     "预计谷歌在2028财年前会持续增加TPU芯片和以太网设备订单",
+     "到2028财年AI实验室客户可能占销售额一半以上",
+     "认为中国业务敞口风险较小"
+    ]
+   },
+   {
+    "firm": "摩根大通",
+    "rating": "增持",
+    "change": "从580美元上调至600美元",
+    "date": "2026年12月10日",
+    "why": [
+     "管理层对顶级AI实验室定制芯片客户的说明是电话会最大亮点",
+     "继续将博通列为芯片首选"
+    ]
+   },
+   {
+    "firm": "杰富瑞",
+    "rating": "买入",
+    "change": "从550美元下调至500美元",
+    "date": "2026年12月10日",
+    "why": [
+     "定制AI芯片需求正在加速",
+     "单个客户芯片含量提升，以太网网络业务也有机会",
+     "认为风险回报比越来越有吸引力"
+    ]
+   },
+   {
+    "firm": "富国银行",
+    "rating": "增持",
+    "change": "从545美元下调至475美元",
+    "date": "2026年12月10日",
+    "why": [
+     "芯片股整体估值倍数下降",
+     "仍预计到2028财年业务强劲，能见度在改善"
+    ]
+   },
+   {
+    "firm": "贝雅",
+    "rating": "跑赢大盘",
+    "change": "从630美元上调至690美元",
+    "date": "2026年12月10日",
+    "why": [
+     "本季度AI芯片收入增长245%",
+     "将2027财年AI收入预测从1150亿美元上调至1250亿美元",
+     "预计到2027年底谷歌按出货量领跑AI芯片，即使部分业务转向联发科"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "博通股价约389美元，明显低于近期五个目标价（475至690美元）。财报后的分歧很明显：各机构对业务看法上调，但因芯片股整体估值下降，有几家下调目标价，所以富国银行和杰富瑞的下调与贝雅的上调同样值得关注。约519美元的平均目标价只是小幅回落，股价与目标价的差距主要来自对出口限制和芯片估值的担忧，而不是对AI需求的怀疑。",
+   "points": [
+    "可能推高目标价的因素：谷歌和AI实验室订单增加、AI收入增长加快，或对华出口规则趋于平稳。",
+    "可能拉低目标价的因素：AI芯片出口限制收紧、客户把业务转给联发科等对手，或对博通为OpenAI芯片融资提供担保的担忧。",
+    "在此期间可预期：股价可能随政策消息大幅波动，目标价在3月下次财报前大多保持稳定。"
+   ]
+  }
  }
 }

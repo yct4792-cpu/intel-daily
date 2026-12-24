@@ -97,7 +97,86 @@
    "Sell": 0,
    "Strong Sell": 2
   },
-  "note": "Targets keep falling but ratings hold: Wells Fargo cut to $200 from $250 (17 Dec), BofA to $180 from $280 and Melius to $210 from $220 (15 Dec); UBS ($170) and Barclays ($210) kept Buy on 21 Dec. Data from S&P Global via StockAnalysis, 65 analysts."
+  "note": "Targets keep falling but ratings hold: Wells Fargo cut to $200 from $250 (17 Dec), BofA to $180 from $280 and Melius to $210 from $220 (15 Dec); UBS ($170) and Barclays ($210) kept Buy on 21 Dec. Data from S&P Global via StockAnalysis, 65 analysts.",
+  "calls": [
+   {
+    "firm": "UBS",
+    "analyst": "Timothy Arcuri",
+    "rating": "Buy",
+    "target": 170.0,
+    "change": "Kept at $170",
+    "date": "21 Dec 2026",
+    "why": [
+     "He is weighing a model where Nvidia owns compute and rents it out to smaller cloud firms",
+     "He thinks that could reach up to a fifth of group revenue",
+     "It could make funding easier for regional cloud providers and help Nvidia in Southeast Asia"
+    ],
+    "source": "Finanztrends",
+    "url": "https://www.finanztrends.de/news/nvidia-aktie-ubs-barclays-halten-an-kauf-fest/"
+   },
+   {
+    "firm": "Barclays",
+    "analyst": "Thomas O'Malley",
+    "rating": "Buy",
+    "target": 210.0,
+    "change": "Kept at $210",
+    "date": "21 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "Finanztrends",
+    "url": "https://www.finanztrends.de/news/nvidia-aktie-ubs-barclays-halten-an-kauf-fest/"
+   },
+   {
+    "firm": "Wells Fargo",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 200.0,
+    "change": "Cut to $200 from $250",
+    "date": "17 Dec 2026",
+    "why": [
+     "Ongoing probes into export control compliance and reporting",
+     "Paused shipments to some regions could hurt sales"
+    ],
+    "source": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-nvidia-targets-bofa-180-wells-200-ms-260-median-200/"
+   },
+   {
+    "firm": "Evercore ISI",
+    "analyst": null,
+    "rating": "In Line",
+    "target": 151.0,
+    "change": "Cut to $151 from $184",
+    "date": "14 Dec 2026",
+    "why": [
+     "It lowered its forecast for sales to neocloud companies"
+    ],
+    "source": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-nvidia-targets-bofa-180-wells-200-ms-260-median-200/"
+   },
+   {
+    "firm": "Bank of America",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 180.0,
+    "change": "Cut to $180 from $280",
+    "date": "14 Dec 2026",
+    "why": [
+     "Governance worries after the late quarterly filing flagged weak internal controls",
+     "A board probe and export control scrutiny over China weigh on the shares"
+    ],
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/bofa-cuts-nvidia-price-target-180/"
+   }
+  ],
+  "my_view": {
+   "text": "Almost every firm still rates Nvidia a Buy, but the newest targets have clustered around $150 to $210, well below the $231 consensus, so that average looks stale. The cuts are about governance, filings and export probes rather than demand, which is why ratings have held while targets fell. With the stock near $135, even the lowest recent target sits above the price.",
+   "points": [
+    "What could push targets up: a clean resolution of the filing and export probes, or proof that demand from cloud customers is holding up",
+    "What could push them down: new findings from the investigations, more paused shipments, or weaker spending by neocloud firms",
+    "What to expect meanwhile: more firms trimming targets toward $150 to $200 while keeping Buy ratings until the probes are settled"
+   ]
+  }
  },
  "fundamentals_period": "Q3 FY2027 (reported 17 Nov 2026)",
  "fundamentals": [
@@ -316,6 +395,65 @@
     "2027年2月24日（预计）",
     "2027财年第四季度业绩"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "瑞银",
+    "rating": "买入",
+    "change": "维持170美元",
+    "date": "2026年12月21日",
+    "why": [
+     "分析师在评估英伟达自建算力再出租给小型云服务商的模式",
+     "他认为这一模式最多可贡献集团约五分之一的收入",
+     "这可能让区域云服务商更易融资，并加强英伟达在东南亚的地位"
+    ]
+   },
+   {
+    "firm": "巴克莱",
+    "rating": "买入",
+    "change": "维持210美元",
+    "date": "2026年12月21日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   },
+   {
+    "firm": "富国银行",
+    "rating": "增持",
+    "change": "由250美元下调至200美元",
+    "date": "2026年12月17日",
+    "why": [
+     "出口管制合规与报告方面的调查仍在进行",
+     "部分地区暂停出货可能拖累销售"
+    ]
+   },
+   {
+    "firm": "Evercore ISI",
+    "rating": "与大盘持平",
+    "change": "由184美元下调至151美元",
+    "date": "2026年12月14日",
+    "why": [
+     "下调了对新兴云服务商（neocloud）销售的预测"
+    ]
+   },
+   {
+    "firm": "美国银行",
+    "rating": "买入",
+    "change": "由280美元下调至180美元",
+    "date": "2026年12月14日",
+    "why": [
+     "季度报告延迟并披露内控缺陷，引发治理担忧",
+     "董事会调查及对华出口管制审查压制股价"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "几乎所有机构仍给予英伟达买入评级，但最新目标价集中在150至210美元，明显低于231美元的共识均值，因此该均值显得过时。下调主要源于治理、财报延迟和出口调查，而非需求，因此评级未变而目标价下滑。股价约135美元，即使最低的新目标价也高于现价。",
+   "points": [
+    "可能推高目标价的因素：财报和出口调查顺利了结，或云客户需求持续稳健的证据",
+    "可能压低目标价的因素：调查出现新发现、更多出货暂停，或新兴云服务商削减支出",
+    "短期预期：更多机构可能把目标价下调至150至200美元区间，同时在调查结束前维持买入评级"
+   ]
+  }
  }
 }

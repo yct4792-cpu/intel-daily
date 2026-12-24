@@ -76,7 +76,62 @@
    "Hold": 18,
    "Sell": 2
   },
-  "note": "Consensus is Hold (MarketBeat, 33 analysts). Tigress raised to $285 (Buy) this week. In November Baird cut to $300, UBS to $180, Freedom Broker downgraded to Hold, and Barclays cut to $150."
+  "note": "Consensus is Hold (MarketBeat, 33 analysts). Tigress raised to $285 (Buy) this week. In November Baird cut to $300, UBS to $180, Freedom Broker downgraded to Hold, and Barclays cut to $150.",
+  "calls": [
+   {
+    "firm": "Baird",
+    "analyst": "Tristan Gerra",
+    "rating": "Outperform",
+    "target": 300.0,
+    "change": "Cut to $300 from $320",
+    "date": "18 Nov 2026",
+    "why": [
+     "Took a custom chip deal with ByteDance out of its model because of US export controls",
+     "Says the company's basic business has not changed",
+     "Expects the AI ramp to come from US cloud giants buying data center chips"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/could-qualcomm-actually-climb-85-or-is-baird-totally-wrong"
+   },
+   {
+    "firm": "Rosenblatt Securities",
+    "analyst": "Sajal Dogra",
+    "rating": "Buy",
+    "target": 205.0,
+    "change": "Cut to $205 from $235",
+    "date": "5 Nov 2026",
+    "why": [
+     "Revenue beat but gross margin fell more than expected",
+     "Cost pressure and a weak handset market led to lower profit estimates for 2027 and 2028",
+     "Sees the data center outlook as solid because it is based on customer forecasts"
+    ],
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/node/62942989"
+   },
+   {
+    "firm": "JPMorgan",
+    "analyst": "Joseph Cardoso",
+    "rating": "Neutral",
+    "target": 200.0,
+    "change": "Cut to $200 from $215",
+    "date": "5 Nov 2026",
+    "why": [
+     "Data center business ended the year running ahead of expectations",
+     "Margin pressure and the risk of a deeper handset slowdown weigh on the view",
+     "Supply, not demand, limits how far data center sales can beat targets"
+    ],
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/node/62942989"
+   }
+  ],
+  "my_view": {
+   "text": "At about $165 the stock trades below the roughly $196 average, but the street is split, with Hold the most common rating. The November cuts after results matter most, and most of them landed in the $150 to $205 range, while a few bulls like Baird and Tigress sit near $300 and pull the average up. Without those outliers the typical target is only modestly above the price.",
+   "points": [
+    "What could push targets up: data center chip wins with US cloud companies and handset demand in China recovering",
+    "What could push them down: higher memory costs hurting phone sales, the Apple modem business fading and export limits on Chinese deals",
+    "What to expect meanwhile: few changes until the early February results, where margins and data center progress will drive the next round"
+   ]
+  }
  },
  "fundamentals_period": "Q4 FY2026 (reported 4 Nov 2026)",
  "fundamentals": [
@@ -255,6 +310,49 @@
     "2027年2月3日",
     "2027财年第一季度财报（预计日期）"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "贝雅",
+    "rating": "跑赢大盘",
+    "change": "由320美元下调至300美元",
+    "date": "2026年11月18日",
+    "why": [
+     "因美国出口管制，将与字节跳动的定制芯片合作从模型中移除",
+     "认为公司基本面没有改变",
+     "预计AI增长将来自美国云巨头采购数据中心芯片"
+    ]
+   },
+   {
+    "firm": "罗森布拉特证券",
+    "rating": "买入",
+    "change": "由235美元下调至205美元",
+    "date": "2026年11月5日",
+    "why": [
+     "营收超预期，但毛利率降幅大于预期",
+     "成本压力和手机市场疲弱导致2027和2028年盈利预测下调",
+     "认为数据中心前景稳健，因为基于客户预测"
+    ]
+   },
+   {
+    "firm": "摩根大通",
+    "rating": "中性",
+    "change": "由215美元下调至200美元",
+    "date": "2026年11月5日",
+    "why": [
+     "数据中心业务年末表现好于预期",
+     "利润率压力和手机市场可能进一步放缓拖累看法",
+     "制约数据中心销售超预期的是供应而非需求"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "股价约165美元，低于约196美元的平均目标价，但华尔街看法分歧，最常见的评级是持有。11月财报后的下调最重要，大多落在150至205美元之间，而贝雅和Tigress等少数看多机构的目标价接近300美元，拉高了平均值。去掉这些极端值，典型目标价只比股价略高。",
+   "points": [
+    "可能推高目标价的因素：赢得美国云公司的数据中心芯片订单，中国手机需求回暖",
+    "可能压低目标价的因素：存储成本上升打击手机销量、苹果基带业务流失、中国合作受出口限制",
+    "这段时间的预期：2月初财报前变动不多，届时利润率和数据中心进展将决定下一轮调整"
+   ]
+  }
  }
 }

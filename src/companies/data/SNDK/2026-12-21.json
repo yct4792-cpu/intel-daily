@@ -74,7 +74,73 @@
    "Buy": 21,
    "Hold": 4
   },
-  "note": "MarketBeat's average target is far above the price, but many targets are stale. Recent cuts: Wells Fargo to $100 (17 Dec), Cantor Fitzgerald to $170 (16 Dec), Susquehanna to $275 (14 Dec), JPMorgan to $281 (8 Dec)."
+  "note": "MarketBeat's average target is far above the price, but many targets are stale. Recent cuts: Wells Fargo to $100 (17 Dec), Cantor Fitzgerald to $170 (16 Dec), Susquehanna to $275 (14 Dec), JPMorgan to $281 (8 Dec).",
+  "calls": [
+   {
+    "firm": "Wells Fargo",
+    "analyst": null,
+    "rating": "Equal Weight",
+    "target": 100.0,
+    "change": "Cut to $100 from $163",
+    "date": "17 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/wells-fargo-just-cut-its-sandisk-target-from-163-to-100"
+   },
+   {
+    "firm": "Cantor Fitzgerald",
+    "analyst": "C.J. Muse",
+    "rating": "Overweight",
+    "target": 170.0,
+    "change": "Cut to $170 from $200",
+    "date": "16 Dec 2026",
+    "why": [
+     "Sees the chip selloff as a pause in the middle of the cycle, not the end of the AI build out",
+     "Expects AI infrastructure spending through 2028 and 2029 to support a rebound"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/even-after-a-cut-cantor-fitzgeralds-170-target-says-sandisks-selloff-went-too-far"
+   },
+   {
+    "firm": "Susquehanna",
+    "analyst": "Mehdi Hosseini",
+    "rating": "Positive",
+    "target": 275.0,
+    "change": "Cut to $275 from $340",
+    "date": "14 Dec 2026",
+    "why": [
+     "Thinks most of the bad news is already in memory stock prices",
+     "Memory stocks trade cheaply against their book value and hold a lot of net cash",
+     "Updated memory and server estimates after a trip to Asia"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/susquehanna-cut-its-sandisk-target-to-275-it-still-sees-221-upside"
+   },
+   {
+    "firm": "JPMorgan",
+    "analyst": "Harlan Sur",
+    "rating": "Overweight",
+    "target": 281.0,
+    "change": "Kept at $281, the split adjusted version of its $2,250 target",
+    "date": "8 Dec 2026",
+    "why": [
+     "Multiyear supply deals with customers give better visibility on prices and demand",
+     "Rating and target held after the October results and the November 8 for 1 split"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how"
+   }
+  ],
+  "my_view": {
+   "text": "At about $86 the stock is far below most targets, and the roughly $241 average is stale because it still holds many pre selloff numbers. The December cuts matter most, and they are getting steeper: from $281 and $275 down to $170 and then Wells Fargo at $100, which is close to the price. The spread from $100 to $281 shows how unsure analysts are about how long NAND prices stay high.",
+   "points": [
+    "What could push targets up: NAND prices holding into 2027, more long term supply deals and strong AI storage demand",
+    "What could push them down: NAND prices peaking sooner than hoped, Micron adding capacity and weak PC and phone demand",
+    "What to expect meanwhile: more cuts are likely as older targets catch up with the price, with views split until the next results"
+   ]
+  }
  },
  "fundamentals_period": "Q1 FY2027 (reported 29 Oct 2026)",
  "fundamentals": [
@@ -257,6 +323,56 @@
     "2027年",
     "首批HBF样品"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "富国银行",
+    "rating": "持平",
+    "change": "由163美元下调至100美元",
+    "date": "2026年12月17日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   },
+   {
+    "firm": "康托·菲茨杰拉德",
+    "rating": "增持",
+    "change": "由200美元下调至170美元",
+    "date": "2026年12月16日",
+    "why": [
+     "认为芯片股下跌只是周期中段的调整，而不是AI建设的终结",
+     "预计2028和2029年的AI基础设施开支将支撑反弹"
+    ]
+   },
+   {
+    "firm": "萨斯奎汉纳",
+    "rating": "正面",
+    "change": "由340美元下调至275美元",
+    "date": "2026年12月14日",
+    "why": [
+     "认为大部分利空已反映在存储股价格中",
+     "存储股相对账面价值很便宜，并持有大量净现金",
+     "亚洲行后更新了存储和服务器预测"
+    ]
+   },
+   {
+    "firm": "摩根大通",
+    "rating": "增持",
+    "change": "维持281美元（即拆股前2,250美元目标价）",
+    "date": "2026年12月8日",
+    "why": [
+     "与客户签订的多年供货协议让价格和需求更可预见",
+     "10月财报和11月1拆8后维持评级和目标价"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "股价约86美元，远低于大部分目标价，约241美元的平均目标价已过时，因为其中仍有许多暴跌前的数字。12月的下调最重要，而且幅度越来越大：从281和275美元降到170美元，再到富国银行的100美元，已接近股价。100到281美元的差距显示分析师对NAND高价能维持多久很不确定。",
+   "points": [
+    "可能推高目标价的因素：NAND价格维持到2027年、更多长期供货协议、强劲的AI存储需求",
+    "可能压低目标价的因素：NAND价格比预期更早见顶、美光扩产、PC和手机需求疲弱",
+    "这段时间的预期：旧目标价向股价靠拢，可能还会有更多下调，下次财报前看法仍会分歧"
+   ]
+  }
  }
 }

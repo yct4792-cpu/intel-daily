@@ -86,7 +86,76 @@
    "Sell": 2,
    "Strong Sell": 1
   },
-  "note": "Split view (47 analysts, S&P Global via StockAnalysis, 16 Dec). Goldman ($360) and HSBC ($359) kept Hold on 16 Dec and Morgan Stanley reiterated $440; Seaport (to $483) and Piper Sandler (to $490) raised targets."
+  "note": "Split view (47 analysts, S&P Global via StockAnalysis, 16 Dec). Goldman ($360) and HSBC ($359) kept Hold on 16 Dec and Morgan Stanley reiterated $440; Seaport (to $483) and Piper Sandler (to $490) raised targets.",
+  "calls": [
+   {
+    "firm": "Seaport Global",
+    "analyst": "Ron Jewsikow",
+    "rating": "Buy",
+    "target": 483.0,
+    "change": "Raised to $483 from $475",
+    "date": "18 Dec 2026",
+    "why": [
+     "Sees the robotaxi push as a very large long term opportunity",
+     "Expects $2 billion to $4 billion of recurring robotaxi revenue by end of 2027",
+     "Thinks Tesla can take riders from Waymo and Uber"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/tesla-rises-3-as-seaport-lifts-target-to-483-sees-legitimate-multitrillion-dollar-opportunity"
+   },
+   {
+    "firm": "Baird",
+    "analyst": "Ben Kallo",
+    "rating": "Neutral",
+    "target": 375.0,
+    "change": "Downgraded from Outperform; cut to $375 from $475",
+    "date": "7 Dec 2026",
+    "why": [
+     "Tesla ended its merger talks with SpaceX",
+     "The merger had been the main story for the stock in recent months",
+     "Baird prefers to wait on the sidelines until things settle"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/is-baird-wrong-to-give-up-on-tesla-wall-street-still-sees-423"
+   },
+   {
+    "firm": "Goldman Sachs",
+    "analyst": null,
+    "rating": "Neutral",
+    "target": 360.0,
+    "change": "Kept at $360",
+    "date": "7 Dec 2026",
+    "why": [
+     "The shares were already close to its target",
+     "Sees good momentum in cars, self driving and energy, but weakness in China",
+     "With the SpaceX deal off, focus returns to Tesla's own results"
+    ],
+    "source": "TechFlow",
+    "url": "https://techflowpost.com/en-US/article/36066/goldman-tesla-spacex-merger-end-neutral-tp-360"
+   },
+   {
+    "firm": "JPMorgan",
+    "analyst": "Rajat Gupta",
+    "rating": "Neutral",
+    "target": 380.0,
+    "change": "Cut to $380 from $430",
+    "date": "7 Dec 2026",
+    "why": [
+     "Mixed quarterly results raised doubts about delivery trends",
+     "Profit margins are a concern"
+    ],
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/jpmorgan-cuts-tesla-price-target-380/"
+   }
+  ],
+  "my_view": {
+   "text": "Tesla's recent calls are split: three big firms sit at Neutral with targets from $360 to $380, below the roughly $392 price, while Seaport is the bull at $483. The $407 consensus sits between the two camps and is a fair summary of the split. Most of the moves came on 7 Dec when the SpaceX merger talks ended, so robotaxi progress is now the main swing factor.",
+   "points": [
+    "What could push targets up: real robotaxi revenue showing up in 2027, strong fourth quarter deliveries, or progress on unsupervised self driving",
+    "What could push them down: weaker margins, soft demand in China, or heavy spending without clear payback",
+    "What to expect meanwhile: views stay divided, with targets likely to move around delivery numbers and robotaxi news"
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 21 Oct 2026)",
  "fundamentals": [
@@ -317,6 +386,59 @@
     "2027年第二季度",
     "无人监督FSD目标"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "Seaport Global",
+    "rating": "买入",
+    "change": "由475美元上调至483美元",
+    "date": "2026年12月18日",
+    "why": [
+     "认为自动驾驶出租车业务是巨大的长期机会",
+     "预计到2027年底自动驾驶出租车年化经常性收入达20亿至40亿美元",
+     "认为特斯拉可以从Waymo和Uber手中抢到乘客"
+    ]
+   },
+   {
+    "firm": "Baird",
+    "rating": "中性",
+    "change": "由跑赢大盘下调评级；目标价由475美元降至375美元",
+    "date": "2026年12月7日",
+    "why": [
+     "特斯拉终止了与SpaceX的合并谈判",
+     "合并一直是近几个月股价的主要焦点",
+     "Baird选择观望，等待局势明朗"
+    ]
+   },
+   {
+    "firm": "高盛",
+    "rating": "中性",
+    "change": "维持360美元",
+    "date": "2026年12月7日",
+    "why": [
+     "股价已接近其目标价",
+     "看好汽车、自动驾驶和能源业务势头，但中国市场偏弱",
+     "合并告吹后，关注点回到特斯拉自身业绩"
+    ]
+   },
+   {
+    "firm": "摩根大通",
+    "rating": "中性",
+    "change": "由430美元下调至380美元",
+    "date": "2026年12月7日",
+    "why": [
+     "季度业绩喜忧参半，引发对交付趋势的疑问",
+     "利润率令人担忧"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "特斯拉近期观点分化：三家大行给予中性评级，目标价在360至380美元，低于约392美元的现价；Seaport则以483美元目标价唱多。407美元的共识均值介于两派之间，基本反映了这种分歧。多数调整发生在12月7日与SpaceX合并谈判终止时，如今自动驾驶出租车进展成为关键变量。",
+   "points": [
+    "可能推高目标价的因素：2027年自动驾驶出租车收入真正落地、第四季度交付强劲，或无人监督自动驾驶取得进展",
+    "可能压低目标价的因素：利润率走弱、中国需求疲软，或高额支出缺乏明确回报",
+    "短期预期：观点仍将分歧，目标价可能随交付数据和自动驾驶出租车消息而波动"
+   ]
+  }
  }
 }

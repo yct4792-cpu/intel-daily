@@ -90,7 +90,91 @@
    "Hold": 4,
    "Sell": 0
   },
-  "note": "After results, KeyBanc ($300 to $165), Goldman Sachs ($206 to $184), Stifel ($200 to $160), DBS ($290 to $180) and Citizens JMP ($285 to $205) cut targets but kept Buy. Citi kept Buy at $270; Morgan Stanley Hold at $180; RBC Hold at $100 (TipRanks, 33 analysts)."
+  "note": "After results, KeyBanc ($300 to $165), Goldman Sachs ($206 to $184), Stifel ($200 to $160), DBS ($290 to $180) and Citizens JMP ($285 to $205) cut targets but kept Buy. Citi kept Buy at $270; Morgan Stanley Hold at $180; RBC Hold at $100 (TipRanks, 33 analysts).",
+  "calls": [
+   {
+    "firm": "Wells Fargo",
+    "analyst": "Michael Turrin",
+    "rating": "Overweight",
+    "target": 250.0,
+    "change": "Kept at $250",
+    "date": "15 Dec 2026",
+    "why": [
+     "The quarter again came in ahead of what was expected",
+     "Sales grew 38% to $22.1B",
+     "Adjusted earnings per share of $2.04 beat the company's own guidance range"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/oracle-has-lost-60-since-june-wells-fargo-still-sees-250"
+   },
+   {
+    "firm": "Citizens JMP",
+    "analyst": "Patrick Walravens",
+    "rating": "Outperform",
+    "target": 205.0,
+    "change": "Cut to $205 from $285",
+    "date": "15 Dec 2026",
+    "why": [
+     "Spending on data centers hit about $31B in the quarter",
+     "Free cash flow was deeply negative at about minus $24.4B",
+     "Contracted backlog slipped to $638B from $664B"
+    ],
+    "source": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-6-banks-cut-oracle-targets-after-earnings-median-falls-26/"
+   },
+   {
+    "firm": "Baird",
+    "analyst": "Rob Oliver",
+    "rating": "Outperform",
+    "target": 150.0,
+    "change": "Cut to $150 from $215",
+    "date": "15 Dec 2026",
+    "why": [
+     "Kept a positive rating while lowering the target",
+     "Said the outlook for free cash flow has become clearer"
+    ],
+    "source": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-6-banks-cut-oracle-targets-after-earnings-median-falls-26/"
+   },
+   {
+    "firm": "Stifel",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 160.0,
+    "change": "Cut to $160 from $200",
+    "date": "15 Dec 2026",
+    "why": [
+     "Management only repeated its fiscal 2027 sales goal of over $90B rather than raising it",
+     "Shares went nowhere in after hours trading on that news"
+    ],
+    "source": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-6-banks-cut-oracle-targets-after-earnings-median-falls-26/"
+   },
+   {
+    "firm": "Bank of America",
+    "analyst": "Tal Liani",
+    "rating": "Buy",
+    "target": 240.0,
+    "change": "Kept at $240",
+    "date": "7 Dec 2026",
+    "why": [
+     "Thinks the October Investor Day settled the funding question, so results now matter most",
+     "Cloud infrastructure growth is speeding up",
+     "Pressure on free cash flow should be close to its worst point",
+     "Core software business is gaining momentum"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/oracle-has-lost-62-since-its-june-high-bank-of-america-still-sees-240"
+   }
+  ],
+  "my_view": {
+   "text": "After the December results most firms kept positive ratings but cut targets, and the fresh post-results targets cluster between about $150 and $215, while a few holdouts like Wells Fargo and Bank of America stay near $240 to $250. The $207 average still leans on older, higher targets, so the newer cuts give a better picture. Even so, every call here sits well above the current price of about $118, which shows analysts see the cash burn as the main worry rather than demand.",
+   "points": [
+    "What could push targets up: cloud infrastructure growth staying above 100% and signs that spending on data centers is peaking so cash flow can improve",
+    "What could push them down: backlog falling further, more borrowing, or new worries about OpenAI as a big customer",
+    "What to expect meanwhile: targets will likely drift toward the lower post-results level until the next quarter shows how cash flow is trending"
+   ]
+  }
  },
  "fundamentals_period": "Q2 FY2027 (reported 14 Dec 2026)",
  "fundamentals": [
@@ -293,6 +377,70 @@
     "2027年5月17日",
     "新墨西哥数据中心天然气管道预计投用"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "富国银行",
+    "rating": "增持",
+    "change": "维持250美元",
+    "date": "2026年12月15日",
+    "why": [
+     "本季度业绩再次好于预期",
+     "营收增长38%至221亿美元",
+     "调整后每股收益2.04美元，高于公司自身指引区间"
+    ]
+   },
+   {
+    "firm": "Citizens JMP",
+    "rating": "跑赢大盘",
+    "change": "从285美元下调至205美元",
+    "date": "2026年12月15日",
+    "why": [
+     "本季度数据中心支出约310亿美元",
+     "自由现金流大幅为负，约负244亿美元",
+     "合同积压订单从6640亿美元降至6380亿美元"
+    ]
+   },
+   {
+    "firm": "贝雅（Baird）",
+    "rating": "跑赢大盘",
+    "change": "从215美元下调至150美元",
+    "date": "2026年12月15日",
+    "why": [
+     "下调目标价但维持正面评级",
+     "认为自由现金流前景已更加清晰"
+    ]
+   },
+   {
+    "firm": "Stifel",
+    "rating": "买入",
+    "change": "从200美元下调至160美元",
+    "date": "2026年12月15日",
+    "why": [
+     "管理层仅重申2027财年超过900亿美元的营收目标，未上调",
+     "盘后股价对此反应平淡"
+    ]
+   },
+   {
+    "firm": "美国银行",
+    "rating": "买入",
+    "change": "维持240美元",
+    "date": "2026年12月7日",
+    "why": [
+     "认为10月投资者日已解答融资疑问，接下来看执行",
+     "云基础设施增长正在加快",
+     "自由现金流压力应已接近最糟时点",
+     "核心软件业务势头增强"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "12月财报后，多数机构维持正面评级但下调目标价，财报后的新目标价集中在约150至215美元之间，富国银行和美国银行等少数机构仍维持在240至250美元附近。207美元的平均目标价仍受较早、较高目标价影响，新近的下调更能反映现状。即便如此，这里所有目标价都远高于约118美元的现价，说明分析师担心的主要是现金消耗，而非需求。",
+   "points": [
+    "可能推高目标价的因素：云基础设施增速维持在100%以上，且数据中心支出见顶、现金流有望改善",
+    "可能压低目标价的因素：积压订单进一步下降、举债增加，或对OpenAI这一大客户的新担忧",
+    "短期预期：在下一季度显示现金流走向之前，目标价可能逐步向财报后的较低水平靠拢"
+   ]
+  }
  }
 }

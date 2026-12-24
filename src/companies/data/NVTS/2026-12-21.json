@@ -75,7 +75,59 @@
    "Hold": 2,
    "Sell": 1
   },
-  "note": "In mid-December Susquehanna started at Hold ($7), Needham cut to $12 (Buy), Jefferies cut to $8 (Hold) and Rosenblatt kept Buy at $13. Morgan Stanley's last rating is Sell (TipRanks, 6 analysts)."
+  "note": "In mid-December Susquehanna started at Hold ($7), Needham cut to $12 (Buy), Jefferies cut to $8 (Hold) and Rosenblatt kept Buy at $13. Morgan Stanley's last rating is Sell (TipRanks, 6 analysts).",
+  "calls": [
+   {
+    "firm": "Rosenblatt Securities",
+    "analyst": "Kevin Cassidy",
+    "rating": "Buy",
+    "target": 13.0,
+    "change": "Kept at $13",
+    "date": "16 Dec 2026",
+    "why": [
+     "No fresh reasons were published for keeping the call",
+     "When it upgraded in November it pointed to the high power strategy reaching a turning point and strong orders versus shipments"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/navitas-semiconductor-stock-rosenblatt-13-price-target"
+   },
+   {
+    "firm": "Needham",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 12.0,
+    "change": "Cut to $12 from $15",
+    "date": "16 Dec 2026",
+    "why": [
+     "The cut follows lower valuations across the chip sector"
+    ],
+    "source": "Stock World",
+    "url": "https://www.stock-world.de/navitas-semiconductor-aktie-lubbock-wette/"
+   },
+   {
+    "firm": "Susquehanna",
+    "analyst": null,
+    "rating": "Neutral",
+    "target": 7.0,
+    "change": "Started coverage at Neutral with a $7 target",
+    "date": "16 Dec 2026",
+    "why": [
+     "Likes the company's range of advanced power chips",
+     "Thinks the market for them is still at an early stage",
+     "Sees the stock's valuation as high"
+    ],
+    "source": "Stock World",
+    "url": "https://www.stock-world.de/navitas-semiconductor-aktie-lubbock-wette/"
+   }
+  ],
+  "my_view": {
+   "text": "Only a handful of firms cover Navitas, and the three mid December calls range from Susquehanna's $7, right at the current price of about $7.15, to Rosenblatt's $13. Needham's cut shows even the bulls are trimming as chip valuations fall, so the roughly $11 average looks a bit high against the newest calls. The key debate is how fast the move into AI data center power actually turns into sales.",
+   "points": [
+    "What could push targets up: hitting the Q4 guide of about $16M and real orders tied to 800 volt AI data center power",
+    "What could push them down: slow adoption, more cash burn from the Texas foundry commitment, or new share sales",
+    "What to expect meanwhile: a small, volatile stock that tends to move with the wider chip sector until sales scale up"
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 3 Nov 2026)",
  "fundamentals": [
@@ -277,6 +329,46 @@
     "2028年第二季度",
     "最后一笔5000万美元X-FAB付款"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "Rosenblatt Securities",
+    "rating": "买入",
+    "change": "维持13美元",
+    "date": "2026年12月16日",
+    "why": [
+     "此次维持评级未公布新的理由",
+     "11月上调评级时指出高功率战略迎来拐点，且订单出货比强劲"
+    ]
+   },
+   {
+    "firm": "Needham",
+    "rating": "买入",
+    "change": "从15美元下调至12美元",
+    "date": "2026年12月16日",
+    "why": [
+     "下调源于芯片行业整体估值下降"
+    ]
+   },
+   {
+    "firm": "Susquehanna",
+    "rating": "中性",
+    "change": "首次覆盖，评级中性，目标价7美元",
+    "date": "2026年12月16日",
+    "why": [
+     "看好公司先进功率芯片的产品组合",
+     "认为其市场仍处于早期阶段",
+     "认为股票估值偏高"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "覆盖Navitas的机构很少，12月中旬的三项观点从Susquehanna的7美元（与约7.15美元的现价基本持平）到Rosenblatt的13美元不等。Needham的下调说明随着芯片估值下降，连看多者也在下调，因此约11美元的平均值相对最新观点略显偏高。核心争议在于转向AI数据中心电源能多快转化为实际销售。",
+   "points": [
+    "可能推高目标价的因素：实现约1600万美元的第四季度指引，以及与800伏AI数据中心电源相关的实际订单",
+    "可能压低目标价的因素：推广缓慢、德州代工承诺带来更多现金消耗，或新的股票增发",
+    "短期预期：作为小型高波动股票，在销售规模扩大之前往往随芯片板块整体波动"
+   ]
+  }
  }
 }

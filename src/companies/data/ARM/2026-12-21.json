@@ -81,7 +81,71 @@
    "Hold": 6,
    "Sell": 1
   },
-  "note": "MarketBeat consensus is Moderate Buy (25 analysts). BofA cut to $175 (Neutral) on 14 Dec; in early November UBS, JPMorgan, RBC, Piper Sandler and Barclays all trimmed targets after mixed results."
+  "note": "MarketBeat consensus is Moderate Buy (25 analysts). BofA cut to $175 (Neutral) on 14 Dec; in early November UBS, JPMorgan, RBC, Piper Sandler and Barclays all trimmed targets after mixed results.",
+  "calls": [
+   {
+    "firm": "Bank of America",
+    "analyst": null,
+    "rating": "Neutral",
+    "target": 175.0,
+    "change": "Cut to $175 from $230",
+    "date": "14 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "Defense World",
+    "url": "https://www.defenseworld.net/2026/12/15/arm-nasdaqarm-stock-price-target-lowered-at-bank-of-america.html"
+   },
+   {
+    "firm": "Barclays",
+    "analyst": "Thomas O'Malley",
+    "rating": "Overweight",
+    "target": 325.0,
+    "change": "Cut to $325 from $360",
+    "date": "5 Nov 2026",
+    "why": [
+     "Royalty growth missed guidance as higher memory prices hurt phone sales",
+     "Licensing revenue grew far faster than guided and should speed up further",
+     "Raised its estimate for Arm's own AI CPU sales based on management's added confidence"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/with-a-325-target-barclays-says-arm-holdings-selloff-went-too-far"
+   },
+   {
+    "firm": "Goldman Sachs",
+    "analyst": null,
+    "rating": "Sell",
+    "target": 160.0,
+    "change": "Reiterated Sell with a $160 target",
+    "date": "5 Nov 2026",
+    "why": [
+     "Royalty revenue came in weak as phone makers felt the squeeze from memory prices"
+    ],
+    "source": "The Motley Fool",
+    "url": "https://fool.com/investing/2026/11/05/why-arm-holdings-stock-is-crashing-today"
+   },
+   {
+    "firm": "Wells Fargo",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 255.0,
+    "change": "Cut to $255 from $280",
+    "date": "5 Nov 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "Defense World",
+    "url": "https://www.defenseworld.net/2026/12/15/arm-nasdaqarm-stock-price-target-lowered-at-bank-of-america.html"
+   }
+  ],
+  "my_view": {
+   "text": "At about $187 the stock sits well below the roughly $290 average, but that average leans on November targets and one very high outlier near $640, so it looks stale. The most recent call, BofA cutting to $175 on 14 Dec, is below the price and matters most, while the November targets from $160 to $325 show a wide split. Most firms still rate it a buy, but the recent direction of targets is down.",
+   "points": [
+    "What could push targets up: faster licensing growth, real sales of Arm's own AI chips and more data center share",
+    "What could push them down: weak phone royalties from high memory prices and doubts about how fast AI demand turns into revenue",
+    "What to expect meanwhile: more trims toward $200 to $250 are possible ahead of the early February results"
+   ]
+  }
  },
  "fundamentals_period": "Q2 FY2027 (reported early Nov 2026)",
  "fundamentals": [
@@ -257,6 +321,54 @@
     "2027年2月3日",
     "2027财年第三季度财报（预计），首次明确AGI CPU展望"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "美国银行",
+    "rating": "中性",
+    "change": "由230美元下调至175美元",
+    "date": "2026年12月14日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   },
+   {
+    "firm": "巴克莱",
+    "rating": "增持",
+    "change": "由360美元下调至325美元",
+    "date": "2026年11月5日",
+    "why": [
+     "存储涨价打击手机销量，专利费增长低于指引",
+     "授权收入增速远超指引，且应进一步加快",
+     "基于管理层信心增强，上调了Arm自研AI CPU的销售预测"
+    ]
+   },
+   {
+    "firm": "高盛",
+    "rating": "卖出",
+    "change": "重申卖出，目标价160美元",
+    "date": "2026年11月5日",
+    "why": [
+     "手机厂商受存储价格挤压，专利费收入疲弱"
+    ]
+   },
+   {
+    "firm": "富国银行",
+    "rating": "增持",
+    "change": "由280美元下调至255美元",
+    "date": "2026年11月5日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "股价约187美元，远低于约290美元的平均目标价，但这一平均值依赖11月的目标价和一个接近640美元的极端值，显得过时。最新一次评级是美银12月14日下调至175美元，低于股价，最值得关注；11月的目标价从160到325美元，分歧很大。多数机构仍给买入，但近期目标价方向向下。",
+   "points": [
+    "可能推高目标价的因素：授权收入加速增长、Arm自研AI芯片带来实际销售、数据中心份额提升",
+    "可能压低目标价的因素：存储高价导致手机专利费疲弱，以及对AI需求转化为收入速度的疑虑",
+    "这段时间的预期：2月初财报前，目标价可能继续向200至250美元下调"
+   ]
+  }
  }
 }

@@ -87,7 +87,74 @@
    "Hold": 7,
    "Sell": 3
   },
-  "note": "Cantor Fitzgerald raised its target to $104 (21 Dec); Oppenheimer ($150) and Citizens JMP ($180) kept Buy. MoffettNathanson cut to $71 (Hold), Northland to $179 (Buy), and Mizuho started at Hold, $50 (TipRanks, 31 analysts)."
+  "note": "Cantor Fitzgerald raised its target to $104 (21 Dec); Oppenheimer ($150) and Citizens JMP ($180) kept Buy. MoffettNathanson cut to $71 (Hold), Northland to $179 (Buy), and Mizuho started at Hold, $50 (TipRanks, 31 analysts).",
+  "calls": [
+   {
+    "firm": "Cantor Fitzgerald",
+    "analyst": null,
+    "rating": "Not stated",
+    "target": 104.0,
+    "change": "Raised to $104 from $96",
+    "date": "21 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-cantor-lifts-coreweave-to-104-cuts-nebius-and-12-peers/"
+   },
+   {
+    "firm": "Citizens JMP",
+    "analyst": "Greg Miller",
+    "rating": "Market Outperform",
+    "target": 180.0,
+    "change": "Kept at $180",
+    "date": "15 Dec 2026",
+    "why": [
+     "Demand for AI computing stays strong",
+     "Computing capacity is still in short supply",
+     "CoreWeave has been able to raise its prices this year"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/coreweave-stock-citizens-jmp-180-price-target"
+   },
+   {
+    "firm": "MoffettNathanson",
+    "analyst": null,
+    "rating": "Not stated",
+    "target": 71.0,
+    "change": "Cut to $71 from $89",
+    "date": "15 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/coreweave-stock-citizens-jmp-180-price-target"
+   },
+   {
+    "firm": "Canaccord Genuity",
+    "analyst": "Kingsley Crane",
+    "rating": "Buy",
+    "target": 80.0,
+    "change": "Started coverage at Buy with an $80 target",
+    "date": "9 Dec 2026",
+    "why": [
+     "Prefers AI clouds whose customers pay up front to fund the build",
+     "Customers prepaid on about 70% of this year's deals, with over $10.5B in prepayments and deposits expected",
+     "Expects 2027 winners to be the providers that deliver capacity on time",
+     "Target values the stock well below its average sales multiple of the past year"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/canaccord-coreweave-buy-rating-80-price-target"
+   }
+  ],
+  "my_view": {
+   "text": "Calls on CoreWeave are split widely, from MoffettNathanson's $71 to Citizens JMP's $180, which shows deep disagreement over how safely the company can fund its build. The freshest move, Cantor's raise to $104, came after the stock jumped and the new funding deals closed, and most recent targets sit well above the current price of about $52. The $101 average mixes very old high targets with newer cuts, so the spread matters more than the average here.",
+   "points": [
+    "What could push targets up: more customer prepayments, new large contracts, and capacity coming online on schedule",
+    "What could push them down: problems with OpenAI as a key customer, more share sales, or higher borrowing costs",
+    "What to expect meanwhile: big price swings, with short sellers active and analysts likely to keep adjusting targets in both directions"
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 10 Nov 2026)",
  "fundamentals": [
@@ -274,6 +341,57 @@
     "2027年2-3月(日期未公布)",
     "2026年第四季度财报"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "Cantor Fitzgerald",
+    "rating": "未说明",
+    "change": "从96美元上调至104美元",
+    "date": "2026年12月21日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   },
+   {
+    "firm": "Citizens JMP",
+    "rating": "跑赢大盘",
+    "change": "维持180美元",
+    "date": "2026年12月15日",
+    "why": [
+     "AI算力需求依然强劲",
+     "算力供应仍然紧缺",
+     "CoreWeave今年已能够提价"
+    ]
+   },
+   {
+    "firm": "MoffettNathanson",
+    "rating": "未说明",
+    "change": "从89美元下调至71美元",
+    "date": "2026年12月15日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   },
+   {
+    "firm": "Canaccord Genuity",
+    "rating": "买入",
+    "change": "首次覆盖，评级买入，目标价80美元",
+    "date": "2026年12月9日",
+    "why": [
+     "偏好由客户预付款资助建设的AI云服务商",
+     "今年约70%的合同客户已预付，预计预付款和押金超过105亿美元",
+     "预计2027年的赢家是能按时交付算力的服务商",
+     "目标价对应的销售倍数远低于过去一年的平均水平"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "对CoreWeave的观点分歧极大，从MoffettNathanson的71美元到Citizens JMP的180美元，反映出对公司能否稳妥为扩建融资的深度分歧。最新的动作是Cantor在股价大涨、新融资完成后将目标价上调至104美元，近期多数目标价都远高于约52美元的现价。101美元的平均值混合了很旧的高目标价和新近的下调，因此这里区间比平均值更有参考意义。",
+   "points": [
+    "可能推高目标价的因素：更多客户预付款、新的大合同，以及算力按时上线",
+    "可能压低目标价的因素：关键客户OpenAI出现问题、进一步增发股票，或借贷成本上升",
+    "短期预期：股价波动会很大，做空者活跃，分析师可能继续双向调整目标价"
+   ]
+  }
  }
 }

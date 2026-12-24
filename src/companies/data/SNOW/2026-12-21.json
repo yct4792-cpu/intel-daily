@@ -84,7 +84,75 @@
    "Hold": 5,
    "Sell": 0
   },
-  "note": "Citi raised to $500 (Buy) and TD Cowen picked SNOW as a best idea for 2027 at $450; Morgan Stanley, Stifel and Bernstein trimmed targets after the margin cut. Counts from Longbridge's 49-firm survey."
+  "note": "Citi raised to $500 (Buy) and TD Cowen picked SNOW as a best idea for 2027 at $450; Morgan Stanley, Stifel and Bernstein trimmed targets after the margin cut. Counts from Longbridge's 49-firm survey.",
+  "calls": [
+   {
+    "firm": "TD Cowen",
+    "analyst": "Derrick Wood",
+    "rating": "Buy",
+    "target": 450.0,
+    "change": "Reiterated at $450, named a best idea for 2027",
+    "date": "9 Dec 2026",
+    "why": [
+     "Product revenue grew 45% last quarter, well ahead of rival MongoDB Atlas",
+     "The CoWork AI agent goes after business intelligence budgets",
+     "Target needs no higher valuation multiple if margins hold"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/snowflake-is-up-31-in-a-year-td-cowen-sees-another-54"
+   },
+   {
+    "firm": "Phillip Securities",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 417.0,
+    "change": "Cut to $417 from $423",
+    "date": "7 Dec 2026",
+    "why": [
+     "Assumes lower gross margins as AI workloads grow",
+     "Trimmed its long term growth assumption",
+     "Partly offset by a 2% higher product revenue forecast for fiscal 2027"
+    ],
+    "source": "Journal Arta",
+    "url": "https://journalarta.com/en/2026/12/07/phillip-securities-cuts-snowflake-target-417-margin-outlook/"
+   },
+   {
+    "firm": "Citi",
+    "analyst": "Tyler Radke",
+    "rating": "Buy",
+    "target": 500.0,
+    "change": "Raised to $500 from $470",
+    "date": "3 Dec 2026",
+    "why": [
+     "Results made the firm more confident in a bigger, longer lasting usage opportunity",
+     "Product revenue rose 45% and AI tools CoWork and CoCo are catching on",
+     "Raised its fiscal 2028 product revenue growth estimate to 34%"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/snow-stock-gets-outstanding-verdict-from-mizuho-after-q3-citi-says-ai-flywheel-is-expanding/cN55tvOR9A4"
+   },
+   {
+    "firm": "Goldman Sachs",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 450.0,
+    "change": "Raised to $450 from $436",
+    "date": "3 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/td-cowens-450-target-says-snowflakes-21-selloff-went-too-far"
+   }
+  ],
+  "my_view": {
+   "text": "Fresh targets sit between $417 and $500, far above the $294.88 price, so analysts are still very upbeat on growth even after the stock fell. The consensus near $431 matches these new calls well, so it does not look stale. The real debate is margins: Phillip's small cut for lower AI margins matters as much as Citi's raise, because profit, not sales, is what is holding the stock back.",
+   "points": [
+    "What could push targets up: product revenue staying near 45% growth and AI tools like CoWork adding paying customers fast",
+    "What could push them down: gross margin slipping further as AI work grows, or another earnings miss",
+    "What to expect meanwhile: the gross margin outlook with results in late February is the next big checkpoint"
+   ]
+  }
  },
  "fundamentals_period": "Q3 FY2027 (reported 2 Dec 2026)",
  "fundamentals": [
@@ -271,6 +339,58 @@
     "2027年6月7-10日",
     "Snowflake Summit 27，旧金山"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "TD Cowen",
+    "rating": "买入",
+    "change": "重申目标价450美元，列为2027年最佳投资构想",
+    "date": "2026年12月9日",
+    "why": [
+     "上季度产品收入增长45%，远超竞争对手MongoDB Atlas",
+     "CoWork AI智能体瞄准商业智能预算",
+     "若利润率稳定，目标价无需更高估值倍数"
+    ]
+   },
+   {
+    "firm": "辉立证券",
+    "rating": "买入",
+    "change": "目标价从423美元下调至417美元",
+    "date": "2026年12月7日",
+    "why": [
+     "AI工作负载增长导致毛利率假设下调",
+     "下调长期增长假设",
+     "2027财年产品收入预测上调2%，部分抵消"
+    ]
+   },
+   {
+    "firm": "花旗",
+    "rating": "买入",
+    "change": "目标价从470美元上调至500美元",
+    "date": "2026年12月3日",
+    "why": [
+     "业绩增强了对更大、更持久用量机会的信心",
+     "产品收入增长45%，AI工具CoWork和CoCo使用率上升",
+     "将2028财年产品收入增速预期上调至34%"
+    ]
+   },
+   {
+    "firm": "高盛",
+    "rating": "买入",
+    "change": "目标价从436美元上调至450美元",
+    "date": "2026年12月3日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "最新目标价在417至500美元之间，远高于294.88美元的股价，即使股价下跌后分析师仍非常看好增长。约431美元的一致目标价与这些新观点相符，并不过时。真正的争议在利润率：辉立因AI利润率较低而小幅下调，与花旗上调同样重要，因为拖累股价的是利润而非收入。",
+   "points": [
+    "推高目标价的因素：产品收入保持约45%增长，CoWork等AI工具快速增加付费客户",
+    "压低目标价的因素：AI业务扩大导致毛利率进一步下滑，或再次盈利不及预期",
+    "期间预期：2月下旬财报中的毛利率指引是下一个关键节点"
+   ]
+  }
  }
 }

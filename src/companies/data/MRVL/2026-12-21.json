@@ -84,7 +84,74 @@
    "Hold": 5,
    "Sell": 0
   },
-  "note": "Bank of America upgraded to Buy ($180 to $200) on 14 Dec; UBS raised to $210. After results, Jefferies ($450 to $250), Piper Sandler ($400 to $245) and Wells Fargo ($285 to $220) cut targets but kept Buy; TD Cowen holds at $145 (TipRanks, 30 analysts)."
+  "note": "Bank of America upgraded to Buy ($180 to $200) on 14 Dec; UBS raised to $210. After results, Jefferies ($450 to $250), Piper Sandler ($400 to $245) and Wells Fargo ($285 to $220) cut targets but kept Buy; TD Cowen holds at $145 (TipRanks, 30 analysts).",
+  "calls": [
+   {
+    "firm": "Bank of America",
+    "analyst": "Vivek Arya",
+    "rating": "Buy",
+    "target": 200.0,
+    "change": "Upgraded to Buy from Neutral; target raised to $200 from $180",
+    "date": "14 Dec 2026",
+    "why": [
+     "Sees Marvell as a strong owner of networking and optical technology for AI data centers",
+     "Thinks the roughly 40% drop after the Lumentum deal news went too far compared with the chip index",
+     "Bigger AI clusters need more fast optical links per chip, even if AI spending cools",
+     "Company goals call for interconnect sales to double in each of the next two years"
+    ],
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/bank-of-america-upgrades-marvell-buy"
+   },
+   {
+    "firm": "Barclays",
+    "analyst": "Thomas O'Malley",
+    "rating": "Overweight",
+    "target": 320.0,
+    "change": "Kept at $320",
+    "date": "10 Dec 2026",
+    "why": [
+     "Called the near term very solid, with margins a highlight",
+     "Expects worries about the acquisition to take time to fade"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/115-upside-for-marvell-barclays-thinks-so-and-heres-how"
+   },
+   {
+    "firm": "KeyBanc",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 350.0,
+    "change": "Cut to $350 from $400",
+    "date": "2 Dec 2026",
+    "why": [
+     "Raised its earnings estimates after the quarterly report",
+     "Lowered the target only because market valuations across the group came down"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/marvell-has-slumped-since-june-why-keybanc-still-sees-132-upside"
+   },
+   {
+    "firm": "TD Cowen",
+    "analyst": null,
+    "rating": "Hold",
+    "target": 145.0,
+    "change": "Cut to $145 from $175",
+    "date": "2 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/115-upside-for-marvell-barclays-thinks-so-and-heres-how"
+   }
+  ],
+  "my_view": {
+   "text": "Targets on Marvell are spread very wide, from TD Cowen's $145 to KeyBanc's $350, which shows how split views are on the Lumentum deal rather than on the business itself. The Bank of America upgrade is the freshest call and its $200 target sits much closer to the current price of about $162 than the $267 average, which still carries many pre-deal targets and looks stale. Most firms agree the core data center business is strong; the debate is about the deal and what investors will pay for chip stocks.",
+   "points": [
+    "What could push targets up: the Q4 guide of about $3.9B being met and clear progress on the Lumentum deal and optics sales",
+    "What could push them down: deal costs or delays, weaker spending by big cloud customers, or another drop in chip stock valuations",
+    "What to expect meanwhile: more firms may trim older high targets toward the $200 to $250 range while ratings stay mostly positive"
+   ]
+  }
  },
  "fundamentals_period": "Q3 FY2027 (reported 1 Dec 2026)",
  "fundamentals": [
@@ -292,6 +359,57 @@
     "2027年底(目标)",
     "Lumentum收购完成"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "美国银行",
+    "rating": "买入",
+    "change": "从中性上调至买入；目标价从180美元上调至200美元",
+    "date": "2026年12月14日",
+    "why": [
+     "认为Marvell在AI数据中心网络和光通信技术上实力突出",
+     "认为宣布收购Lumentum后约40%的跌幅相对芯片指数过度",
+     "更大的AI集群每颗芯片需要更多高速光连接，即使AI支出放缓也是如此",
+     "公司目标显示互连业务收入未来两年每年翻倍"
+    ]
+   },
+   {
+    "firm": "巴克莱",
+    "rating": "增持",
+    "change": "维持320美元",
+    "date": "2026年12月10日",
+    "why": [
+     "认为近期表现非常稳健，利润率尤为亮眼",
+     "预计对收购案的担忧需要时间消化"
+    ]
+   },
+   {
+    "firm": "KeyBanc",
+    "rating": "增持",
+    "change": "从400美元下调至350美元",
+    "date": "2026年12月2日",
+    "why": [
+     "财报后上调了盈利预测",
+     "下调目标价仅因行业整体估值下降"
+    ]
+   },
+   {
+    "firm": "TD Cowen",
+    "rating": "持有",
+    "change": "从175美元下调至145美元",
+    "date": "2026年12月2日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "Marvell的目标价分歧很大，从TD Cowen的145美元到KeyBanc的350美元，反映的主要是对Lumentum收购案的分歧，而非业务本身。美国银行的上调是最新的观点，其200美元目标价比267美元的平均值更接近约162美元的现价；平均值仍包含许多收购前的目标价，显得过时。多数机构认同核心数据中心业务强劲，争议在于收购案以及市场愿为芯片股付出的估值。",
+   "points": [
+    "可能推高目标价的因素：实现约39亿美元的第四季度指引，且Lumentum收购和光通信销售取得明显进展",
+    "可能压低目标价的因素：收购成本或延误、大型云客户支出减弱，或芯片股估值再次下跌",
+    "短期预期：更多机构可能把较早的高目标价下调至200至250美元区间，同时评级大多保持正面"
+   ]
+  }
  }
 }

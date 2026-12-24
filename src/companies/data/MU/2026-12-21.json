@@ -83,7 +83,88 @@
    "Buy": 39,
    "Hold": 6
   },
-  "note": "MarketBeat average target is about 72% above the price. Recent moves: Argus cut to $1,200 (Buy), GF Securities downgraded to Hold ($809) and Huatai to Add on 21 Dec; BofA $1,100 (Buy); Morgan Stanley and Stifel at $1,000 (Buy)."
+  "note": "MarketBeat average target is about 72% above the price. Recent moves: Argus cut to $1,200 (Buy), GF Securities downgraded to Hold ($809) and Huatai to Add on 21 Dec; BofA $1,100 (Buy); Morgan Stanley and Stifel at $1,000 (Buy).",
+  "calls": [
+   {
+    "firm": "TD Cowen",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 1200.0,
+    "change": "Cut to $1,200 from $1,600",
+    "date": "18 Dec 2026",
+    "why": [
+     "Called the quarterly results broadly in line",
+     "Expects strong DRAM demand to make up for weak NAND until demand improves in the second half of 2027"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/td-cowens-1200-target-says-microns-selloff-went-too-far"
+   },
+   {
+    "firm": "Morgan Stanley",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 1000.0,
+    "change": "Cut to $1,000 from $1,080",
+    "date": "18 Dec 2026",
+    "why": [
+     "Worried about how long earnings can stay this high",
+     "Data center DRAM is strong but PC and phone NAND demand has been weak"
+    ],
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/morgan-stanley-cuts-micron-price-target/"
+   },
+   {
+    "firm": "Wolfe Research",
+    "analyst": "Chris Caso",
+    "rating": "Not stated",
+    "target": 1500.0,
+    "change": "Kept at $1,500",
+    "date": "18 Dec 2026",
+    "why": [
+     "Customers are signing binding supply deals of up to five years",
+     "New fabs take up to two years to build, so supply stays tight",
+     "Sees large cash flow over the next two years if conditions hold"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-faces-wall-street-split-after-q1-beat-wolfe-sees-long-term-memory-deals-with-real-teeth-supporting-cash-flow/cNddFykRa5d"
+   },
+   {
+    "firm": "Citi",
+    "analyst": "Peter Lee",
+    "rating": "Buy",
+    "target": 1000.0,
+    "change": "Kept at $1,000, earnings estimates nudged up",
+    "date": "18 Dec 2026",
+    "why": [
+     "Near term NAND pressure from export limits, data center financing issues and weak consumers",
+     "Expects DRAM prices to rise slightly next quarter while NAND prices fall"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-faces-wall-street-split-after-q1-beat-wolfe-sees-long-term-memory-deals-with-real-teeth-supporting-cash-flow/cNddFykRa5d"
+   },
+   {
+    "firm": "Wells Fargo",
+    "analyst": "Joe Quatrochi",
+    "rating": "Equal Weight",
+    "target": 860.0,
+    "change": "Downgraded from Overweight, target cut to $860 from $1,400",
+    "date": "17 Dec 2026",
+    "why": [
+     "Thinks investors will not pay much for earnings that may not last",
+     "Still sees memory as a cyclical commodity business"
+    ],
+    "source": "TIKR",
+    "url": "https://tikr.com/blog/micron-is-up-281-in-a-year-wells-fargo-says-thats-enough"
+   }
+  ],
+  "my_view": {
+   "text": "At about $774 the stock is below every recent target, but the post results targets cluster around $1,000 to $1,200, well under the roughly $1,330 average, so that average looks stale. The calls after the 17 Dec results matter most: most firms still rate it a buy but cut targets, while Wells Fargo at $860 sits closest to the price. The debate is about how long memory prices stay high, not about demand today.",
+   "points": [
+    "What could push targets up: more long term supply deals, DRAM prices rising and AI memory demand staying strong into 2028",
+    "What could push them down: NAND weakness spreading, signs that memory prices peak in 2027 and more capacity coming online",
+    "What to expect meanwhile: targets likely drift toward the $1,000 area with ratings mostly unchanged until the March quarter report"
+   ]
+  }
  },
  "fundamentals_period": "Q1 FY2027 (reported 17 Dec 2026)",
  "fundamentals": [
@@ -306,6 +387,67 @@
     "2027年中",
     "爱达荷ID1晶圆厂首批晶圆产出"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "TD Cowen",
+    "rating": "买入",
+    "change": "由1,600美元下调至1,200美元",
+    "date": "2026年12月18日",
+    "why": [
+     "认为季度业绩大致符合预期",
+     "预计DRAM强劲需求可弥补NAND疲弱，直到2027年下半年需求回暖"
+    ]
+   },
+   {
+    "firm": "摩根士丹利",
+    "rating": "增持",
+    "change": "由1,080美元下调至1,000美元",
+    "date": "2026年12月18日",
+    "why": [
+     "担心高盈利能维持多久",
+     "数据中心DRAM强劲，但PC和手机NAND需求疲弱"
+    ]
+   },
+   {
+    "firm": "Wolfe Research",
+    "rating": "未说明",
+    "change": "维持1,500美元",
+    "date": "2026年12月18日",
+    "why": [
+     "客户正在签订长达五年的约束性供货协议",
+     "新晶圆厂建设需时长达两年，供应持续紧张",
+     "若情况持续，预计未来两年现金流可观"
+    ]
+   },
+   {
+    "firm": "花旗",
+    "rating": "买入",
+    "change": "维持1,000美元，小幅上调盈利预测",
+    "date": "2026年12月18日",
+    "why": [
+     "出口限制、数据中心融资问题和消费疲弱带来短期NAND压力",
+     "预计下季度DRAM价格小幅上涨，NAND价格下跌"
+    ]
+   },
+   {
+    "firm": "富国银行",
+    "rating": "持平",
+    "change": "由增持下调评级，目标价由1,400美元降至860美元",
+    "date": "2026年12月17日",
+    "why": [
+     "认为投资者不会为难以持续的盈利付出高价",
+     "仍将存储视为周期性大宗商品业务"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "股价约774美元，低于近期所有目标价，但财报后的目标价集中在1,000至1,200美元，明显低于约1,330美元的平均值，因此平均值显得过时。12月17日财报后的评级最重要：多数机构仍给买入但下调目标价，富国银行的860美元最接近股价。争论焦点是存储高价能维持多久，而非当前需求。",
+   "points": [
+    "可能推高目标价的因素：更多长期供货协议、DRAM涨价、AI存储需求强劲延续到2028年",
+    "可能压低目标价的因素：NAND疲弱蔓延、存储价格2027年见顶的迹象、更多产能投产",
+    "这段时间的预期：目标价可能逐步向1,000美元附近靠拢，评级大致不变，直到3月季度财报"
+   ]
+  }
  }
 }

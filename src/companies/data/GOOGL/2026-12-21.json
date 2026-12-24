@@ -82,7 +82,75 @@
    "Hold": 7,
    "Sell": 0
   },
-  "note": "61 analysts, none at Sell. Canaccord cut to $400 from $450 (11 Dec); Jefferies stays at $400, JPMorgan $375 (Overweight), Stifel $300 (Hold); Monness Crespi Hardt is Neutral."
+  "note": "61 analysts, none at Sell. Canaccord cut to $400 from $450 (11 Dec); Jefferies stays at $400, JPMorgan $375 (Overweight), Stifel $300 (Hold); Monness Crespi Hardt is Neutral.",
+  "calls": [
+   {
+    "firm": "JPMorgan",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 375.0,
+    "change": "Kept at $375",
+    "date": "13 Dec 2026",
+    "why": [
+     "Sees Google Cloud as the main growth engine, backed by a very large order backlog",
+     "Trimmed search estimates on slower growth and currency effects",
+     "Expects free cash flow to bottom out in 2027"
+    ],
+    "source": "Börse Express",
+    "url": "https://www.boerse-express.com/news/articles/alphabet-aktie-jpmorgan-setzt-auf-cloud-971450"
+   },
+   {
+    "firm": "Piper Sandler",
+    "analyst": null,
+    "rating": "Not stated",
+    "target": 342.0,
+    "change": "Cut to $342 from $345",
+    "date": "11 Dec 2026",
+    "why": [
+     "Its ad buyer survey shows budgets moving away from search toward AI",
+     "Expects search revenue to grow only about 1% in 2027",
+     "Sees AI chatbots as a lasting threat to Google Search"
+    ],
+    "source": "The Motley Fool",
+    "url": "https://fool.com/investing/2026/12/11/why-alphabet-stock-dropped-on-friday"
+   },
+   {
+    "firm": "Stifel",
+    "analyst": null,
+    "rating": "Hold",
+    "target": 300.0,
+    "change": "Started coverage at $300",
+    "date": "9 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "Defense World",
+    "url": "https://www.defenseworld.net/2026/12/09/alphabet-nasdaqgoog-now-covered-by-stifel-nicolaus.html"
+   },
+   {
+    "firm": "Jefferies",
+    "analyst": "Brent Thill",
+    "rating": "Buy",
+    "target": 400.0,
+    "change": "Set at $400",
+    "date": "1 Dec 2026",
+    "why": [
+     "Thinks the new Gemini 4 Neon model puts Google near the front of the AI race",
+     "Cloud revenue roughly doubled from a year earlier",
+     "Expects fast model updates and its own AI hardware to keep it competitive"
+    ],
+    "source": "Tiger Brokers",
+    "url": "https://www.itiger.com/news/1145683456"
+   }
+  ],
+  "my_view": {
+   "text": "The newest calls range from $300 to $400, and most sit below the $392 consensus, so that average looks a bit high next to recent moves. The split is clear: firms focused on Cloud stay upbeat, while those worried about search losing ground to AI are trimming. Even so, every recent target is above the roughly $290 price.",
+   "points": [
+    "What could push targets up: cloud growth staying near current pace, the backlog turning into revenue, or search proving more resilient than feared",
+    "What could push them down: weaker search ad spending, heavy capital spending keeping cash flow negative, or new regulatory pressure",
+    "What to expect meanwhile: small target trims around search worries, with ratings mostly unchanged until the next earnings report"
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 28 Oct 2026)",
  "fundamentals": [
@@ -271,6 +339,58 @@
     "2027年",
     "预计推出Android XR显示眼镜"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "摩根大通",
+    "rating": "增持",
+    "change": "维持375美元",
+    "date": "2026年12月13日",
+    "why": [
+     "认为谷歌云是主要增长引擎，并有庞大的订单积压支撑",
+     "因增长放缓和汇率影响下调搜索业务预期",
+     "预计自由现金流将在2027年见底"
+    ]
+   },
+   {
+    "firm": "派杰",
+    "rating": "未说明",
+    "change": "由345美元下调至342美元",
+    "date": "2026年12月11日",
+    "why": [
+     "其广告买家调查显示预算正从搜索转向AI",
+     "预计2027年搜索收入仅增长约1%",
+     "认为AI聊天工具对谷歌搜索构成长期威胁"
+    ]
+   },
+   {
+    "firm": "Stifel",
+    "rating": "持有",
+    "change": "首次覆盖，目标价300美元",
+    "date": "2026年12月9日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   },
+   {
+    "firm": "杰富瑞",
+    "rating": "买入",
+    "change": "设定为400美元",
+    "date": "2026年12月1日",
+    "why": [
+     "认为新推出的Gemini 4 Neon模型让谷歌处于AI竞赛前列",
+     "云业务收入同比约翻倍",
+     "预计快速的模型迭代和自研AI硬件将保持竞争力"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "最新目标价介于300至400美元，多数低于392美元的共识均值，因此该均值相对近期调整略显偏高。分歧明显：看重云业务的机构保持乐观，担心搜索被AI分流的机构则在下调。即便如此，所有近期目标价都高于约290美元的现价。",
+   "points": [
+    "可能推高目标价的因素：云业务增速维持、订单积压转化为收入，或搜索业务比预期更有韧性",
+    "可能压低目标价的因素：搜索广告支出走弱、高额资本开支令现金流持续为负，或新的监管压力",
+    "短期预期：围绕搜索担忧会有小幅目标价下调，下一次财报前评级大体不变"
+   ]
+  }
  }
 }

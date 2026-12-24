@@ -86,7 +86,89 @@
    "Sell": 0,
    "Strong Sell": 0
   },
-  "note": "Data as of 10 Dec (54 analysts, S&P Global via StockAnalysis), before later cuts. Since then BofA cut to $550 from $700 (Buy); earlier Citi cut to $720 from $800 and Barclays kept $665; Erste downgraded to Hold on 27 Nov."
+  "note": "Data as of 10 Dec (54 analysts, S&P Global via StockAnalysis), before later cuts. Since then BofA cut to $550 from $700 (Buy); earlier Citi cut to $720 from $800 and Barclays kept $665; Erste downgraded to Hold on 27 Nov.",
+  "calls": [
+   {
+    "firm": "Wells Fargo",
+    "analyst": "Joe Quatrochi",
+    "rating": "Top chip pick for 2027",
+    "target": 650.0,
+    "change": "Set at $650",
+    "date": "18 Dec 2026",
+    "why": [
+     "Expects the MI400 chip ramp to lift sales",
+     "Sees AMD winning share in AI data center chips and server processors",
+     "Data center revenue nearly doubled last quarter to about two thirds of sales"
+    ],
+    "source": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/18/wells-fargo-sees-amd-stock-at-650-names-it-a-top-2027-pick/"
+   },
+   {
+    "firm": "Bank of America",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 550.0,
+    "change": "Cut to $550 from $700",
+    "date": "14 Dec 2026",
+    "why": [
+     "Assumes AI spending slows in late 2027",
+     "Steady demand for server CPUs helps soften that hit"
+    ],
+    "source": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-bofa-names-5-chip-picks-for-2027-amd-target-cut-21-to-550/"
+   },
+   {
+    "firm": "Stifel",
+    "analyst": "Ruben Roy",
+    "rating": "Buy",
+    "target": 725.0,
+    "change": "Kept at $725",
+    "date": "14 Dec 2026",
+    "why": [
+     "Earnings estimates for 2027 have kept rising even as the shares fell",
+     "Demand across server hardware still looks strong",
+     "The target values AMD below its usual five year multiple"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/amd-keeps-sliding-while-its-earnings-estimates-climb-why-stifel-sees-73-upside"
+   },
+   {
+    "firm": "Citi",
+    "analyst": "Atif Malik",
+    "rating": "Buy",
+    "target": 720.0,
+    "change": "Cut to $720 from $800",
+    "date": "10 Dec 2026",
+    "why": [
+     "Citi still sees solid data center demand going into 2027",
+     "It suggests chip stocks can be bought through early 2027 estimate cuts",
+     "The target relies on AI labs such as OpenAI paying for their chip orders"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720"
+   },
+   {
+    "firm": "Barclays",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 665.0,
+    "change": "Kept at $665",
+    "date": "10 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720"
+   }
+  ],
+  "my_view": {
+   "text": "The recent calls are still bullish, with every target between $550 and $725, all well above the roughly $476 price. The $646 consensus is close to the middle of these new targets, so it is not badly stale yet, though the BofA cut shows the low end moving down. The key debate is whether AI customers keep paying for big chip orders into 2027.",
+   "points": [
+    "What could push targets up: a strong MI400 ramp, more data center share gains, or clear signs that AI labs can fund their orders",
+    "What could push them down: a slowdown in AI spending, tighter export rules, or customers delaying payments",
+    "What to expect meanwhile: targets may drift a little lower as firms trim estimates, while ratings stay mostly at Buy"
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 3 Nov 2026)",
  "fundamentals": [
@@ -302,6 +384,68 @@
     "2027年2月2日（预计）",
     "2026年第四季度业绩"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "富国银行",
+    "rating": "2027年首选芯片股",
+    "change": "设定为650美元",
+    "date": "2026年12月18日",
+    "why": [
+     "预计MI400芯片放量将推动销售",
+     "看好AMD在AI数据中心芯片和服务器处理器上的份额提升",
+     "上季度数据中心收入几乎翻倍，约占总销售的三分之二"
+    ]
+   },
+   {
+    "firm": "美国银行",
+    "rating": "买入",
+    "change": "由700美元下调至550美元",
+    "date": "2026年12月14日",
+    "why": [
+     "假设AI支出在2027年下半年放缓",
+     "服务器CPU需求稳定可部分抵消冲击"
+    ]
+   },
+   {
+    "firm": "Stifel",
+    "rating": "买入",
+    "change": "维持725美元",
+    "date": "2026年12月14日",
+    "why": [
+     "尽管股价下跌，2027年盈利预期仍在上调",
+     "服务器硬件整体需求依然强劲",
+     "目标价对应的估值低于AMD五年平均水平"
+    ]
+   },
+   {
+    "firm": "花旗",
+    "rating": "买入",
+    "change": "由800美元下调至720美元",
+    "date": "2026年12月10日",
+    "why": [
+     "花旗认为进入2027年数据中心需求依然稳健",
+     "建议在2027年初盈利预期下调期间逢低布局芯片股",
+     "目标价取决于OpenAI等AI实验室能否支付芯片订单"
+    ]
+   },
+   {
+    "firm": "巴克莱",
+    "rating": "买入",
+    "change": "维持665美元",
+    "date": "2026年12月10日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "近期观点仍偏乐观，所有目标价都在550至725美元之间，远高于约476美元的现价。646美元的共识均值大致处于这些新目标价的中间，尚不算明显过时，但美国银行的下调显示低端在下移。核心争论在于AI客户能否在2027年持续支付大额芯片订单。",
+   "points": [
+    "可能推高目标价的因素：MI400放量强劲、数据中心份额继续提升，或AI实验室具备支付能力的明确信号",
+    "可能压低目标价的因素：AI支出放缓、出口管制收紧，或客户推迟付款",
+    "短期预期：随着机构微调预测，目标价可能小幅下移，评级仍以买入为主"
+   ]
+  }
  }
 }

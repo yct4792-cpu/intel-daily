@@ -90,7 +90,77 @@
    "Hold": 3,
    "Sell": 0
   },
-  "note": "Investing.com data: 58 ratings. Citi cut to $650 from $680 (Buy) on 18 Dec; Morgan Stanley kept $650 and named it a 2027 top pick; JPMorgan $625 Overweight; Tigress $710."
+  "note": "Investing.com data: 58 ratings. Citi cut to $650 from $680 (Buy) on 18 Dec; Morgan Stanley kept $650 and named it a 2027 top pick; JPMorgan $625 Overweight; Tigress $710.",
+  "calls": [
+   {
+    "firm": "Citi",
+    "analyst": "Tyler Radke",
+    "rating": "Buy",
+    "target": 650.0,
+    "change": "Cut to $650 from $680",
+    "date": "18 Dec 2026",
+    "why": [
+     "More careful on the December quarter because Microsoft 365 growth may come in a bit soft",
+     "Investors worry about rival AI labs, outages and reliance on OpenAI revenue",
+     "Its longer term estimates for fiscal 2028 to 2030 still sit above the Street"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how"
+   },
+   {
+    "firm": "Morgan Stanley",
+    "analyst": "Adam Wood",
+    "rating": "Overweight",
+    "target": 650.0,
+    "change": "Kept at $650, named top software pick for 2027",
+    "date": "17 Dec 2026",
+    "why": [
+     "Azure grew 48% last quarter, ahead of the firm's model, with about 49% to 50% guided next",
+     "Microsoft earns more per Microsoft 365 user as Copilot use climbs and usage billing is added",
+     "Sees Microsoft winning a share of company budgets for AI agents"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/48-upside-for-microsoft-morgan-stanley-thinks-so-and-heres-how"
+   },
+   {
+    "firm": "JPMorgan",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 625.0,
+    "change": "Kept at $625, added to Analyst Focus List",
+    "date": "15 Dec 2026",
+    "why": [
+     "The stock's valuation fell from about 27 to 21 times forward earnings",
+     "Sees the sell off as a good entry point",
+     "Thinks the risk to Azure from a slowing AI lab is smaller than investors fear"
+    ],
+    "source": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-jpmorgan-puts-microsoft-on-focus-list-625-target-is-46-up/"
+   },
+   {
+    "firm": "Tigress Financial",
+    "analyst": "Ivan Feinseth",
+    "rating": "Buy",
+    "target": 710.0,
+    "change": "Raised to $710 from $690",
+    "date": "8 Dec 2026",
+    "why": [
+     "Azure growth is speeding up",
+     "Copilot is being used by more customers",
+     "A move to usage based pricing on top of seats widens the market Microsoft can sell into"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/tigress-financial-raises-its-microsoft-target-to-710-is-it-still-too-low"
+   }
+  ],
+  "my_view": {
+   "text": "At about $459, Microsoft sits well below every recent named target, which run from $625 to $710. The Morgan Stanley and JPMorgan calls matter most, since both kept their targets after the slide and used it to call the stock a top pick, while Citi's small cut shows some near term caution on Microsoft 365. The average near $637 has barely moved while the price fell, so it may look stale until the January results show whether Azure and Copilot hold up.",
+   "points": [
+    "What could push targets up: Azure growth holding near 50%, faster Copilot adoption, or capital spending growth that eases.",
+    "What could push them down: a soft December quarter for Microsoft 365, more trouble tied to OpenAI, or rising costs for AI data centres.",
+    "What to expect meanwhile: more small trims like Citi's are possible ahead of results, while most firms keep Buy ratings."
+   ]
+  }
  },
  "fundamentals_period": "Q1 FY2027 (reported 28 Oct 2026)",
  "fundamentals": [
@@ -293,6 +363,60 @@
     "2027年",
     "Maia 300芯片部署"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "花旗",
+    "rating": "买入",
+    "change": "从680美元下调至650美元",
+    "date": "2026年12月18日",
+    "why": [
+     "因Microsoft 365增长可能略弱，对12月季度更谨慎",
+     "投资者担心AI实验室竞争、服务中断以及对OpenAI收入的依赖",
+     "其2028至2030财年的长期预测仍高于市场一致预期"
+    ]
+   },
+   {
+    "firm": "摩根士丹利",
+    "rating": "增持",
+    "change": "维持650美元，列为2027年软件首选",
+    "date": "2026年12月17日",
+    "why": [
+     "Azure上季增长48%，超出该行模型，下季指引约49%至50%",
+     "Copilot使用增加并叠加按用量计费，每位Microsoft 365用户贡献更多收入",
+     "认为微软将在企业AI智能体预算中分得一杯羹"
+    ]
+   },
+   {
+    "firm": "摩根大通",
+    "rating": "增持",
+    "change": "维持625美元，加入分析师重点名单",
+    "date": "2026年12月15日",
+    "why": [
+     "股票估值从约27倍降至21倍远期市盈率",
+     "认为这轮下跌提供了较好的入场点",
+     "认为AI实验室放缓对Azure的冲击小于投资者担忧"
+    ]
+   },
+   {
+    "firm": "Tigress Financial",
+    "rating": "买入",
+    "change": "从690美元上调至710美元",
+    "date": "2026年12月8日",
+    "why": [
+     "Azure增长正在加速",
+     "Copilot的客户使用范围扩大",
+     "在按席位收费之外加入按用量计费，扩大了可销售的市场"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "微软股价约459美元，明显低于近期所有具名目标价（625至710美元）。摩根士丹利和摩根大通最值得关注：两家都在股价下跌后维持目标价，并把它列为首选；花旗小幅下调则显示对Microsoft 365近期略有谨慎。约637美元的平均目标价在股价下跌期间几乎没变，在1月财报确认Azure和Copilot表现之前可能显得滞后。",
+   "points": [
+    "可能推高目标价的因素：Azure增速保持在50%左右、Copilot普及加快，或资本开支增速放缓。",
+    "可能拉低目标价的因素：Microsoft 365的12月季度偏弱、与OpenAI相关的问题增多，或AI数据中心成本上升。",
+    "在此期间可预期：财报前可能出现更多类似花旗的小幅下调，但多数机构仍维持买入评级。"
+   ]
+  }
  }
 }

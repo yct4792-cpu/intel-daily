@@ -91,7 +91,59 @@
    "Hold": 1,
    "Sell": 2
   },
-  "note": "Average target is about 60% above the price (MarketBeat, 22 analysts). Wells Fargo cut to $2,200 (Overweight) on 17 Dec; New Street upgraded to Buy on 7 Dec; JPMorgan trimmed to $2,350 in October."
+  "note": "Average target is about 60% above the price (MarketBeat, 22 analysts). Wells Fargo cut to $2,200 (Overweight) on 17 Dec; New Street upgraded to Buy on 7 Dec; JPMorgan trimmed to $2,350 in October.",
+  "calls": [
+   {
+    "firm": "Wells Fargo",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 2200.0,
+    "change": "Cut to $2,200 from $2,400",
+    "date": "17 Dec 2026",
+    "why": [
+     "Part of a wider reset of 2027 chip stock targets after a sector selloff",
+     "ASML itself expects supply to fall short of customer demand in 2027 and 2028",
+     "Price increases on its machines take full effect from 2028",
+     "The new target still sits far above the share price"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/wells-fargos-2200-target-says-asmls-selloff-went-too-far"
+   },
+   {
+    "firm": "JPMorgan",
+    "analyst": null,
+    "rating": "Overweight",
+    "target": 2350.0,
+    "change": "Cut to $2,350 from $2,400",
+    "date": "15 Oct 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "Defense World",
+    "url": "https://www.defenseworld.net/2026/12/08/asml-nasdaqasml-stock-bumped-up-to-buy-by-new-street-research.html"
+   },
+   {
+    "firm": "RBC Capital Markets",
+    "analyst": null,
+    "rating": "Outperform",
+    "target": 2100.0,
+    "change": "Reiterated with a $2,100 target",
+    "date": "7 Oct 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "Defense World",
+    "url": "https://www.defenseworld.net/2026/12/08/asml-nasdaqasml-stock-bumped-up-to-buy-by-new-street-research.html"
+   }
+  ],
+  "my_view": {
+   "text": "At about $1,350 the stock sits well below every recent US dollar target, so the roughly $2,160 average mostly reflects October thinking and looks stale. The Wells Fargo cut on 17 Dec matters most because it is the only fresh dollar target, and even after the cut it still points far above the price. Euro based calls in December (BofA cut, New Street upgrade) show the same split: lower numbers but still positive ratings.",
+   "points": [
+    "What could push targets up: firm 2027 and 2028 orders, more memory makers buying EUV tools, and price increases sticking",
+    "What could push them down: memory makers cutting spending in 2028 and new US export rules hitting China sales and service revenue",
+    "What to expect meanwhile: more trims toward the high $1,000s are likely around the January results as analysts catch up with the lower share price"
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 14 Oct 2026)",
  "fundamentals": [
@@ -301,6 +353,46 @@
     "2027年1月27日",
     "2026年第四季度财报"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "富国银行",
+    "rating": "增持",
+    "change": "由2,400美元下调至2,200美元",
+    "date": "2026年12月17日",
+    "why": [
+     "板块抛售后，整体重设2027年芯片股目标价的一部分",
+     "ASML自己预计2027和2028年供给跟不上客户需求",
+     "设备涨价将在2028年起全面体现",
+     "新目标价仍远高于当前股价"
+    ]
+   },
+   {
+    "firm": "摩根大通",
+    "rating": "增持",
+    "change": "由2,400美元下调至2,350美元",
+    "date": "2026年10月15日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   },
+   {
+    "firm": "加拿大皇家银行",
+    "rating": "跑赢大盘",
+    "change": "重申评级，目标价2,100美元",
+    "date": "2026年10月7日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "股价约1,350美元，明显低于近期所有美元目标价，约2,160美元的平均目标价大多反映的是10月的看法，已显得过时。富国银行12月17日的下调最重要，因为这是唯一新鲜的美元目标价，即使下调后仍远高于股价。12月以欧元计的评级（美银下调、New Street上调评级）也呈现同样的情况：数字降低，但评级仍偏正面。",
+   "points": [
+    "可能推高目标价的因素：2027和2028年订单落实、更多存储厂商购买EUV设备、涨价得以维持",
+    "可能压低目标价的因素：存储厂商2028年削减开支，以及美国新的出口限制冲击中国销售和服务收入",
+    "这段时间的预期：1月财报前后，分析师可能继续把目标价下调到1,000多美元的高位，以贴近较低的股价"
+   ]
+  }
  }
 }

@@ -87,7 +87,64 @@
    "Hold": 1,
    "Sell": 0
   },
-  "note": "Goldman Sachs raised to $700 (16 Dec); Bank of America kept Buy (7 Dec); Susquehanna holds $600. No downgrades seen. Counts from Stock Analysis (21 analysts; targets last updated 19 Nov)."
+  "note": "Goldman Sachs raised to $700 (16 Dec); Bank of America kept Buy (7 Dec); Susquehanna holds $600. No downgrades seen. Counts from Stock Analysis (21 analysts; targets last updated 19 Nov).",
+  "calls": [
+   {
+    "firm": "Goldman Sachs",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 700.0,
+    "change": "ADR target raised to $700 from $660",
+    "date": "16 Dec 2026",
+    "why": [
+     "Sees the AI stock selloff as making TSMC more attractive",
+     "Expects the most advanced 1 to 3nm chips to be about 74% of wafer revenue by 2029, with wafer prices rising fast",
+     "Heavy spending plans show confidence in demand beyond 2028",
+     "Valuation near 11 times 2028 earnings looks reasonable"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq"
+   },
+   {
+    "firm": "Susquehanna",
+    "analyst": "Mehdi Hosseini",
+    "rating": "Buy",
+    "target": 600.0,
+    "change": "Kept at $600",
+    "date": "19 Nov 2026",
+    "why": [
+     "Thinks the 27% drop from the October high went too far",
+     "Earnings estimates for 2027 went up even as the stock fell",
+     "At $600 the stock would trade near its usual valuation on 2028 earnings",
+     "Risks include cautious 2027 planning and new US limits on AI chips for China"
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/susquehannas-600-target-says-tsmcs-selloff-went-too-far"
+   },
+   {
+    "firm": "Bernstein",
+    "analyst": null,
+    "rating": "Outperform",
+    "target": 600.0,
+    "change": "ADR target raised to $600",
+    "date": "4 Nov 2026",
+    "why": [
+     "Custom in house CPUs from Amazon and Google add new demand on top of Intel and AMD",
+     "Expects TSMC CPU revenue to roughly double to about $50 billion by 2028",
+     "Raised demand outlook for the newest N3 and N2 chips and for advanced packaging"
+    ],
+    "source": "Tiger Brokers",
+    "url": "https://www.itiger.com/news/1180239097"
+   }
+  ],
+  "my_view": {
+   "text": "The named calls run from $600 to $700, far above the $347.09 ADR price, and none of them cut. Goldman's December raise to $700 is the freshest and most important, while the $590 consensus mostly reflects targets set in November before the latest monthly sales jump. Analysts clearly see earnings rising faster than the share price, so the gap is about fear of export rules and AI spending, not about the business.",
+   "points": [
+    "What could push targets up: strong monthly sales like November's 63.5% jump, firm 2027 guidance in January, and higher chip prices",
+    "What could push them down: new US export limits, a pullback in AI chip orders, or cautious 2027 planning",
+    "What to expect meanwhile: the mid January fourth quarter report and 2027 outlook will likely reset many targets"
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 15 Oct 2026); Nov 2026 sales",
  "fundamentals": [
@@ -302,6 +359,51 @@
     "约2027年1月14日",
     "2026年第四季度财报（预估）"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "高盛",
+    "rating": "买入",
+    "change": "ADR目标价从660美元上调至700美元",
+    "date": "2026年12月16日",
+    "why": [
+     "认为AI股抛售让台积电更具吸引力",
+     "预计到2029年1至3纳米先进制程约占晶圆收入74%，晶圆价格快速上涨",
+     "大规模资本开支计划显示对2028年后需求有信心",
+     "约11倍2028年市盈率，估值合理"
+    ]
+   },
+   {
+    "firm": "Susquehanna",
+    "rating": "买入",
+    "change": "维持目标价600美元",
+    "date": "2026年11月19日",
+    "why": [
+     "认为股价较10月高点下跌27%属于过度",
+     "股价下跌的同时2027年盈利预期上调",
+     "600美元对应2028年盈利的估值接近历史常态",
+     "风险包括2027年规划谨慎及美国对华AI芯片新限制"
+    ]
+   },
+   {
+    "firm": "伯恩斯坦",
+    "rating": "跑赢大盘",
+    "change": "ADR目标价上调至600美元",
+    "date": "2026年11月4日",
+    "why": [
+     "亚马逊和谷歌的自研CPU在英特尔和AMD之外带来新需求",
+     "预计到2028年台积电CPU收入约翻倍至500亿美元",
+     "上调最新N3和N2制程及先进封装的需求预期"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "已具名的机构目标价在600至700美元之间，远高于347.09美元的ADR价格，且无一下调。高盛12月上调至700美元是最新也最重要的观点，而约590美元的一致目标价主要反映11月设定的目标，尚未计入最新月度营收大增。分析师显然认为盈利增长快于股价，差距源于对出口管制和AI投资的担忧，而非业务本身。",
+   "points": [
+    "推高目标价的因素：如11月63.5%般强劲的月度营收、1月给出稳健的2027年指引、芯片涨价",
+    "压低目标价的因素：美国新的出口限制、AI芯片订单回落、2027年规划谨慎",
+    "期间预期：1月中旬的第四季度财报和2027年展望可能促使许多机构调整目标价"
+   ]
+  }
  }
 }

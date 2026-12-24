@@ -86,7 +86,85 @@
   "high": 800.0,
   "low": 70.0,
   "ratings": {},
-  "note": "Consensus is Buy across 42 analysts (StockAnalysis); rating counts were not available. Morgan Stanley kept $300, Goldman Sachs $245, Jefferies $210; Wells Fargo cut to $240 from $274; Freedom Capital Markets started at Buy, $220."
+  "note": "Consensus is Buy across 42 analysts (StockAnalysis); rating counts were not available. Morgan Stanley kept $300, Goldman Sachs $245, Jefferies $210; Wells Fargo cut to $240 from $274; Freedom Capital Markets started at Buy, $220.",
+  "calls": [
+   {
+    "firm": "Freedom Capital Markets",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 220.0,
+    "change": "Started coverage at $220",
+    "date": "21 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/spacex-stock-price-falls-to-152-as-musk-distributes-shares"
+   },
+   {
+    "firm": "Goldman Sachs",
+    "analyst": null,
+    "rating": "Buy",
+    "target": 245.0,
+    "change": "Kept at $245",
+    "date": "14 Dec 2026",
+    "why": [
+     "Rockets, satellite internet and computing could each become huge markets over five or more years",
+     "Sees about six times more room to gain than to lose over the next year"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/spacex-has-multiple-trillion-dollar-opportunities-over-the-next-five-plus-years-says-goldman-sachs/cN5wTj7R96s"
+   },
+   {
+    "firm": "Wells Fargo",
+    "analyst": "Ken Gawrelski",
+    "rating": "Overweight",
+    "target": 240.0,
+    "change": "Cut to $240 from $274",
+    "date": "14 Dec 2026",
+    "why": [
+     "Launches more often and more cheaply than anyone else",
+     "Starlink and ground based computing can bring in money soon",
+     "Starship could open later growth in space computing and phone links"
+    ],
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/spacex-has-multiple-trillion-dollar-opportunities-over-the-next-five-plus-years-says-goldman-sachs/cN5wTj7R96s"
+   },
+   {
+    "firm": "Morgan Stanley",
+    "analyst": "Adam Jonas",
+    "rating": "Buy",
+    "target": 300.0,
+    "change": "Kept at $300",
+    "date": "10 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "Coinpedia",
+    "url": "https://coinpedia.org/price-analysis/wall-street-analysts-update-spacex-stock-price-target-for-2027/"
+   },
+   {
+    "firm": "BNP Paribas Exane",
+    "analyst": null,
+    "rating": "Underperform",
+    "target": 100.0,
+    "change": "Started coverage at $100",
+    "date": "9 Dec 2026",
+    "why": [
+     "No detailed reasons were published."
+    ],
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/spacex-has-cooled-off-since-its-june-peak-why-goldman-sachs-sees-67-upside"
+   }
+  ],
+  "my_view": {
+   "text": "At about $150, SpaceX trades far below almost every target, with most named calls clustered between $210 and $300 and one bear at $100. Wells Fargo's cut matters most because it shows even fans are trimming after the post listing slide, while the new Buy from Freedom shows fresh coverage is still positive. The headline average near $252 is lifted by one very high $800 target, so the middle of the pack, around $220 to $245, is a fairer guide.",
+   "points": [
+    "What could push targets up: more full Starship recoveries after Flight 16, faster Starlink subscriber growth, or clear progress on space based data centres.",
+    "What could push them down: further share sales or distributions by insiders, launch failures, or a tougher tech market that squeezes rich valuations.",
+    "What to expect meanwhile: the gap between price and targets may stay wide, and more firms starting coverage could add both bulls and bears."
+   ]
+  }
  },
  "fundamentals_period": "Q3 2026 (reported 20 Oct 2026)",
  "fundamentals": [
@@ -319,6 +397,64 @@
     "2027年6月12日",
     "马斯克本人禁售期结束"
    ]
-  ]
+  ],
+  "analyst_calls": [
+   {
+    "firm": "Freedom Capital Markets",
+    "rating": "买入",
+    "change": "首次覆盖，目标价220美元",
+    "date": "2026年12月21日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   },
+   {
+    "firm": "高盛",
+    "rating": "买入",
+    "change": "维持245美元",
+    "date": "2026年12月14日",
+    "why": [
+     "火箭发射、卫星网络和算力在五年以上都可能成为巨大市场",
+     "认为未来一年上涨空间约为下跌空间的六倍"
+    ]
+   },
+   {
+    "firm": "富国银行",
+    "rating": "增持",
+    "change": "从274美元下调至240美元",
+    "date": "2026年12月14日",
+    "why": [
+     "发射频率更高、成本更低，领先同行",
+     "Starlink和地面算力业务近期就能带来收入",
+     "星舰有望打开太空算力和手机直连等长期增长"
+    ]
+   },
+   {
+    "firm": "摩根士丹利",
+    "rating": "买入",
+    "change": "维持300美元",
+    "date": "2026年12月10日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   },
+   {
+    "firm": "法国巴黎银行Exane",
+    "rating": "跑输大盘",
+    "change": "首次覆盖，目标价100美元",
+    "date": "2026年12月9日",
+    "why": [
+     "未公布详细理由。"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "SpaceX股价约150美元，远低于几乎所有目标价；多数具名目标集中在210至300美元，另有一家看空给出100美元。富国银行下调最值得关注，说明即使看好者也在上市后股价回落时调低预期；Freedom新给出买入评级则显示新覆盖仍偏积极。约252美元的平均目标价被一个800美元的极高目标拉高，220至245美元的中间区间更有参考意义。",
+   "points": [
+    "可能推高目标价的因素：Flight 16之后星舰继续完整回收、Starlink用户增长加快，或太空数据中心取得明确进展。",
+    "可能拉低目标价的因素：内部人继续减持或派发股份、发射失败，或科技股走弱压缩高估值。",
+    "在此期间可预期：股价与目标价的差距可能持续较大，更多机构开始覆盖，既可能有看多也可能有看空。"
+   ]
+  }
  }
 }
