@@ -275,7 +275,7 @@ def render(d, rows, current_id, has_charts, built, ctx=None, P=""):
                    f'<a class="x" href="#_" aria-label="Close">×</a><span class="pill p-{e(n.get("tone","neu"))}">{tag}</span>'
                    f'<div class="mt">{title}</div><div class="mb">{text}</div>{extra}'
                    f'<div class="meta small">{T("Source","来源")}: {e(n["source"])} · {label({"date": d["date"], "session": d["session"]})}<br>'
-                   f'{T("From your Intel brief. Check the source before acting on it.","摘自你的英特尔简报。采取行动前请先核对原始来源。")}</div>'
+                   f'{T("Check the source before acting on it.","采取行动前请先核对原始来源。")}</div>'
                    f'<div class="mbtns">{link_btn(n.get("url"))}<a href="#_" class="sbtn">{T("Close","关闭")}</a></div></div></div>')
     zu = z.get("unconfirmed", [])
     unconf = ""
