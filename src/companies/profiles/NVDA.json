@@ -1,0 +1,158 @@
+{
+ "ticker": "NVDA",
+ "as_of": "Q3 FY2027 results (17 Nov 2026)",
+ "about": {
+  "founded": "1993",
+  "founders": "Jensen Huang, Chris Malachowsky, Curtis Priem",
+  "hq": "Santa Clara, California, USA",
+  "ceo": "Jensen Huang (co-founder; resigned in November 2026 and was reinstated on 23 Nov 2026)",
+  "employees": "about 42,000 (end of FY2026, Jan 2026)",
+  "what": "Nvidia designs AI chips (GPUs), full AI server racks, networking gear and the CUDA software that ties them together. Its biggest buyers are cloud companies and AI labs building data centers; it also sells chips for gaming PCs, cars and robots. It does not own factories; TSMC makes its chips.",
+  "story": "Three engineers founded Nvidia in 1993 to make 3D graphics chips for PC games, and its GeForce cards made it the gaming leader. In 2006 it launched CUDA, which let its graphics chips run general computing work, and researchers later found they were ideal for training AI. After ChatGPT arrived in late 2022, demand for its data center chips exploded and Nvidia became one of the world's most valuable companies. In November 2026 Huang stepped down; the board brought him back within two weeks and opened an independent inquiry into reports that he was the target of a foreign intelligence effort."
+ },
+ "segments": [
+  {
+   "name": "Data Center",
+   "rev": 107.6,
+   "op": null
+  },
+  {
+   "name": "Edge Computing (gaming, PCs, cars, robots)",
+   "rev": 8.2,
+   "op": null
+  }
+ ],
+ "segments_note": "Q3 FY2027 (quarter to 25 Oct 2026), $ billions. Data center is 93% of sales (+110% y/y); Edge Computing grew 42%. Nvidia does not report profit by segment here; total operating profit was $77.5B.",
+ "balance": {
+  "cash_bn": 53.5,
+  "debt_bn": 32.4,
+  "fcf_ttm_bn": 148.6,
+  "source": "Nvidia Q3 FY2027 and Q4 FY2026 results releases (cash = cash plus marketable debt securities; another $44.2B in equity stakes not counted)"
+ },
+ "guidance": [
+  [
+   "Q4 revenue",
+   "$130B ±3% (14-week quarter, no China data center sales assumed)"
+  ],
+  [
+   "Q4 gross margin",
+   "71-72%"
+  ],
+  [
+   "Q4 operating expenses",
+   "about $11.0B (GAAP)"
+  ]
+ ],
+ "checkpoints": [
+  {
+   "name": "Data center sales keep growing fast",
+   "status": "green",
+   "value": "$107.6B, +110% y/y in Q3",
+   "note": "Growth sped up again and the Q4 guide of $130B points to more."
+  },
+  {
+   "name": "Gross margin stays above 70%",
+   "status": "green",
+   "value": "74.8% in Q3; 71-72% guided for Q4",
+   "note": "Still very high, though the Q4 guide is a step down."
+  },
+  {
+   "name": "China and export rules",
+   "status": "amber",
+   "value": "No China data center sales in guidance",
+   "note": "The new export bill hurts little directly, but tracking and audit rules could slow sales elsewhere."
+  },
+  {
+   "name": "Leadership and governance trust",
+   "status": "red",
+   "value": "CEO left and returned in Nov; S&P cut to AA-",
+   "note": "The board inquiry and government probes are still open, a rare risk for a company this size."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Nvidia",
+   "ticker": "NVDA",
+   "rev": "$115.8B",
+   "growth": 103,
+   "gm": 74.9,
+   "focus": "Data center $107.6B (+110%)"
+  },
+  {
+   "name": "Broadcom",
+   "ticker": "AVGO",
+   "rev": "$35.4B",
+   "growth": 97,
+   "gm": 72.6,
+   "focus": "AI chips $22.3B (+245%), custom chips for Google and others"
+  },
+  {
+   "name": "AMD",
+   "ticker": "AMD",
+   "rev": "$13.4B",
+   "growth": 45,
+   "gm": 56,
+   "focus": "Data center $8.5B (+97%), MI450 and Helios racks ramping"
+  },
+  {
+   "name": "Intel",
+   "ticker": "INTC",
+   "rev": "$16.5B",
+   "growth": 21,
+   "gm": 44.1,
+   "focus": "Data center & AI $7.3B; foundry still loss-making"
+  }
+ ],
+ "peers_takeaway": "Nvidia is many times bigger than any rival and still grows the fastest with the highest margin. Broadcom's custom AI chips are the rival growing closest to its pace.",
+ "peers_note": "Latest reported quarter: Nvidia Q3 FY2027 (to 25 Oct 2026), Broadcom Q4 FY2026 (to 1 Nov 2026), AMD and Intel Q3 2026. Gross margins are adjusted where given (Broadcom's worked out from its adjusted gross profit).",
+ "zh": {
+  "about": {
+   "founders": "黄仁勋、克里斯·马拉科夫斯基、柯蒂斯·普里姆",
+   "hq": "美国加利福尼亚州圣克拉拉",
+   "ceo": "黄仁勋（联合创始人；2026年11月辞职，11月23日复职）",
+   "employees": "约42,000人（2026财年末，2026年1月）",
+   "what": "英伟达设计AI芯片（GPU）、整机AI服务器机柜、网络设备，以及把它们连在一起的CUDA软件。最大客户是建设数据中心的云公司和AI实验室；也销售游戏电脑、汽车和机器人芯片。它没有自己的工厂，芯片由台积电代工。",
+   "story": "1993年三位工程师创立英伟达，为电脑游戏制作3D图形芯片，GeForce显卡让它成为游戏领域龙头。2006年推出CUDA，让图形芯片能做通用计算，后来研究人员发现它非常适合训练AI。2022年底ChatGPT问世后，数据中心芯片需求暴增，英伟达成为全球市值最高的公司之一。2026年11月黄仁勋辞职；董事会两周内请他回归，并就他被外国情报活动针对的报道启动独立调查。"
+  },
+  "segments": [
+   "数据中心",
+   "边缘计算（游戏、电脑、汽车、机器人）"
+  ],
+  "segments_note": "2027财年第三季度（截至2026年10月25日），单位十亿美元。数据中心占销售额93%（同比+110%）；边缘计算增长42%。英伟达未按业务披露利润；总营业利润为775亿美元。",
+  "guidance": [
+   "第四季度营收",
+   "第四季度毛利率",
+   "第四季度营业费用"
+  ],
+  "checkpoints": [
+   {
+    "name": "数据中心销售保持高速增长",
+    "value": "第三季度1,076亿美元，同比+110%",
+    "note": "增长再次加快，第四季度1,300亿美元的指引显示仍在扩张。"
+   },
+   {
+    "name": "毛利率保持在70%以上",
+    "value": "第三季度74.8%；第四季度指引71-72%",
+    "note": "仍非常高，但第四季度指引有所下降。"
+   },
+   {
+    "name": "中国与出口管制",
+    "value": "指引未计入中国数据中心销售",
+    "note": "新出口法案直接影响小，但追踪和审计规定可能拖慢其他地区的销售。"
+   },
+   {
+    "name": "管理层与公司治理信任",
+    "value": "CEO于11月离任又复职；标普降级至AA-",
+    "note": "董事会调查和政府调查仍在进行，对这种规模的公司是少见的风险。"
+   }
+  ],
+  "peers": [
+   "数据中心1,076亿美元（+110%）",
+   "AI芯片223亿美元（+245%），为谷歌等定制芯片",
+   "数据中心85亿美元（+97%），MI450和Helios机柜放量中",
+   "数据中心与AI 73亿美元；代工仍亏损"
+  ],
+  "peers_takeaway": "英伟达规模远超任何对手，增长仍最快、毛利率最高。博通的定制AI芯片是增速最接近它的对手。",
+  "peers_note": "最新已公布季度：英伟达2027财年第三季度（截至2026年10月25日），博通2026财年第四季度（截至2026年11月1日），AMD和英特尔为2026年第三季度。毛利率尽量采用调整后数字（博通按其调整后毛利计算）。"
+ }
+}

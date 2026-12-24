@@ -1,0 +1,298 @@
+{
+ "ticker": "MSFT",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 458.91,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": null,
+ "ytd_pct": null,
+ "range_52w": [
+  349.2,
+  559.15
+ ],
+ "market_cap": "$3.41T",
+ "next_earnings": "27 Jan 2027",
+ "headline": "Microsoft is bouncing back from its worst slide in years, and held flat on 22 Dec while chip stocks fell on a new AI export bill.",
+ "tldr": "Microsoft closed at $458.91 on 22 Dec, up about 7% from its $428.19 low close on 14 Dec but still about 17% below its $555.80 record from 4 Nov. Worries about a Microsoft 365 outage, slower Copilot growth and OpenAI's stalled revenue drove the fall. Citi cut its target to $650 from $680 but kept Buy. Watch $428 as support and about $477 as the first resistance; results come on 27 Jan 2027.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The stock has steadied, but Morgan Stanley warned that software companies risk a disappointing December quarter. Expect choppy trading until the 27 Jan results."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "Azure grew 48% last quarter and the commercial backlog rose 73% to $677B. The main risks are very heavy AI spending (over $50B this quarter) and how much depends on OpenAI."
+ },
+ "levels": {
+  "support": 428,
+  "resistance": 477,
+  "text": "Support at the 14 Dec low close of about $428; resistance near $477, where the stock sat on 1 Dec, then the $500 area."
+ },
+ "news": [
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Flat while chip stocks sink on export bill",
+   "text": "On 22 Dec Microsoft closed up 0.03% at $458.91 while the Nasdaq fell 1.1% and Nvidia and AMD dropped about 5-6% after Congress passed AI chip export limits.",
+   "detail": "Why it matters: investors see Microsoft's cloud and software income as less exposed to export rules than chipmakers.",
+   "source": "Kalkine Media",
+   "url": "https://kalkine.com/news/technology/why-microsofts-nasdaqmsft-flat-close-has-traders-weighing-azure-against-the-chip-sell-off"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "am",
+   "title": "Citi trims target to $650, keeps Buy",
+   "text": "Citi cut its target from $680 to $650 on 18 Dec, citing a modest risk to Microsoft 365 growth in the December quarter.",
+   "detail": "Why it matters: even after the cut, the target is about 44% above the 18 Dec close, so Citi sees the drop as overdone.",
+   "source": "TIKR",
+   "url": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Rebound from a 19-week low",
+   "text": "The stock jumped 2.95% to $452.15 on 18 Dec on heavy volume, after hitting its lowest level since July on 14-15 Dec.",
+   "detail": "Why it matters: the six-week slide of about 23% may have found a floor near $428.",
+   "source": "Gotrade",
+   "url": "https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-21-2026/"
+  },
+  {
+   "tag": "Product",
+   "tone": "neu",
+   "title": "Faster move to quantum-safe security",
+   "text": "On 18 Dec Microsoft moved its deadline for switching key products to hybrid post-quantum cryptography from 2029 to the end of 2027, and joined the Post-Quantum Cryptography Alliance.",
+   "detail": "Why it matters: it supports the security business, which Citi expects to reach about $33B in yearly revenue.",
+   "source": "Gotrade",
+   "url": "https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-21-2026/"
+  },
+  {
+   "tag": "Deal",
+   "tone": "down",
+   "title": "OpenAI worries weigh on the stock",
+   "text": "OpenAI's yearly revenue rate reportedly stalled near $50B in November, about 20% below its internal goal. OpenAI brought Microsoft about $10.0B of revenue last quarter.",
+   "detail": "Why it matters: OpenAI is a big Azure customer and Microsoft owns about 24% of it, so its slowdown hits Microsoft too.",
+   "source": "The Optimist",
+   "url": "https://theoptimist.news/microsoft-stock-price-forecast/"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "The Information reported Microsoft held back its paid Microsoft 365 Copilot seat count (about 38 million at end-September) because growth slowed sharply.",
+   "source": "TIKR (citing The Information)",
+   "url": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 636.55,
+  "high": 870.0,
+  "low": 440.0,
+  "ratings": {
+   "Buy": 55,
+   "Hold": 3,
+   "Sell": 0
+  },
+  "note": "Investing.com data: 58 ratings. Citi cut to $650 from $680 (Buy) on 18 Dec; Morgan Stanley kept $650 and named it a 2027 top pick; JPMorgan $625 Overweight; Tigress $710."
+ },
+ "fundamentals_period": "Q1 FY2027 (reported 28 Oct 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$92.3B (+19% y/y)",
+   "Bullish"
+  ],
+  [
+   "Azure revenue",
+   "$33.2B (+48% y/y)",
+   "Bullish"
+  ],
+  [
+   "Non-GAAP EPS",
+   "$4.89 (+18% y/y)",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "68%",
+   "Neutral"
+  ],
+  [
+   "Capital spending",
+   "$45.2B; over $50B guided for Q2",
+   "Bearish"
+  ],
+  [
+   "Q2 guidance",
+   "Revenue $96.0-97.1B; Azure +49-50%",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Azure",
+    "kind": "Cloud computing",
+    "what": "Microsoft's cloud platform; revenue grew 48% to $33.2B last quarter.",
+    "date": "On sale",
+    "src": "Zacks",
+    "url": "https://www.zacks.com/stock/news/3018768/microsoft-q1-earnings-beat-estimates-as-cloud-accelerates"
+   },
+   {
+    "name": "Microsoft 365 Copilot",
+    "kind": "AI assistant for work",
+    "what": "Paid AI add-on for Office apps, with about 38 million paid seats reported.",
+    "date": "On sale",
+    "src": "TIKR",
+    "url": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how"
+   },
+   {
+    "name": "Maia 200",
+    "kind": "In-house AI chip",
+    "what": "Microsoft's own AI chip, already running Copilot and OpenAI models in Azure.",
+    "date": "In use",
+    "src": "The Next Web",
+    "url": "https://thenextweb.com/news/microsoft-maia-300-ai-chip-2027"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Maia 300",
+    "kind": "In-house AI inference chip",
+    "status": "Announced",
+    "what": "Third-generation chip on TSMC N2P with HBM4; Microsoft plans to make Maia its main AI engine, at gigawatt scale.",
+    "date": "2027",
+    "src": "The Next Web",
+    "url": "https://thenextweb.com/news/microsoft-maia-300-ai-chip-2027"
+   },
+   {
+    "name": "Post-quantum cryptography tools",
+    "kind": "Security software",
+    "status": "Announced",
+    "what": "New tools to help customers get ready for quantum-safe encryption.",
+    "date": "Early 2027",
+    "src": "Gotrade",
+    "url": "https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-21-2026/"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "31 Dec 2026",
+   "Fiscal Q2 ends"
+  ],
+  [
+   "27 Jan 2027",
+   "Fiscal Q2 results (consensus EPS about $4.85)"
+  ],
+  [
+   "Late Jan 2027",
+   "Cryptography roadmap update"
+  ],
+  [
+   "2027",
+   "Maia 300 chip roll-out"
+  ]
+ ],
+ "sources": "Kalkine Media, The Union Star, Gotrade, TIKR, The Optimist, Zacks, The Motley Fool, Trading Economics, The Next Web",
+ "zh": {
+  "headline": "微软正从多年来最严重的一轮下跌中回升；12月22日芯片股因新的AI出口法案下跌时，微软基本持平。",
+  "tldr": "微软12月22日收于458.91美元，比12月14日428.19美元的低点收盘价高约7%，但仍比11月4日555.80美元的纪录低约17%。下跌原因包括Microsoft 365宕机、Copilot增长放缓以及OpenAI收入停滞的担忧。花旗把目标价从680美元下调到650美元，但维持买入。支撑看428美元，第一阻力约477美元；业绩2027年1月27日公布。",
+  "short_term_text": "股价已经企稳，但摩根士丹利警告软件公司12月季度可能令人失望。在1月27日业绩前，预计会来回震荡。",
+  "long_term_text": "上季度Azure增长48%，商业订单储备增长73%至6770亿美元。主要风险是AI投入非常大（本季度超过500亿美元）以及对OpenAI的依赖。",
+  "levels_text": "支撑在12月14日约428美元的低点收盘价；阻力在12月1日所处的约477美元，其次是500美元附近。",
+  "news": [
+   {
+    "tag": "市场",
+    "title": "芯片股因出口法案大跌，微软持平",
+    "text": "12月22日微软微涨0.03%收于458.91美元，同时纳斯达克跌1.1%，国会通过AI芯片出口限制后英伟达和AMD跌约5-6%。",
+    "detail": "意义：投资者认为微软的云和软件收入受出口规定影响比芯片公司小。"
+   },
+   {
+    "tag": "分析师",
+    "title": "花旗目标价下调至650美元，维持买入",
+    "text": "花旗12月18日把目标价从680美元下调到650美元，理由是12月季度Microsoft 365增长存在一定风险。",
+    "detail": "意义：即便下调，目标价仍比12月18日收盘价高约44%，花旗认为跌幅过大。"
+   },
+   {
+    "tag": "市场",
+    "title": "从19周低点反弹",
+    "text": "12月14-15日跌到7月以来最低后，12月18日放量上涨2.95%至452.15美元。",
+    "detail": "意义：约六周、约23%的下跌可能已在428美元附近见底。"
+   },
+   {
+    "tag": "产品",
+    "title": "加快转向抗量子安全",
+    "text": "12月18日微软把关键产品切换到混合后量子加密的期限从2029年提前到2027年底，并加入后量子密码联盟。",
+    "detail": "意义：这支持其安全业务，花旗预计该业务年收入约330亿美元。"
+   },
+   {
+    "tag": "交易",
+    "title": "OpenAI担忧拖累股价",
+    "text": "据报道，OpenAI 11月的年化收入停在约500亿美元，比内部目标低约20%。上季度OpenAI为微软带来约100亿美元收入。",
+    "detail": "意义：OpenAI是Azure大客户，微软持股约24%，它放缓也会影响微软。"
+   }
+  ],
+  "unconfirmed": [
+   "据The Information报道，由于增长明显放缓，微软没有公布Microsoft 365 Copilot付费席位数（9月底约3800万）。"
+  ],
+  "analyst_note": "Investing.com数据：共58个评级。花旗12月18日把目标价从680美元下调到650美元（买入）；摩根士丹利维持650美元并将其列为2027年首选股；摩根大通625美元增持；Tigress 710美元。",
+  "fundamentals_period": "2027财年第一季度（2026年10月28日公布）",
+  "fundamentals_labels": [
+   "收入",
+   "Azure收入",
+   "非GAAP每股收益",
+   "毛利率",
+   "资本开支",
+   "第二季度指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "云计算",
+     "what": "微软的云平台；上季度收入增长48%至332亿美元。",
+     "date": "在售"
+    },
+    {
+     "kind": "办公AI助手",
+     "what": "Office应用的付费AI附加服务，据报道约有3800万付费席位。",
+     "date": "在售"
+    },
+    {
+     "kind": "自研AI芯片",
+     "what": "微软自研AI芯片，已在Azure中运行Copilot和OpenAI模型。",
+     "date": "已在使用"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "自研AI推理芯片",
+     "status": "已宣布",
+     "what": "第三代芯片，采用台积电N2P工艺和HBM4；微软计划让Maia成为主要AI算力，规模达吉瓦级。",
+     "date": "2027年"
+    },
+    {
+     "kind": "安全软件",
+     "status": "已宣布",
+     "what": "帮助客户为抗量子加密做准备的新工具。",
+     "date": "2027年初"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2026年12月31日",
+    "财年第二季度结束"
+   ],
+   [
+    "2027年1月27日",
+    "财年第二季度业绩（市场预期每股收益约4.85美元）"
+   ],
+   [
+    "2027年1月下旬",
+    "加密路线图更新"
+   ],
+   [
+    "2027年",
+    "Maia 300芯片部署"
+   ]
+  ]
+ }
+}

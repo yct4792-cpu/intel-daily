@@ -1,0 +1,276 @@
+{
+ "ticker": "SNOW",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 294.88,
+ "price_date": "18 Dec 2026",
+ "week_change_pct": 11.3,
+ "ytd_pct": null,
+ "range_52w": [
+  118.3,
+  384.56
+ ],
+ "market_cap": "~$105B (est.)",
+ "next_earnings": "24 Feb 2027",
+ "headline": "Snowflake rose 11% last week as analysts named it a top software pick for 2027, building on a strong December quarter report. This week has been quiet so far, with the stock slipping back under its 50-day average.",
+ "tldr": "SNOW closed the week of 14 Dec at $294.88, up 11.3%, recovering most of its post-earnings dip. Growth is speeding up (product revenue +45%) and the full-year outlook was raised, but margins are falling as AI costs rise. On 22-23 Dec it traded around $294 and dipped below its 50-day average near $307. Watch $273 support and the $301-$307 zone.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The stock is stuck between its recent $273 low and the $301-$307 zone. No company news is due before the 24 Feb results, so it may follow the software sector."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "Growth has sped up for four quarters in a row and AI products are adding customers. The risks are lower gross margins, ongoing losses and a high valuation."
+ },
+ "levels": {
+  "support": 273.0,
+  "resistance": 307.0,
+  "text": "Support near last week's $272.87 low; resistance near $301 (20-day high) and the ~$307 50-day average."
+ },
+ "news": [
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Up 11% on top-pick lists",
+   "text": "SNOW gained 11.28% in the week to 18 Dec, closing at $294.88. It was named among six software top picks for a comeback in 2027 and as one of AI's clearest software winners.",
+   "detail": "Why it matters: sentiment on the stock has turned positive again after the early-December sell-off.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309262185"
+  },
+  {
+   "tag": "Earnings",
+   "tone": "am",
+   "title": "Strong sales, earnings miss, margin squeeze",
+   "text": "Fiscal Q3 revenue rose 43% to $1.74B and product revenue 45% to $1.68B, beating forecasts. Adjusted EPS of $0.57 missed $0.60 and product gross margin fell to 72.6% from 76%.",
+   "detail": "Why it matters: growth is accelerating, but AI workloads cost more to run, which hurts margins.",
+   "source": "MarketWatch via Morningstar",
+   "url": "https://www.morningstar.com/news/marketwatch/20261203134/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss"
+  },
+  {
+   "tag": "Deal",
+   "tone": "up",
+   "title": "Bigger Microsoft Azure deal and new CFO",
+   "text": "Snowflake expanded its Microsoft partnership with a multibillion-dollar Azure commitment over about five years, up from $1B before. Brad Floering became CFO on 1 Dec after Brian Robins stepped down.",
+   "detail": "Why it matters: deeper cloud ties help sales reach; the CFO change is a transition to watch.",
+   "source": "MarketWatch via Morningstar",
+   "url": "https://www.morningstar.com/news/marketwatch/20261203134/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "up",
+   "title": "Citi lifts target to $500",
+   "text": "Citi raised its target to $500 from $470 and kept Buy. Morgan Stanley, Stifel and Bernstein trimmed targets; TD Cowen later named SNOW a best idea for 2027 with a $450 target.",
+   "detail": "Why it matters: most of Wall Street stays positive despite the margin cut.",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/snow-stock-gets-outstanding-verdict-from-mizuho-after-q3-citi-says-ai-flywheel-is-expanding/cN55tvOR9A4"
+  },
+  {
+   "tag": "Product",
+   "tone": "up",
+   "title": "CoWork agent passes 8,500 accounts",
+   "text": "CoWork, the work agent for business users, is used by over 8,500 accounts after adding 2,700 in the quarter. AI work drove about half of the recent growth speed-up.",
+   "detail": "Why it matters: shows new AI products are turning into real usage and revenue.",
+   "source": "Journal Arta",
+   "url": "https://journalarta.com/en/2026/12/10/snowflakes-accelerating-growth-meets-a-stock-sell-off/"
+  }
+ ],
+ "unconfirmed": [],
+ "analysts": {
+  "consensus_target": 431.24,
+  "high": 540.0,
+  "low": 300.0,
+  "ratings": {
+   "Buy": 44,
+   "Hold": 5,
+   "Sell": 0
+  },
+  "note": "Citi raised to $500 (Buy) and TD Cowen picked SNOW as a best idea for 2027 at $450; Morgan Stanley, Stifel and Bernstein trimmed targets after the margin cut. Counts from Longbridge's 49-firm survey."
+ },
+ "fundamentals_period": "Q3 FY2027 (reported 2 Dec 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$1.74B (+43% y/y)",
+   "Bullish"
+  ],
+  [
+   "Product revenue",
+   "$1.68B (+45% y/y)",
+   "Bullish"
+  ],
+  [
+   "Adjusted EPS",
+   "$0.57 (est. $0.60)",
+   "Bearish"
+  ],
+  [
+   "Product gross margin",
+   "72.6% (76% a year ago)",
+   "Bearish"
+  ],
+  [
+   "Net revenue retention",
+   "129%",
+   "Bullish"
+  ],
+  [
+   "FY2027 product revenue guide",
+   "$6.23B (+39%), raised",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Snowflake CoCo",
+    "kind": "AI coding agent for data teams",
+    "what": "Writes and runs data work; CoCo Automations is generally available and over 12,100 accounts use CoCo.",
+    "date": "Available now",
+    "src": "MarketWatch via Morningstar",
+    "url": "https://www.morningstar.com/news/marketwatch/20261203134/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss"
+   },
+   {
+    "name": "Snowflake CoWork",
+    "kind": "AI work agent for business users",
+    "what": "Personal agent that answers questions and does tasks on company data; 8,500+ accounts.",
+    "date": "Available now",
+    "src": "Snowflake",
+    "url": "https://www.snowflake.com/en/news/press-releases/expedition-2026-coco-cowork/"
+   }
+  ],
+  "coming": [
+   {
+    "name": "CoCo and CoWork Bots",
+    "kind": "Always-on AI agents",
+    "status": "Announced",
+    "what": "Agents that work in the background and only check in for key decisions.",
+    "date": "Private preview 'soon' (no date)",
+    "src": "Snowflake",
+    "url": "https://www.snowflake.com/en/news/press-releases/expedition-2026-coco-cowork/"
+   },
+   {
+    "name": "Snowflake for Slack, CoCo for Excel and Sheets, Snowflake Mobile",
+    "kind": "AI apps and add-ons",
+    "status": "Announced",
+    "what": "Bring Snowflake agents into Slack, spreadsheets and phones.",
+    "date": "Public preview since Nov 2026",
+    "src": "Snowflake",
+    "url": "https://www.snowflake.com/en/news/press-releases/expedition-2026-coco-cowork/"
+   },
+   {
+    "name": "Snowflake Summit 27",
+    "kind": "Annual conference",
+    "status": "Confirmed",
+    "what": "Main yearly event where new products are usually launched.",
+    "date": "7-10 Jun 2027",
+    "src": "Snowflake",
+    "url": "https://www.snowflake.com/summit/?lang=it"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "24 Feb 2027",
+   "Q4 FY2027 results (after close)"
+  ],
+  [
+   "7-10 Jun 2027",
+   "Snowflake Summit 27, San Francisco"
+  ]
+ ],
+ "sources": "MarketWatch, Longbridge, Stocktwits, Journal Arta, Stock Analysis, Snowflake",
+ "zh": {
+  "headline": "分析师将 Snowflake 列为2027年软件股首选之一，加上12月强劲的季度报告，Snowflake 上周上涨11%。本周至今较平静，股价回落至50日均线下方。",
+  "tldr": "截至12月18日当周 SNOW 收于294.88美元，上涨11.3%，收复了财报后的大部分跌幅。增长在加速（产品收入增长45%）且全年指引上调，但 AI 成本上升导致利润率下滑。12月22-23日股价在294美元附近，跌破约307美元的50日均线。关注273美元支撑及301-307美元区间。",
+  "short_term_text": "股价夹在近期273美元低点与301-307美元区间之间。2月24日财报前没有公司新闻，可能跟随软件板块波动。",
+  "long_term_text": "增长已连续四个季度加速，AI 产品不断吸引新客户。风险是毛利率下降、持续亏损和估值偏高。",
+  "levels_text": "支撑在上周低点272.87美元附近；阻力在301美元（20日高点）和约307美元的50日均线。",
+  "news": [
+   {
+    "tag": "市场",
+    "title": "入选首选名单，周涨11%",
+    "text": "截至12月18日当周 SNOW 上涨11.28%，收于294.88美元。它入选2027年六只反弹首选软件股，并被称为 AI 最明确的软件受益者之一。",
+    "detail": "重要性：经历12月初抛售后，市场情绪重新转为积极。"
+   },
+   {
+    "tag": "财报",
+    "title": "营收强劲、盈利不及预期、利润率承压",
+    "text": "第三财季营收增长43%至17.4亿美元，产品收入增长45%至16.8亿美元，均超预期。调整后每股收益0.57美元，低于预期的0.60美元；产品毛利率从76%降至72.6%。",
+    "detail": "重要性：增长在加速，但 AI 工作负载运行成本更高，拖累利润率。"
+   },
+   {
+    "tag": "合作",
+    "title": "扩大微软 Azure 合作并更换财务长",
+    "text": "Snowflake 扩大与微软的合作，约五年内承诺数十亿美元 Azure 支出，此前为10亿美元。Brian Robins 卸任后，Brad Floering 于12月1日出任财务长。",
+    "detail": "重要性：更紧密的云合作有助销售拓展；财务长更替需关注。"
+   },
+   {
+    "tag": "分析师",
+    "title": "花旗上调目标价至500美元",
+    "text": "花旗将目标价从470美元上调至500美元并维持买入。摩根士丹利、Stifel 和 Bernstein 小幅下调目标价；TD Cowen 随后将 SNOW 列为2027年最佳构想，目标价450美元。",
+    "detail": "重要性：尽管利润率下调，华尔街大多数仍保持乐观。"
+   },
+   {
+    "tag": "产品",
+    "title": "CoWork 用户突破8500个账户",
+    "text": "面向业务人员的 CoWork 智能体已被超过8500个账户使用，本季度新增2700个。AI 业务贡献了近期增长提速的约一半。",
+    "detail": "重要性：表明新 AI 产品正在转化为实际使用和收入。"
+   }
+  ],
+  "unconfirmed": [],
+  "analyst_note": "花旗上调至500美元（买入），TD Cowen 以450美元目标价将 SNOW 列为2027年最佳构想；利润率下调后，摩根士丹利、Stifel 和 Bernstein 小幅下调目标价。评级数量来自 Longbridge 统计的49家机构。",
+  "fundamentals_period": "2027财年第三季度（2026年12月2日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "产品收入",
+   "调整后每股收益",
+   "产品毛利率",
+   "净收入留存率",
+   "2027财年产品收入指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "数据团队 AI 编程智能体",
+     "what": "编写并运行数据任务；CoCo Automations 已全面上市，超过12100个账户在用。",
+     "date": "现已上市"
+    },
+    {
+     "kind": "业务人员 AI 工作智能体",
+     "what": "基于企业数据回答问题、执行任务的个人智能体；超过8500个账户。",
+     "date": "现已上市"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "常驻 AI 智能体",
+     "status": "已宣布",
+     "what": "在后台工作、仅在关键决策时请示的智能体。",
+     "date": "即将私测（无具体日期）"
+    },
+    {
+     "kind": "AI 应用与插件",
+     "status": "已宣布",
+     "what": "将 Snowflake 智能体带入 Slack、电子表格和手机。",
+     "date": "2026年11月起公测"
+    },
+    {
+     "kind": "年度大会",
+     "status": "已确认",
+     "what": "通常发布新产品的年度主要活动。",
+     "date": "2027年6月7-10日"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年2月24日",
+    "2027财年第四季度财报（盘后）"
+   ],
+   [
+    "2027年6月7-10日",
+    "Snowflake Summit 27，旧金山"
+   ]
+  ]
+ }
+}

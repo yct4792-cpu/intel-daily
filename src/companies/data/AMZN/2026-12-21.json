@@ -1,0 +1,284 @@
+{
+ "ticker": "AMZN",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 272.83,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 8.8,
+ "ytd_pct": null,
+ "range_52w": [
+  196.0,
+  287.2
+ ],
+ "market_cap": "~$2.95T (est.)",
+ "next_earnings": "Early Feb 2027 (date not set)",
+ "headline": "Amazon climbed about 9% in five sessions after CEO Andy Jassy said AWS and retail could each become $1 trillion businesses, and Amazon signed a 20-year nuclear power deal with Vistra.",
+ "tldr": "AMZN closed at $272.83 on 22 Dec, up 1.2% on a down day for the S&P 500, and roughly 9% above the 15 Dec close. The rally came from Jassy's long-term AWS comments, analyst target raises and AI-power deals. The worry is spending: about $220B of capex in 2026 and 'meaningfully more' in 2027, with free cash flow negative. Watch $260 as support and the $284-$287 record zone as resistance.",
+ "short_term": {
+  "view": "Bullish",
+  "text": "Momentum and analyst support are strong going into the holidays. A move toward the $284 record close is possible, though thin holiday trading can exaggerate moves."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "AWS is growing about 39% with a $578B backlog, and its own chips lower costs. The risk is whether the huge AI spending pays back in time."
+ },
+ "levels": {
+  "support": 260.0,
+  "resistance": 284.02,
+  "text": "Support near $260 (old pivot); resistance at the $284.02 record close and $287.20 high."
+ },
+ "news": [
+  {
+   "tag": "Deal",
+   "tone": "neu",
+   "title": "20-year nuclear power deal with Vistra",
+   "text": "On 21 Dec Amazon agreed to buy 1,872 MW from Vistra's Beaver Valley nuclear plant for 20 years, starting 1 Jan 2027. It will also help fund studies for up to 960 MW of new X-energy small reactors.",
+   "detail": "Why it matters: it locks in steady power for AI data centres; the price was not disclosed.",
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/"
+  },
+  {
+   "tag": "People",
+   "tone": "am",
+   "title": "Jassy sees two $1 trillion businesses",
+   "text": "Andy Jassy said AWS and retail could each reach $1 trillion in yearly revenue, AWS within 10-20 years. He also said 2027 capex will be 'meaningfully more' than about $220B in 2026.",
+   "detail": "Why it matters: a big long-term goal, but it comes with even larger spending.",
+   "source": "Benzinga via Longbridge",
+   "url": "https://longbridge.com/news/309021114"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Stock jumps 3.7% on 17 Dec",
+   "text": "Shares rose 3.7% to $259.43 after Jassy's comments and a multibillion-dollar AWS laser-chip supply deal with STMicroelectronics. A New York City delivery-worker bill was a negative.",
+   "detail": "Why it matters: the move broke the stock out of a month-long slide.",
+   "source": "The Cerbat Gem",
+   "url": "https://www.thecerbatgem.com/2026/12/17/amazon-com-nasdaqamzn-stock-jumps-3-7-heres-why.html"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "up",
+   "title": "TD Cowen lifts target to $360",
+   "text": "TD Cowen raised its target to $360 from $340. JPMorgan expects AWS growth of 42% in Q4 and 43% in 2027.",
+   "detail": "Why it matters: analysts expect AWS growth to keep speeding up.",
+   "source": "IBTimes AU",
+   "url": "https://www.ibtimes.com.au/amazon-shares-rise-aws-growth-ai-spending-1880974"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Gains while the market dips",
+   "text": "On 22 Dec AMZN rose 1.19% to $272.83 while the S&P 500 fell 0.42%.",
+   "detail": "Why it matters: relative strength into year-end; no single news item was cited.",
+   "source": "Mcgoo Magazine",
+   "url": "https://www.mcgoo.com.au/amazon-stock-jumps-1-19-to-272-83-as-shares-beat-a-weaker-market-inside-tuesdays-full-trading-range/"
+  }
+ ],
+ "unconfirmed": [],
+ "analysts": {
+  "consensus_target": 326.65,
+  "high": 405.0,
+  "low": 230.0,
+  "ratings": {
+   "Buy": 60,
+   "Hold": 3,
+   "Sell": 0
+  },
+  "note": "TD Cowen raised to $360 (from $340); RBC ($330) and Rosenblatt ($360) reiterated after re:Invent; Goldman keeps a $370 target. Counts are from Longbridge's 67-firm survey (4 with no rating)."
+ },
+ "fundamentals_period": "Q3 2026 (reported 29 Oct 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$201.9B (+12% y/y)",
+   "Neutral"
+  ],
+  [
+   "AWS revenue",
+   "$46.0B (+39% y/y)",
+   "Bullish"
+  ],
+  [
+   "Operating income",
+   "$28.1B (13.9% margin, record)",
+   "Bullish"
+  ],
+  [
+   "EPS",
+   "$1.89 (est. $1.97)",
+   "Neutral"
+  ],
+  [
+   "Q4 guide",
+   "Sales $240B-$247B; op. income $28.5B-$33.5B",
+   "Neutral"
+  ],
+  [
+   "Free cash flow (TTM)",
+   "-$42.4B (capex ~$220B in 2026)",
+   "Bearish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Trainium3 UltraServers",
+    "kind": "AI training chips (AWS)",
+    "what": "AWS's first 3nm AI chip, up to 144 chips per server; used by Anthropic and others.",
+    "date": "Generally available since Dec 2025",
+    "src": "Amazon",
+    "url": "https://press.aboutamazon.com/2025/12/trainium3-ultraservers-now-available-enabling-customers-to-train-and-deploy-ai-models-faster-at-lower-cost"
+   },
+   {
+    "name": "Ergo",
+    "kind": "Open-weight AI model",
+    "what": "Amazon's first in-house open-weight model for coding and agent work, priced at $1/$3.",
+    "date": "Launched at re:Invent, Dec 2026",
+    "src": "IBTimes AU",
+    "url": "https://www.ibtimes.com.au/amazon-shares-fall-ai-chips-ergo-model-1879744"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Trainium4",
+    "kind": "AI chip (AWS)",
+    "status": "Announced",
+    "what": "Tracking to 10x the compute of Trainium3, with 5x memory bandwidth.",
+    "date": "Shipments ramp 2H 2027",
+    "src": "IBTimes AU",
+    "url": "https://www.ibtimes.com.au/amazon-shares-fall-ai-chips-ergo-model-1879744"
+   },
+   {
+    "name": "Beaver Valley nuclear power",
+    "kind": "Data-centre power supply",
+    "status": "Confirmed",
+    "what": "1,872 MW from Vistra over 20 years, full amount by 2029.",
+    "date": "Starts 1 Jan 2027",
+    "src": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/"
+   },
+   {
+    "name": "Amazon Leo",
+    "kind": "Satellite internet",
+    "status": "Expected",
+    "what": "Starlink rival with beta users and airline deals (JetBlue, Delta); pricing not yet announced.",
+    "date": "Commercial start not confirmed",
+    "src": "Light Reading",
+    "url": "https://www.lightreading.com/satellite/amazon-leo-inches-toward-service-launch"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "1 Jan 2027",
+   "Vistra nuclear power supply begins"
+  ],
+  [
+   "Early Feb 2027",
+   "Q4 2026 results"
+  ],
+  [
+   "2H 2027",
+   "Trainium4 shipments ramp"
+  ]
+ ],
+ "sources": "Stock Analysis, Benzinga, IBTimes AU, TradingNEWS, Longbridge, Amazon",
+ "zh": {
+  "headline": "首席执行官 Andy Jassy 表示 AWS 和零售业务各自可能成为万亿美元业务，加上亚马逊与 Vistra 签署20年核电协议，亚马逊股价五个交易日上涨约9%。",
+  "tldr": "AMZN 12月22日收于272.83美元，在标普500下跌的一天上涨1.2%，较12月15日收盘价高约9%。上涨来自 Jassy 对 AWS 的长期表态、分析师上调目标价以及 AI 电力合作。担忧在于支出：2026年资本开支约2200亿美元，2027年将'显著更多'，自由现金流为负。关注260美元支撑和284-287美元历史高位阻力。",
+  "short_term_text": "进入假期前动能和分析师支持都很强，有望冲击284美元的历史收盘高点，但假期成交清淡可能放大波动。",
+  "long_term_text": "AWS 增长约39%，积压订单达5780亿美元，自研芯片降低成本。风险在于巨额 AI 投入能否及时回本。",
+  "levels_text": "支撑在260美元附近（前枢轴位）；阻力在284.02美元历史收盘高点和287.20美元高点。",
+  "news": [
+   {
+    "tag": "合作",
+    "title": "与 Vistra 签署20年核电协议",
+    "text": "12月21日，亚马逊同意在20年内从 Vistra 的 Beaver Valley 核电站购买1872兆瓦电力，2027年1月1日起供电。亚马逊还将资助最多960兆瓦 X-energy 小型反应堆的研究。",
+    "detail": "重要性：为 AI 数据中心锁定稳定电力；价格未披露。"
+   },
+   {
+    "tag": "人物",
+    "title": "Jassy 预见两个万亿美元业务",
+    "text": "Andy Jassy 表示 AWS 和零售业务年营收各自可能达到1万亿美元，AWS 将在10-20年内实现。他还表示2027年资本开支将'显著高于'2026年的约2200亿美元。",
+    "detail": "重要性：长期目标宏大，但伴随更大规模的支出。"
+   },
+   {
+    "tag": "市场",
+    "title": "12月17日股价跳涨3.7%",
+    "text": "受 Jassy 言论及 AWS 与意法半导体数十亿美元激光芯片供应协议推动，股价上涨3.7%至259.43美元。纽约市外卖骑手法案是利空。",
+    "detail": "重要性：此举使股价摆脱了长达一个月的下跌。"
+   },
+   {
+    "tag": "分析师",
+    "title": "TD Cowen 上调目标价至360美元",
+    "text": "TD Cowen 将目标价从340美元上调至360美元。摩根大通预计 AWS 第四季度增长42%，2027年增长43%。",
+    "detail": "重要性：分析师预计 AWS 增长将继续加速。"
+   },
+   {
+    "tag": "市场",
+    "title": "大盘下跌时逆势上涨",
+    "text": "12月22日 AMZN 上涨1.19%至272.83美元，而标普500下跌0.42%。",
+    "detail": "重要性：年底前表现相对强势；未有单一新闻驱动。"
+   }
+  ],
+  "unconfirmed": [],
+  "analyst_note": "TD Cowen 将目标价从340美元上调至360美元；re:Invent 后 RBC（330美元）和 Rosenblatt（360美元）重申评级；高盛维持370美元目标价。评级数量来自 Longbridge 统计的67家机构（4家无评级）。",
+  "fundamentals_period": "2026年第三季度（2026年10月29日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "AWS 营收",
+   "营业利润",
+   "每股收益",
+   "第四季度指引",
+   "自由现金流（过去12个月）"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "AI 训练芯片（AWS）",
+     "what": "AWS 首款3纳米 AI 芯片，每台服务器最多144颗芯片；Anthropic 等客户在用。",
+     "date": "2025年12月起全面上市"
+    },
+    {
+     "kind": "开放权重 AI 模型",
+     "what": "亚马逊首个自研开放权重模型，面向编程和智能体任务，定价1美元/3美元。",
+     "date": "2026年12月 re:Invent 发布"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "AI 芯片（AWS）",
+     "status": "已宣布",
+     "what": "算力有望达到 Trainium3 的10倍，内存带宽5倍。",
+     "date": "2027年下半年放量出货"
+    },
+    {
+     "kind": "数据中心电力供应",
+     "status": "已确认",
+     "what": "20年内从 Vistra 获得1872兆瓦电力，2029年达到全量。",
+     "date": "2027年1月1日开始"
+    },
+    {
+     "kind": "卫星互联网",
+     "status": "预期",
+     "what": "对标 Starlink，已有测试用户及航空公司合作（JetBlue、达美）；尚未公布价格。",
+     "date": "商用时间未确认"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年1月1日",
+    "Vistra 核电开始供电"
+   ],
+   [
+    "2027年2月初",
+    "2026年第四季度财报"
+   ],
+   [
+    "2027年下半年",
+    "Trainium4 放量出货"
+   ]
+  ]
+ }
+}

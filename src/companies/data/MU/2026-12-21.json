@@ -1,0 +1,311 @@
+{
+ "ticker": "MU",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 773.91,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 4.1,
+ "ytd_pct": 171.1,
+ "range_52w": [
+  245.0,
+  1255.0
+ ],
+ "market_cap": "$875B",
+ "next_earnings": null,
+ "headline": "Micron posted another record quarter ($63.6B revenue) and guided higher, but the stock fell on a softer NAND outlook and then on the China chip export bill.",
+ "tldr": "Micron closed at $773.91 on 22 Dec, down 3.3% on the day but still up about 4% over five trading days. Results on 17 Dec beat forecasts and HBM is sold out for 2027, yet management warned that export rules and weak consumer demand hit near-term NAND demand. Watch the export bill (decision due around 2 Jan) and memory price trends. Key levels: about $743 support and $860 resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "Earnings were strong, but the market is worried memory prices have peaked. Expect swings between roughly $740 and $860 until the export bill is settled."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "HBM is sold out for 2027, and Micron sees tight supply through 2027-2028 with new fabs coming from mid-2027. The risk is a classic memory down-cycle once new capacity arrives."
+ },
+ "levels": {
+  "support": 743,
+  "resistance": 860,
+  "text": "Support near $743 (15 Dec close, near Tuesday's $748 low); resistance at $860, the post-earnings high close on 17 Dec."
+ },
+ "news": [
+  {
+   "tag": "Earnings",
+   "tone": "up",
+   "title": "Record quarter and higher guidance",
+   "text": "Fiscal Q1 revenue was $63.6B (+366% y/y) with EPS of $39.93. Micron guided Q2 to about $68B and EPS of $43.50.",
+   "detail": "Why it matters: profits are still rising fast, and HBM supply for 2027 is already sold out.",
+   "source": "Micron (prepared remarks)",
+   "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "Stock slips on NAND caution",
+   "text": "Shares fell 6.2% on 18 Dec after the CEO said export rules and weak consumer demand would have a \"more pronounced impact on near-term NAND demand.\"",
+   "detail": "Why it matters: investors fear the memory cycle is turning, even with record numbers.",
+   "source": "Finviz (Reuters)",
+   "url": "https://finviz.com/news/435149/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+  },
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Export bill hits chip stocks",
+   "text": "Micron fell 3.26% to $773.91 on 22 Dec after Congress sent a China chip export bill to Trump.",
+   "detail": "Why it matters: tighter China rules could cut demand from Chinese customers and AI projects.",
+   "source": "The Union Star",
+   "url": "https://www.theunionstar.com/micron-stock-price-drops-as-ai-chip-curbs-rock-wall-street-what-mus-773-91-close-signals-for-investors-next/"
+  },
+  {
+   "tag": "Deal",
+   "tone": "up",
+   "title": "Another $36B for buybacks",
+   "text": "The board added $36B to the share buyback, leaving about $52B available; Micron bought about $19B since buybacks restarted on 9 Dec.",
+   "detail": "Why it matters: huge buybacks can support the price during pullbacks.",
+   "source": "Micron (prepared remarks)",
+   "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "am",
+   "title": "Targets cut, but most still say Buy",
+   "text": "Stifel says investors are too pessimistic and keeps a $1,000 target; BofA raised its target to $1,100 and named Micron a top pick for 2027. GF Securities cut to Hold on 21 Dec.",
+   "detail": "Why it matters: views are splitting on how long the memory boom lasts.",
+   "source": "OnInvest",
+   "url": "https://en.oninvest.com/article/micron-s-stock-is-falling-why-does-an-analyst-see-growth-potential-of-nearly-30"
+  }
+ ],
+ "unconfirmed": [],
+ "analysts": {
+  "consensus_target": 1333.59,
+  "high": 3000.0,
+  "low": 361.0,
+  "ratings": {
+   "Buy": 39,
+   "Hold": 6
+  },
+  "note": "MarketBeat average target is about 72% above the price. Recent moves: Argus cut to $1,200 (Buy), GF Securities downgraded to Hold ($809) and Huatai to Add on 21 Dec; BofA $1,100 (Buy); Morgan Stanley and Stifel at $1,000 (Buy)."
+ },
+ "fundamentals_period": "Q1 FY2027 (reported 17 Dec 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$63.6B (+366% y/y, record)",
+   "Bullish"
+  ],
+  [
+   "DRAM / NAND",
+   "$46.5B (+330%) / $16.6B (+505%)",
+   "Bullish"
+  ],
+  [
+   "Gross margin (non-GAAP)",
+   "87.0% (flat q/q)",
+   "Neutral"
+  ],
+  [
+   "EPS (non-GAAP)",
+   "$39.93 (+737% y/y)",
+   "Bullish"
+  ],
+  [
+   "Free cash flow",
+   "$36.5B (record)",
+   "Bullish"
+  ],
+  [
+   "Q2 guidance",
+   "$68B +/- $1.5B revenue, EPS $43.50",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "HBM4",
+    "kind": "AI high-bandwidth memory",
+    "what": "Memory stacked beside AI GPUs; ramping now and sold out for calendar 2027.",
+    "date": "Ramping; to pass HBM3E bit shipments in early 2027",
+    "src": "Micron",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+   },
+   {
+    "name": "1-gamma DRAM",
+    "kind": "DRAM process node",
+    "what": "Micron's newest DRAM node, already over two-thirds of DRAM bit output.",
+    "date": "In volume production for over a year",
+    "src": "Micron",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+   },
+   {
+    "name": "G9 276-layer NAND",
+    "kind": "NAND flash",
+    "what": "Current NAND node, more than half of NAND bit shipments.",
+    "date": "Shipping",
+    "src": "Micron",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+   }
+  ],
+  "coming": [
+   {
+    "name": "HBM4E",
+    "kind": "AI high-bandwidth memory",
+    "status": "Sampling",
+    "what": "Next HBM version, sampling to several customers; 2028 AI accelerators will use more of it.",
+    "date": "Sampling now; volume later",
+    "src": "Micron",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+   },
+   {
+    "name": "1-delta DRAM",
+    "kind": "DRAM process node",
+    "status": "Confirmed",
+    "what": "Next DRAM node after 1-gamma.",
+    "date": "2H 2027",
+    "src": "Micron",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+   },
+   {
+    "name": "ID1 fab, Idaho",
+    "kind": "New memory fab",
+    "status": "Confirmed",
+    "what": "First new US fab to add DRAM output.",
+    "date": "Mid-2027 first wafers",
+    "src": "Micron",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+   },
+   {
+    "name": "G11 NAND",
+    "kind": "NAND flash",
+    "status": "Confirmed",
+    "what": "Next NAND node after G9.",
+    "date": "2H 2027 ramp",
+    "src": "Micron",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "2 Jan 2027",
+   "Likely deadline for Trump to sign or veto the export bill"
+  ],
+  [
+   "Early 2027",
+   "HBM4 shipments expected to pass HBM3E"
+  ],
+  [
+   "Mid-2027",
+   "Idaho ID1 fab first wafer output"
+  ]
+ ],
+ "sources": "Micron prepared remarks, Finviz (Reuters), The Union Star, OnInvest, MarketBeat, StockAnalysis, 24/7 Wall St",
+ "zh": {
+  "headline": "美光又一个季度创纪录（营收636亿美元）并上调指引，但因NAND前景偏弱、随后又受对华芯片出口法案影响，股价下跌。",
+  "tldr": "美光12月22日收于773.91美元，当日跌3.3%，但五个交易日仍涨约4%。12月17日财报超预期，2027年HBM已售罄，但管理层警告出口规则和消费需求疲软将影响近期NAND需求。关注出口法案（约1月2日前决定）和存储价格走势。关键价位：支撑约743美元，阻力860美元。",
+  "short_term_text": "财报强劲，但市场担心存储价格已见顶。在出口法案落定前，预计股价在约740至860美元之间波动。",
+  "long_term_text": "2027年HBM已售罄，美光预计2027-2028年供应偏紧，新晶圆厂从2027年中开始投产。风险是新产能到位后出现典型的存储下行周期。",
+  "levels_text": "支撑约743美元（12月15日收盘，接近周二748美元低点）；阻力860美元，即12月17日财报后的收盘高点。",
+  "news": [
+   {
+    "tag": "财报",
+    "title": "创纪录季度并上调指引",
+    "text": "第一财季营收636亿美元（同比+366%），每股收益39.93美元。第二季度指引营收约680亿美元，每股收益43.50美元。",
+    "detail": "重要性：利润仍在快速增长，2027年HBM供应已全部售出。"
+   },
+   {
+    "tag": "市场",
+    "title": "NAND谨慎言论拖累股价",
+    "text": "CEO表示出口规则和消费需求疲软将对近期NAND需求\"影响更明显\"，股价12月18日下跌6.2%。",
+    "detail": "重要性：即使业绩创纪录，投资者仍担心存储周期见顶。"
+   },
+   {
+    "tag": "政策",
+    "title": "出口法案打压芯片股",
+    "text": "国会将对华芯片出口法案送交特朗普后，美光12月22日下跌3.26%至773.91美元。",
+    "detail": "重要性：更严格的对华规则可能削减中国客户和AI项目需求。"
+   },
+   {
+    "tag": "交易",
+    "title": "再增360亿美元回购",
+    "text": "董事会追加360亿美元回购授权，剩余约520亿美元；自12月9日恢复回购以来已买入约190亿美元。",
+    "detail": "重要性：大规模回购可在回调时支撑股价。"
+   },
+   {
+    "tag": "分析师",
+    "title": "目标价下调，但多数仍为买入",
+    "text": "Stifel认为投资者过于悲观，维持1,000美元目标价；美银上调至1,100美元并列为2027年首选。广发证券12月21日下调至持有。",
+    "detail": "重要性：市场对存储景气能持续多久看法分歧。"
+   }
+  ],
+  "unconfirmed": [],
+  "analyst_note": "MarketBeat平均目标价比现价高约72%。近期：Argus下调至1,200美元（买入）；广发证券12月21日下调至持有（809美元），华泰下调至增持；美银1,100美元（买入）；摩根士丹利和Stifel为1,000美元（买入）。",
+  "fundamentals_period": "2027财年第一季度（2026年12月17日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "DRAM / NAND",
+   "毛利率（非GAAP）",
+   "每股收益（非GAAP）",
+   "自由现金流",
+   "第二季度指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "AI高带宽内存",
+     "what": "与AI GPU封装在一起的内存；正在放量，2027年已售罄。",
+     "date": "放量中；预计2027年初出货量超过HBM3E"
+    },
+    {
+     "kind": "DRAM制程",
+     "what": "美光最新DRAM制程，已占DRAM产出的三分之二以上。",
+     "date": "量产已超过一年"
+    },
+    {
+     "kind": "NAND闪存",
+     "what": "当前NAND制程，占NAND出货量一半以上。",
+     "date": "出货中"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "AI高带宽内存",
+     "status": "送样中",
+     "what": "下一代HBM，正向多家客户送样；2028年的AI加速器将更多采用。",
+     "date": "目前送样，之后量产"
+    },
+    {
+     "kind": "DRAM制程",
+     "status": "已确认",
+     "what": "1-gamma之后的下一代DRAM制程。",
+     "date": "2027年下半年"
+    },
+    {
+     "kind": "新存储晶圆厂",
+     "status": "已确认",
+     "what": "美国首座新增DRAM产出的晶圆厂。",
+     "date": "2027年中首批晶圆"
+    },
+    {
+     "kind": "NAND闪存",
+     "status": "已确认",
+     "what": "G9之后的下一代NAND制程。",
+     "date": "2027年下半年放量"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年1月2日",
+    "特朗普签署或否决出口法案的可能期限"
+   ],
+   [
+    "2027年初",
+    "HBM4出货量预计超过HBM3E"
+   ],
+   [
+    "2027年中",
+    "爱达荷ID1晶圆厂首批晶圆产出"
+   ]
+  ]
+ }
+}

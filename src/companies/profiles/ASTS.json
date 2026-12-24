@@ -1,0 +1,164 @@
+{
+ "ticker": "ASTS",
+ "as_of": "Q3 2026 results (9 Nov 2026)",
+ "about": {
+  "founded": "2017",
+  "founders": "Abel Avellan",
+  "hq": "Midland, Texas, USA",
+  "ceo": "Abel Avellan (founder, chairman and CEO)",
+  "employees": "about 580 (2024, latest figure found)",
+  "what": "AST SpaceMobile is building a network of very large satellites that connect directly to ordinary smartphones, with no special phone or dish. It sells this capacity through mobile carriers such as AT&T, Verizon and Vodafone, and also does work for the US government.",
+  "story": "Abel Avellan started the company in Texas in May 2017 as AST & Science. It listed on Nasdaq in April 2021 by merging with a blank-cheque company, New Providence. Its BlueWalker 3 test satellite launched in September 2022, and the first five BlueBird satellites went up together in September 2024. Carriers and tech firms including Vodafone, Rakuten, AT&T, Verizon and Google have invested, and in 2026 it began testing calls and data on normal phones while it builds and launches more satellites."
+ },
+ "segments": [
+  {
+   "name": "Products (ground and satellite equipment)",
+   "rev": 0.0206,
+   "op": null
+  },
+  {
+   "name": "Services",
+   "rev": 0.0218,
+   "op": null
+  }
+ ],
+ "segments_note": "Q3 2026, $ billions (total $42.3M). Revenue is still tiny and split about evenly between equipment and services; paid phone service has not started yet.",
+ "balance": {
+  "cash_bn": 3.23,
+  "debt_bn": 4.09,
+  "source": "Q3 2026 results release (cash includes restricted cash). No 12-month free cash flow given; nine-month operating cash burn was $0.31B plus $1.15B of capex."
+ },
+ "guidance": [
+  [
+   "2026 revenue",
+   "$150M-$200M (reaffirmed)"
+  ],
+  [
+   "Intermittent US service",
+   "By end of 2026"
+  ],
+  [
+   "Satellites in orbit",
+   "About 45 by mid-2027"
+  ],
+  [
+   "Satellite production",
+   "6 per month from Dec 2026"
+  ]
+ ],
+ "big_holder": "CEO Abel Avellan owns about 20.8% of the economics and about 71.7% of the votes (filing, Mar 2026)",
+ "checkpoints": [
+  {
+   "name": "Launch pace reaches about 45 satellites by mid-2027",
+   "status": "red",
+   "value": "13 in orbit; BlueBirds 14-16 waiting since September",
+   "note": "Hitting 45 needs over 30 more satellites in about six months, and launches depend on SpaceX and a New Glenn rocket that has not flown since May."
+  },
+  {
+   "name": "Paid service starts on time",
+   "status": "amber",
+   "value": "Intermittent service targeted by end-2026; 3 live handoff tests since Nov",
+   "note": "Tests on normal phones work, but paid service has not been confirmed as started."
+  },
+  {
+   "name": "Big carriers sign up",
+   "status": "green",
+   "value": "US AT&T-Verizon-T-Mobile venture picked AST (21 Dec)",
+   "note": "Nearly all US phone users are now in reach, though the deal is non-exclusive and final terms are not signed."
+  },
+  {
+   "name": "Enough money to finish the network",
+   "status": "amber",
+   "value": "~$3.2B cash vs ~$4.1B debt; ~$1.5B spent in 9 months",
+   "note": "Cash covers roughly the next year or two of spending, but more borrowing or new shares are likely."
+  }
+ ],
+ "peers": [
+  {
+   "name": "AST SpaceMobile",
+   "ticker": "ASTS",
+   "rev": "$42.3M",
+   "growth": 188,
+   "gm": null,
+   "focus": "Pre-launch: phone service on 13 satellites in testing"
+  },
+  {
+   "name": "SpaceX (Starlink)",
+   "ticker": "SPCX",
+   "rev": "$14.6B",
+   "growth": 161,
+   "gm": null,
+   "focus": "Connectivity (Starlink) $5.25B, +69%; 13.6M consumer users"
+  },
+  {
+   "name": "Iridium",
+   "ticker": "IRDM",
+   "rev": "$245.7M",
+   "growth": 8,
+   "gm": 70.6,
+   "focus": "2.7M subscribers; being bought by Rocket Lab (close by mid-2027)"
+  },
+  {
+   "name": "Globalstar",
+   "ticker": "GSAT",
+   "rev": "$70.9M",
+   "growth": -4,
+   "gm": 59.0,
+   "focus": "New C-3 satellites; Amazon purchase expected to close in 2027"
+  }
+ ],
+ "peers_takeaway": "AST is the only one aiming broadband straight to normal phones from very large satellites, but it is tiny next to SpaceX, which already sells Starlink to millions. Iridium and Globalstar are profitable niche players now being bought by bigger groups.",
+ "peers_note": "All are quarters to 30 Sep 2026. Iridium and Globalstar gross margins are worked out from their cost lines before depreciation; SpaceX and AST do not give a comparable figure.",
+ "zh": {
+  "about": {
+   "founders": "阿贝尔·阿韦利安（Abel Avellan）",
+   "hq": "美国得克萨斯州米德兰",
+   "ceo": "阿贝尔·阿韦利安（创始人、董事长兼CEO）",
+   "employees": "约580人（2024年，找到的最新数据）",
+   "what": "AST SpaceMobile 正在建设一个由超大型卫星组成的网络，可直接连接普通智能手机，无需特殊手机或天线。它通过 AT&T、Verizon、沃达丰等移动运营商出售这些容量，同时也为美国政府提供服务。",
+   "story": "阿贝尔·阿韦利安于2017年5月在得州创立公司，最初名为 AST & Science。2021年4月通过与空白支票公司 New Providence 合并在纳斯达克上市。2022年9月发射 BlueWalker 3 测试卫星，2024年9月首批五颗 BlueBird 卫星一同升空。沃达丰、乐天、AT&T、Verizon 和谷歌等都曾投资；2026年公司开始在普通手机上测试通话和数据，同时继续制造和发射更多卫星。"
+  },
+  "segments": [
+   "产品（地面与卫星设备）",
+   "服务"
+  ],
+  "segments_note": "2026年第三季度，单位：十亿美元（总收入4230万美元）。收入仍很小，设备和服务大约各占一半；付费手机服务尚未开始。",
+  "guidance": [
+   "2026年收入",
+   "美国间歇性服务",
+   "在轨卫星数量",
+   "卫星产量"
+  ],
+  "big_holder": "CEO 阿韦利安持有约20.8%的经济权益和约71.7%的投票权（2026年3月申报）",
+  "checkpoints": [
+   {
+    "name": "发射进度：2027年中达到约45颗卫星",
+    "value": "在轨13颗；BlueBird 14-16 自9月起等待发射",
+    "note": "要达到45颗，需在约半年内再发射30多颗，而发射依赖 SpaceX 以及自5月以来未再飞行的 New Glenn 火箭。"
+   },
+   {
+    "name": "付费服务按时启动",
+    "value": "目标2026年底前提供间歇性服务；11月以来完成3次实网切换测试",
+    "note": "普通手机上的测试有效，但尚未确认付费服务已开始。"
+   },
+   {
+    "name": "大型运营商签约",
+    "value": "美国 AT&T-Verizon-T-Mobile 合资公司选定 AST（12月21日）",
+    "note": "几乎覆盖所有美国手机用户，但协议非独家，最终条款尚未签署。"
+   },
+   {
+    "name": "资金足以建成网络",
+    "value": "现金约32亿美元，债务约41亿美元；9个月花费约15亿美元",
+    "note": "现金大约够未来一到两年的支出，但很可能还需要再借钱或增发新股。"
+   }
+  ],
+  "peers": [
+   "上线前：13颗卫星上的手机服务正在测试",
+   "连接业务（星链）52.5亿美元，+69%；消费用户1360万",
+   "订户270万；正被 Rocket Lab 收购（预计2027年中前完成）",
+   "新一代 C-3 卫星；亚马逊收购预计2027年完成"
+  ],
+  "peers_takeaway": "AST 是唯一用超大卫星把宽带直接送到普通手机的公司，但与已向数百万用户销售星链的 SpaceX 相比规模极小。铱星和 Globalstar 是盈利的细分市场公司，目前都在被更大的集团收购。",
+  "peers_note": "均为截至2026年9月30日的季度。铱星和 Globalstar 的毛利率按其未计折旧的成本项计算；SpaceX 和 AST 没有可比数字。"
+ }
+}

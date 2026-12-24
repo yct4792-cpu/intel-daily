@@ -1,0 +1,267 @@
+{
+ "id": "2026-12-21-am",
+ "date": "2026-12-21",
+ "session": "AM",
+ "short_headline": "Pre-market; Bechtel to finish Fab 62",
+ "edition": "Mon 21 Dec 2026 · AM",
+ "price": 58.8,
+ "change_pct": 0.4,
+ "close_line": "Close Fri 18 Dec 2026 · open $57.20 · range $55.80–$58.88 · vol 153M",
+ "range_52w": "$34.95 – $142.35",
+ "headline": "Pre-market edition. US markets haven't traded since Friday, so the price is Friday's close; they open tonight at 10:30 PM Malaysia time. New today: Intel picked a builder for its Arizona fab.",
+ "tldr": "No price change over the weekend. Intel has bounced +15% in 3 days off $51 support, but it is still −52% over 3 months and below its 50- and 200-day averages. New: Bechtel will finish Intel's Fab 62 in Arizona, which supports its US manufacturing and foundry plans. Tonight's test is whether it can push through $59, then $61.5.",
+ "returns": [
+  [
+   "1 week",
+   8
+  ],
+  [
+   "1 month",
+   8
+  ],
+  [
+   "3 months",
+   -52
+  ],
+  [
+   "1 year",
+   62
+  ]
+ ],
+ "short_term": {
+  "view": "Neutral",
+  "text": "Neutral, leaning up. The bounce is real but young. Expect a $51–64 range into year-end, when holiday trading is thin. Chip-sector and AI sentiment (Nvidia, OpenAI news, US–China trade) will drive most day-to-day moves."
+ },
+ "long_term": {
+  "view": "Bearish",
+  "text": "Price sits far below the 200-day average ($88.57), and the 50-day crossed under it (a \"death cross\"). The bull case rests on 18A/14A winning outside foundry customers and foundry losses shrinking. Q4 results in late January are the next proof point."
+ },
+ "levels": {
+  "low": 49,
+  "high": 65,
+  "support": [
+   51
+  ],
+  "resistance": [
+   61.5,
+   64
+  ],
+  "support_text": "A close below $51 (the double bottom of 25 Nov and 15 Dec) would cancel the rebound.",
+  "resistance_text": "A close above $61.5 confirms the rebound and opens $64."
+ },
+ "candle_note": "A double bottom at $51 (25 Nov and 15 Dec), followed by two strong green days on heavy volume. That's buyers stepping in. The price is above the 5-day and 20-day averages, so short-term momentum has turned up.",
+ "averages": [
+  [
+   "5-day",
+   54.84
+  ],
+  [
+   "20-day",
+   56.61
+  ],
+  [
+   "50-day",
+   68.4
+  ],
+  [
+   "200-day",
+   88.57
+  ]
+ ],
+ "news": [
+  {
+   "tag": "Foundry",
+   "tone": "up",
+   "title": "Bechtel picked to finish Fab 62 in Arizona",
+   "text": "Bechtel will do the mechanical, electrical and piping work on Fab 62 in Chandler, next to Fab 52, which already makes 18A chips. Operations are targeted for late 2028. Terms weren't disclosed.",
+   "source": "Construction Dive"
+  },
+  {
+   "tag": "Packaging",
+   "tone": "up",
+   "title": "Toray to build custom bonding machines for Intel",
+   "text": "A Nikkei report says Toray is building custom machines to ease Intel's AI chip packaging bottleneck. It helped drive the 17 Dec jump of 6–9%.",
+   "source": "24/7 Wall St"
+  },
+  {
+   "tag": "Sector",
+   "tone": "up",
+   "title": "Chip stocks rally after Trump–Xi talks",
+   "text": "Easing trade fears lifted semiconductors from 15 Dec, and Intel rose with the sector.",
+   "source": "GuruFocus"
+  },
+  {
+   "tag": "Legal",
+   "tone": "neu",
+   "title": "Shareholder class-action lawsuits",
+   "text": "Several law firms have filed notices. The deadline to apply to lead the case is 12 Jan 2027.",
+   "source": "The Optimist"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "Intel's CEO reportedly said one customer has committed to Crescent Island AI accelerator orders, with a second hyperscaler expected. Undated, single source.",
+   "source": "Finviz"
+  },
+  {
+   "text": "UBS conference coverage says supply constraints could weigh on Intel's 2027 growth. Single source.",
+   "source": "Public.com"
+  },
+  {
+   "text": "GF Securities reportedly cut its target on weak PC demand, and one site says Intel fell 4.3% on 18 Dec; Yahoo shows a +0.4% close.",
+   "source": "Perplexity Finance"
+  }
+ ],
+ "targets": [
+  [
+   "Street high",
+   150
+  ],
+  [
+   "Consensus",
+   89
+  ],
+  [
+   "BofA",
+   60
+  ],
+  [
+   "Cantor",
+   60
+  ],
+  [
+   "Wells Fargo",
+   50
+  ]
+ ],
+ "ratings": {
+  "Buy": 14,
+  "Hold": 34
+ },
+ "analyst_note": "This week: Cantor cut its target from $90 to $60 (Neutral), Wells Fargo from $80 to $50 (Equal Weight), and BofA moved to $60. The consensus of about $89 lags these cuts.",
+ "fundamentals_period": "Q3 2026, reported 30 Oct",
+ "fundamentals": [
+  [
+   "Q3 revenue",
+   "$16.5B",
+   "Bullish"
+  ],
+  [
+   "Adjusted EPS (guide $0.38)",
+   "$0.52",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "44.1%",
+   "Neutral"
+  ],
+  [
+   "Q4 revenue guide",
+   "$15–16B",
+   "Neutral"
+  ],
+  [
+   "Foundry operating loss",
+   "−$1.9B",
+   "Bearish"
+  ],
+  [
+   "Outside foundry revenue",
+   "$411M",
+   "Bearish"
+  ],
+  [
+   "18A share of PC chip revenue",
+   "~33%",
+   "Bullish"
+  ]
+ ],
+ "fundamentals_note": "The Q4 guide includes about $300M lost to an incident at Fab 28 in Israel.",
+ "catalysts": [
+  [
+   "Tonight, 10:30 PM",
+   "US market reopens: can it break $59–61.5?"
+  ],
+  [
+   "24–25 Dec",
+   "Short Christmas trading week (thin volume)"
+  ],
+  [
+   "12 Jan 2027",
+   "Lawsuit lead-plaintiff deadline"
+  ],
+  [
+   "Late Jan 2027",
+   "Q4 results: data center/AI revenue and foundry loss"
+  ],
+  [
+   "Late 2028",
+   "Fab 62 targeted to start operations"
+  ]
+ ],
+ "sources": "Yahoo Finance, Construction Dive, KTAR, 24/7 Wall St, Zacks, Motley Fool",
+ "zh": {
+  "close_line": "12月18日（周五）收盘 · 开盘 $57.20 · 区间 $55.80–$58.88 · 成交 1.53亿股",
+  "short_term_text": "中性偏多。反弹是真的，但还很年轻。年底假期交易清淡，预计在 $51–64 区间。芯片板块和AI情绪（英伟达、OpenAI 新闻、中美贸易）将主导日常波动。",
+  "long_term_text": "股价远低于200日均线（$88.57），50日均线已跌破200日均线（“死亡交叉”）。看涨逻辑取决于18A/14A赢得外部代工客户、代工亏损收窄。1月下旬的第四季财报是下一个验证点。",
+  "support_text": "收盘跌破 $51（11月25日和12月15日的双底）将使反弹失效。",
+  "resistance_text": "收盘突破 $61.5 确认反弹，并打开通往 $64 的空间。",
+  "candle_note": "在 $51 形成双底（11月25日和12月15日），随后两天放量大涨，说明买方进场。股价站上5日和20日均线，短期动能已经转强。",
+  "analyst_note": "本周：坎托把目标价从 $90 下调至 $60（中性），富国从 $80 下调至 $50（持平），美银调至 $60。共识价约 $89，落后于这些下调。",
+  "short_headline": "盘前；柏克德将完成 Fab 62",
+  "headline": "盘前版。美股自周五后未交易，股价为周五收盘价；今晚马来西亚时间10:30开盘。今日新消息：英特尔为亚利桑那州工厂选定了承建商。",
+  "tldr": "周末股价没有变化。英特尔从 $51 支撑3天反弹15%，但3个月仍跌52%，且低于50日和200日均线。新消息：柏克德将完成英特尔亚利桑那州的 Fab 62，支持其美国制造和代工计划。今晚的考验是能否突破 $59，再看 $61.5。",
+  "news": [
+   {
+    "tag": "代工",
+    "title": "柏克德获选完成亚利桑那州 Fab 62",
+    "text": "柏克德将负责钱德勒 Fab 62 的机电和管道工程，紧邻已生产18A芯片的 Fab 52。目标在2028年底投产，合同条款未披露。"
+   },
+   {
+    "tag": "封装",
+    "title": "东丽为英特尔打造定制键合设备",
+    "text": "日经报道，东丽正在打造定制设备，以缓解英特尔AI芯片封装的瓶颈。这推动了12月17日6–9%的涨幅。"
+   },
+   {
+    "tag": "板块",
+    "title": "特朗普与习近平会谈后芯片股上涨",
+    "text": "贸易担忧缓解，半导体股自12月15日起上涨，英特尔随板块走高。"
+   },
+   {
+    "tag": "法律",
+    "title": "股东集体诉讼",
+    "text": "多家律师事务所已发出通知。申请担任首席原告的截止日期是2027年1月12日。"
+   }
+  ],
+  "unconfirmed": [
+   "据报英特尔CEO表示，有一位客户已承诺订购 Crescent Island AI 加速器，预计还会有第二家超大规模云厂商。无日期，单一来源。",
+   "瑞银会议报道称，产能限制可能拖累英特尔2027年的增长。单一来源。",
+   "据报广发证券以PC需求疲弱为由下调目标价，有网站称英特尔12月18日下跌4.3%；雅虎显示当天收涨0.4%。"
+  ],
+  "catalysts": [
+   [
+    "今晚10:30",
+    "美股重新开盘：能否突破 $59–61.5？"
+   ],
+   [
+    "12月24–25日",
+    "圣诞短周（成交清淡）"
+   ],
+   [
+    "2027年1月12日",
+    "集体诉讼首席原告申请截止"
+   ],
+   [
+    "2027年1月下旬",
+    "第四季财报：数据中心/AI营收与代工亏损"
+   ],
+   [
+    "2028年底",
+    "Fab 62 目标投产"
+   ]
+  ],
+  "fundamentals_period": "2026年第三季，10月30日公布",
+  "fundamentals_note": "第四季指引已计入以色列 Fab 28 工厂事故造成的约3亿美元损失。"
+ }
+}

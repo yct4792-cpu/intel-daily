@@ -1,0 +1,297 @@
+{
+ "ticker": "MRVL",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 161.53,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 8.3,
+ "ytd_pct": null,
+ "range_52w": [
+  70.69,
+  329.88
+ ],
+ "market_cap": "$145B",
+ "next_earnings": "11 Mar 2027 (tentative)",
+ "headline": "Marvell swung hard with the chip sector: a big 16-17 Dec rally took it to about $177, then it fell 7.6% on 22 Dec as memory-chip worries hit the group.",
+ "tldr": "MRVL closed at $161.53 on 22 Dec, still up about 8% over five trading days but well off the $176.69 high of 17 Dec. The rally came from a sector-wide chip surge, not company news; the 22 Dec drop came with wider worries about memory chips. Business news is solid: record Q3 sales of $3.16B (+52%), Q4 guided to $3.9B, and a $22B+ revenue target for next year. Watch about $149 as support and $177 as resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The stock is moving with the whole chip group and with rate and AI-spending headlines. Without company news before March results, big daily swings may continue."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "Data-center sales are 84% of revenue and expected to double next year, helped by custom chips for all four big US cloud firms and fast-growing optics. The planned $115B Lumentum deal adds supply control but also share dilution and deal risk."
+ },
+ "levels": {
+  "support": 149,
+  "resistance": 177,
+  "text": "Support near $149 (20-day average and mid-Dec closes); resistance around $176-177, the 17 Dec close, then the $180 50-day average."
+ },
+ "news": [
+  {
+   "tag": "Market",
+   "tone": "am",
+   "title": "Big chip rally, then a sharp pullback",
+   "text": "MRVL rose about 7% on 16 Dec and 11% on 17 Dec with nearly all large chip stocks, closing near $177. It then fell 7.6% to $161.53 on 22 Dec as memory-chip worries spread.",
+   "detail": "Why it matters: the stock is trading on sector mood more than its own news, so swings can be large both ways.",
+   "source": "Trefis",
+   "url": "https://www.trefis.com/stock/mrvl/articles/636750/what-sent-marvell-stock-higher/2026-12-18"
+  },
+  {
+   "tag": "Earnings",
+   "tone": "up",
+   "title": "Record Q3 and raised outlook for next year",
+   "text": "Q3 revenue was $3.16B (+52%), with data center up 75% to $2.65B. Marvell guided Q4 to $3.9B and lifted its next-year standalone target to above $22B from $20B.",
+   "detail": "Why it matters: demand for its custom AI chips and 1.6T optics is still climbing.",
+   "source": "Futurum",
+   "url": "https://futurumgroup.com/insights/marvell-q3-fy-2027-optical-demand-lifts-fy28-outlook-past-22b/"
+  },
+  {
+   "tag": "Product",
+   "tone": "up",
+   "title": "New active copper cables for AI racks",
+   "text": "On 8 Dec Marvell launched an active electrical cable line reaching up to 9 m at 800G and 6 m at 1.6T. It is sampling now, with general availability expected in Q1 2027.",
+   "detail": "Why it matters: it adds another product to sell into the same AI data-center racks.",
+   "source": "Finviz (company release)",
+   "url": "https://finviz.com/news/431220/marvell-introduces-industry-leading-active-electrical-cable-product-line-to-extend-copper-reach-for-ai-infrastructure"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "Rate hike and neocloud funding worries hit shares",
+   "text": "On 10 Dec MRVL fell 6% after a Fed rate rise and an Nvidia filing that flagged possible financing delays for some smaller AI cloud partners. CEO Matt Murphy said demand is not slowing.",
+   "detail": "Why it matters: funding stress at smaller AI clouds is a risk to watch, though Marvell's biggest buyers are the top cloud firms.",
+   "source": "TIKR",
+   "url": "https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "am",
+   "title": "Bank of America upgrades to Buy",
+   "text": "On 14 Dec Bank of America upgraded MRVL to Buy with a $200 target. Earlier, after results, many firms cut targets while keeping Buy ratings.",
+   "detail": "Why it matters: analysts still like the story, but targets are now closer to the share price than before.",
+   "source": "TipRanks",
+   "url": "https://www.tipranks.com/stocks/mrvl/forecast"
+  }
+ ],
+ "unconfirmed": [],
+ "analysts": {
+  "consensus_target": 266.54,
+  "high": 433.0,
+  "low": 145.0,
+  "ratings": {
+   "Buy": 25,
+   "Hold": 5,
+   "Sell": 0
+  },
+  "note": "Bank of America upgraded to Buy ($180 to $200) on 14 Dec; UBS raised to $210. After results, Jefferies ($450 to $250), Piper Sandler ($400 to $245) and Wells Fargo ($285 to $220) cut targets but kept Buy; TD Cowen holds at $145 (TipRanks, 30 analysts)."
+ },
+ "fundamentals_period": "Q3 FY2027 (reported 1 Dec 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$3.16B (+52% y/y)",
+   "Bullish"
+  ],
+  [
+   "Data center revenue",
+   "$2.65B (+75% y/y)",
+   "Bullish"
+  ],
+  [
+   "Gross margin (non-GAAP)",
+   "58.4%",
+   "Neutral"
+  ],
+  [
+   "EPS (non-GAAP / GAAP)",
+   "$1.11 / $0.75",
+   "Bullish"
+  ],
+  [
+   "Q4 guidance",
+   "$3.9B +/-5%, EPS $1.47 +/-$0.09",
+   "Bullish"
+  ],
+  [
+   "Next-year revenue target",
+   "Above $22B (was $20B)",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Custom AI chips (XPU and XPU attach)",
+    "kind": "Custom data-center silicon",
+    "what": "Chips designed for big cloud firms' own AI systems, with design wins at all four major US hyperscalers.",
+    "date": "Shipping",
+    "src": "Futurum",
+    "url": "https://futurumgroup.com/insights/marvell-q3-fy-2027-optical-demand-lifts-fy28-outlook-past-22b/"
+   },
+   {
+    "name": "1.6T optics",
+    "kind": "Optical connectivity",
+    "what": "High-speed optical links between AI servers; reached high-volume production last quarter.",
+    "date": "High-volume production in Q3 FY27",
+    "src": "Futurum",
+    "url": "https://futurumgroup.com/insights/marvell-q3-fy-2027-optical-demand-lifts-fy28-outlook-past-22b/"
+   },
+   {
+    "name": "51.2 Tbps Ethernet switches",
+    "kind": "Networking chip",
+    "what": "Data-center switch chips now ramping as customers pick Ethernet for AI networks.",
+    "date": "Ramping",
+    "src": "Futurum",
+    "url": "https://futurumgroup.com/insights/marvell-q3-fy-2027-optical-demand-lifts-fy28-outlook-past-22b/"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Active electrical cables (AEC)",
+    "kind": "Copper connectivity",
+    "status": "Sampling",
+    "what": "Longer-reach copper cables for AI racks at 800G and 1.6T.",
+    "date": "General availability Q1 2027",
+    "src": "Finviz (company release)",
+    "url": "https://finviz.com/news/431220/marvell-introduces-industry-leading-active-electrical-cable-product-line-to-extend-copper-reach-for-ai-infrastructure"
+   },
+   {
+    "name": "Teralynx T100 (102.4 Tbps)",
+    "kind": "Networking chip",
+    "status": "Announced",
+    "what": "Next-generation Ethernet switch chip after the 51.2T parts.",
+    "date": "Date not given",
+    "src": "Futurum",
+    "url": "https://futurumgroup.com/insights/marvell-q3-fy-2027-optical-demand-lifts-fy28-outlook-past-22b/"
+   },
+   {
+    "name": "Lumentum acquisition",
+    "kind": "Optical lasers (deal)",
+    "status": "Announced",
+    "what": "All-stock deal, 4.5 MRVL shares per Lumentum share, to bring laser making in-house.",
+    "date": "Close targeted by end 2027 (1H 2028 at announcement)",
+    "src": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/11/02/marvell-to-acquire-optical-component-maker-lumentum-in-massive-115b-deal/"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "Q1 2027",
+   "Active electrical cables general availability"
+  ],
+  [
+   "11 Mar 2027 (tentative)",
+   "Q4 FY27 results"
+  ],
+  [
+   "End 2027 (target)",
+   "Lumentum deal close"
+  ]
+ ],
+ "sources": "Futurum, TipRanks, Trefis, TIKR, Finviz, SiliconANGLE, Journal Arta, CompaniesMarketCap, sec-api.io",
+ "zh": {
+  "headline": "美满电子随芯片板块大幅波动:12月16-17日大涨至约177美元,12月22日又因存储芯片担忧拖累板块而下跌7.6%。",
+  "tldr": "MRVL在12月22日收于161.53美元,五个交易日仍上涨约8%,但远低于12月17日的176.69美元高点。上涨来自整个芯片板块的大涨,而非公司消息;12月22日的下跌伴随着市场对存储芯片的担忧。业务面稳健:第三季度营收创纪录,达31.6亿美元(增长52%),第四季度指引39亿美元,明年营收目标超过220亿美元。关注149美元支撑和177美元阻力。",
+  "short_term_text": "股价跟随整个芯片板块以及利率和AI支出消息波动。3月财报前没有公司事件,大幅日内波动可能持续。",
+  "long_term_text": "数据中心占营收84%,预计明年翻倍,得益于为美国四大云厂商定制芯片以及快速增长的光通信业务。计划中的1150亿美元收购Lumentum可加强供应链控制,但也带来股份稀释和交易风险。",
+  "levels_text": "支撑在149美元附近(20日均线和12月中旬收盘);阻力在176-177美元(12月17日收盘),其上是180美元的50日均线。",
+  "news": [
+   {
+    "tag": "市场",
+    "title": "芯片大涨后急跌",
+    "text": "MRVL在12月16日上涨约7%、17日上涨11%,与几乎所有大型芯片股同步,收于约177美元。随后在12月22日因存储芯片担忧蔓延下跌7.6%至161.53美元。",
+    "detail": "意义:股价更多跟随板块情绪而非自身消息,双向波动都可能很大。"
+   },
+   {
+    "tag": "财报",
+    "title": "第三季度创纪录,上调明年展望",
+    "text": "第三季度营收31.6亿美元(增长52%),数据中心增长75%至26.5亿美元。公司预计第四季度营收39亿美元,并将明年独立营收目标从200亿美元上调至220亿美元以上。",
+    "detail": "意义:定制AI芯片和1.6T光模块的需求仍在上升。"
+   },
+   {
+    "tag": "产品",
+    "title": "推出用于AI机架的有源铜缆",
+    "text": "12月8日美满推出有源电缆(AEC)产品线,800G下最长9米、1.6T下最长6米。目前送样中,预计2027年第一季度全面上市。",
+    "detail": "意义:在同一AI数据中心机架中又多了一款可销售的产品。"
+   },
+   {
+    "tag": "市场",
+    "title": "加息和新兴云融资担忧打压股价",
+    "text": "12月10日美联储加息,加上英伟达文件提示部分小型AI云伙伴可能面临融资延迟,MRVL下跌6%。CEO Matt Murphy表示需求没有放缓。",
+    "detail": "意义:小型AI云的融资压力是需要关注的风险,但美满最大的客户是头部云厂商。"
+   },
+   {
+    "tag": "分析师",
+    "title": "美国银行上调至买入",
+    "text": "12月14日美国银行将MRVL上调至买入,目标价200美元。此前财报后,多家机构在维持买入的同时下调了目标价。",
+    "detail": "意义:分析师仍看好,但目标价与股价的差距比以前小了。"
+   }
+  ],
+  "unconfirmed": [],
+  "analyst_note": "美国银行12月14日上调至买入(目标价180升至200美元);瑞银上调至210美元。财报后,Jefferies(450降至250美元)、Piper Sandler(400降至245美元)和富国银行(285降至220美元)下调目标价但维持买入;TD Cowen持有,目标价145美元(TipRanks,30位分析师)。",
+  "fundamentals_period": "2027财年第三季度(2026年12月1日公布)",
+  "fundamentals_labels": [
+   "营收",
+   "数据中心营收",
+   "毛利率(非GAAP)",
+   "每股收益(非GAAP / GAAP)",
+   "第四季度指引",
+   "明年营收目标"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "定制数据中心芯片",
+     "what": "为大型云厂商自有AI系统设计的芯片,已获美国四大云厂商的设计订单。",
+     "date": "已出货"
+    },
+    {
+     "kind": "光通信",
+     "what": "AI服务器之间的高速光连接;上季度已进入大规模量产。",
+     "date": "2027财年第三季度大规模量产"
+    },
+    {
+     "kind": "网络芯片",
+     "what": "数据中心交换芯片,随着客户在AI网络中选择以太网而放量。",
+     "date": "放量中"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "铜缆连接",
+     "status": "送样中",
+     "what": "用于AI机架的更长距离铜缆,支持800G和1.6T。",
+     "date": "2027年第一季度全面上市"
+    },
+    {
+     "kind": "网络芯片",
+     "status": "已宣布",
+     "what": "继51.2T之后的下一代以太网交换芯片。",
+     "date": "未公布日期"
+    },
+    {
+     "kind": "光学激光器(收购)",
+     "status": "已宣布",
+     "what": "全股票交易,每股Lumentum换4.5股MRVL,将激光器生产纳入自身。",
+     "date": "目标2027年底完成(宣布时为2028年上半年)"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年第一季度",
+    "有源电缆全面上市"
+   ],
+   [
+    "2027年3月11日(暂定)",
+    "2027财年第四季度财报"
+   ],
+   [
+    "2027年底(目标)",
+    "Lumentum收购完成"
+   ]
+  ]
+ }
+}

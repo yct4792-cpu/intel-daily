@@ -1,0 +1,163 @@
+{
+ "ticker": "SNOW",
+ "as_of": "Q3 FY2027 results (2 Dec 2026)",
+ "about": {
+  "founded": "2012",
+  "founders": "Benoit Dageville, Thierry Cruanes, Marcin Zukowski",
+  "hq": "Menlo Park, California, USA",
+  "ceo": "Sridhar Ramaswamy (CEO since Feb 2024)",
+  "employees": "about 9,400 (latest annual filing)",
+  "what": "Snowflake sells a cloud data platform where companies store, combine and analyse their data, running on Amazon, Microsoft and Google clouds. Customers pay mainly for the computing they use, and it now adds AI agents such as CoCo and CoWork on top of that data.",
+  "story": "Benoit Dageville, Thierry Cruanes and Marcin Zukowski founded Snowflake in San Mateo in July 2012. Bob Muglia ran it from 2014 and Frank Slootman from 2019. Its NYSE listing in September 2020 raised $3.4B, one of the largest software IPOs ever. Sridhar Ramaswamy took over as CEO in February 2024 and has pushed the company into AI products; it moved its head office to Bozeman, Montana in 2021 and back to California in 2025."
+ },
+ "segments": [
+  {
+   "name": "Product (platform usage)",
+   "rev": 1.68,
+   "op": null
+  },
+  {
+   "name": "Professional services and other",
+   "rev": 0.054,
+   "op": null
+  }
+ ],
+ "segments_note": "Q3 FY2027 (quarter to 31 Oct 2026), $ billions. About 97% of revenue is platform usage; Snowflake does not report profit by segment.",
+ "balance": {
+  "cash_bn": 7.56,
+  "debt_bn": 6.27,
+  "fcf_ttm_bn": 1.25,
+  "source": "Q3 FY2027 and Q4 FY2026 results releases (cash plus investments; convertible notes). FCF worked out as Q4 FY2026 plus first nine months of FY2027."
+ },
+ "guidance": [
+  [
+   "Q4 product revenue",
+   "$1.719B-$1.724B (+40% to +41%)"
+  ],
+  [
+   "Q4 adjusted operating margin",
+   "15.5%"
+  ],
+  [
+   "FY2027 product revenue",
+   "$6.232B (+39%), raised"
+  ],
+  [
+   "FY2027 adjusted product gross margin",
+   "73.5%"
+  ]
+ ],
+ "checkpoints": [
+  {
+   "name": "Product revenue growth stays above 30%",
+   "status": "green",
+   "value": "+45% y/y to $1.68B",
+   "note": "Growth has sped up rather than slowed as AI work brings in more usage."
+  },
+  {
+   "name": "Customers keep spending more each year",
+   "status": "green",
+   "value": "Net revenue retention 129% (126% last quarter)",
+   "note": "Existing customers are using more, and $1M+ customers rose 32% to 906."
+  },
+  {
+   "name": "Gross margin holds up as AI work grows",
+   "status": "amber",
+   "value": "Adjusted product gross margin 72.6% (76% a year ago)",
+   "note": "AI workloads cost more to run, so each dollar of sales earns less."
+  },
+  {
+   "name": "Path to real (GAAP) profit",
+   "status": "amber",
+   "value": "GAAP operating loss -12.9%; adjusted margin +16.6%; FCF $1.25B",
+   "note": "Cash generation is solid, but heavy stock pay still leaves a reported loss."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Snowflake",
+   "ticker": "SNOW",
+   "rev": "$1.74B",
+   "growth": 43,
+   "gm": 65.9,
+   "focus": "Product revenue $1.68B, +45%"
+  },
+  {
+   "name": "Databricks (private)",
+   "ticker": "Private",
+   "rev": "~$8B yearly run-rate",
+   "growth": 70,
+   "gm": null,
+   "focus": "AI products about a quarter of run-rate"
+  },
+  {
+   "name": "MongoDB",
+   "ticker": "MDB",
+   "rev": "$781.7M",
+   "growth": 24,
+   "gm": 72.5,
+   "focus": "Atlas cloud revenue +29%"
+  },
+  {
+   "name": "Teradata",
+   "ticker": "TDC",
+   "rev": "$399M",
+   "growth": -4,
+   "gm": 59.6,
+   "focus": "Public cloud ARR $700M, +11%"
+  }
+ ],
+ "peers_takeaway": "Snowflake is growing much faster than MongoDB and the shrinking older player Teradata, but its main private rival Databricks is larger by run-rate and growing faster still.",
+ "peers_note": "Snowflake and MongoDB: quarter to 31 Oct 2026; Teradata: quarter to 30 Sep 2026; Databricks: run-rate as reported in mid-December 2026 (private, no quarterly results). Gross margins are GAAP.",
+ "zh": {
+  "about": {
+   "founders": "伯努瓦·达热维尔、蒂埃里·克吕阿内、马尔钦·茹科夫斯基",
+   "hq": "美国加利福尼亚州门洛帕克",
+   "ceo": "斯里达尔·拉马斯瓦米（2024年2月起任CEO）",
+   "employees": "约9,400人（最新年报）",
+   "what": "Snowflake 提供云端数据平台，让企业在亚马逊、微软和谷歌云上存储、整合和分析数据。客户主要按使用的计算量付费，公司现在还在数据之上推出 CoCo、CoWork 等AI智能体。",
+   "story": "2012年7月，达热维尔、克吕阿内和茹科夫斯基在圣马特奥创立 Snowflake。2014年起由鲍勃·穆格利亚掌舵，2019年起由弗兰克·斯卢特曼领导。2020年9月在纽交所上市，募资34亿美元，是史上最大的软件IPO之一。2024年2月，拉马斯瓦米接任CEO，推动公司转向AI产品；公司2021年把总部迁到蒙大拿州博兹曼，2025年又迁回加州。"
+  },
+  "segments": [
+   "产品（平台使用费）",
+   "专业服务及其他"
+  ],
+  "segments_note": "2027财年第三季度（至2026年10月31日），单位：十亿美元。约97%收入来自平台使用；公司不按部门披露利润。",
+  "guidance": [
+   "第四季度产品收入",
+   "第四季度调整后营业利润率",
+   "2027财年产品收入",
+   "2027财年调整后产品毛利率"
+  ],
+  "checkpoints": [
+   {
+    "name": "产品收入增速保持30%以上",
+    "value": "同比+45%，达16.8亿美元",
+    "note": "随着AI工作带来更多使用量，增速不降反升。"
+   },
+   {
+    "name": "老客户每年花得更多",
+    "value": "净收入留存率129%（上季126%）",
+    "note": "现有客户用量增加，年付超100万美元的客户增长32%至906家。"
+   },
+   {
+    "name": "AI业务增长下毛利率守得住",
+    "value": "调整后产品毛利率72.6%（一年前为76%）",
+    "note": "AI工作负载运行成本更高，每一美元销售赚得更少。"
+   },
+   {
+    "name": "走向真正（GAAP）盈利",
+    "value": "GAAP营业亏损率-12.9%；调整后利润率+16.6%；自由现金流12.5亿美元",
+    "note": "现金流稳健，但大量股票薪酬使报表仍为亏损。"
+   }
+  ],
+  "peers": [
+   "产品收入16.8亿美元，+45%",
+   "AI产品约占年化收入四分之一",
+   "Atlas 云收入+29%",
+   "公有云年度经常性收入7亿美元，+11%"
+  ],
+  "peers_takeaway": "Snowflake 的增速远高于 MongoDB 和正在萎缩的老牌对手 Teradata，但主要的非上市对手 Databricks 年化收入更大，增长还更快。",
+  "peers_note": "Snowflake 和 MongoDB：至2026年10月31日的季度；Teradata：至2026年9月30日的季度；Databricks：2026年12月中旬报道的年化收入（非上市公司，无季度报告）。毛利率均为GAAP口径。"
+ }
+}

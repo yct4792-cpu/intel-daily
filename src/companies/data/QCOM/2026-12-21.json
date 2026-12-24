@@ -1,0 +1,260 @@
+{
+ "ticker": "QCOM",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 165.15,
+ "price_date": "21 Dec 2026",
+ "week_change_pct": 11.3,
+ "ytd_pct": -4.5,
+ "range_52w": [
+  121.99,
+  259.92
+ ],
+ "market_cap": "~$173B",
+ "next_earnings": "3 Feb 2027 (estimated)",
+ "headline": "Qualcomm confirmed company-wide job cuts as phone chip sales shrink, then slipped about 2% on Tuesday with other chip stocks after Congress passed the China chip export bill.",
+ "tldr": "Qualcomm closed at $165.15 on 21 Dec and fell about 2% more on 22 Dec (exact close not confirmed). It is still up about 11% over the past week after a sharp chip rebound on 16-17 Dec, but down about 4.5% for the year. Phone chip sales are falling as memory costs push up phone prices, while autos and data center are growing. Key levels: about $146 support and $169 resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The rebound met selling on the export bill and the layoff news. China is a big customer base, so the bill's fate matters in the coming days."
+ },
+ "long_term": {
+  "view": "Neutral",
+  "text": "Autos (+89% last quarter) and a new data center business ($5B target for fiscal 2027) are real growth engines, but handsets, still the biggest unit, fell 26% and face phone makers' own chips."
+ },
+ "levels": {
+  "support": 146,
+  "resistance": 169,
+  "text": "Support near $146 (15 Dec close); resistance near $169, the 17-18 Dec closes."
+ },
+ "news": [
+  {
+   "tag": "People",
+   "tone": "am",
+   "title": "Qualcomm confirms global job cuts",
+   "text": "On 18 Dec Qualcomm confirmed a company-wide headcount reduction, including about 5% of staff from its Alphawave data center unit.",
+   "detail": "Why it matters: cost cuts can protect margins, but they also signal weak phone demand.",
+   "source": "StockAnalysis (Reuters)",
+   "url": "https://stockanalysis.com/news/qualcomm-confirms-job-cuts-alphawave-staff/"
+  },
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Export bill pressures chip stocks",
+   "text": "Qualcomm fell 2.2% on 21 Dec and was down about 3.5% before the open on 22 Dec as the China chip bill went to Trump. China-based customers were 42% of fiscal 2026 revenue.",
+   "detail": "Why it matters: Qualcomm has one of the highest China exposures among US chip firms.",
+   "source": "Kalkine",
+   "url": "https://kalkine.com/news/technology/qualcomm-nasdaqqcom-stock-falls-3-today-as-chip-export-control-bill-heads-to-trump"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Sharp rebound mid-week",
+   "text": "Shares jumped about 8% on 16 Dec and kept rising on 17 Dec as chip stocks rallied on hopes of more US chip exports to China.",
+   "detail": "Why it matters: the stock reacts strongly to China headlines in both directions.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/why-is-qualcomm-stock-up-today-2026-12-16"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "up",
+   "title": "Tigress lifts target",
+   "text": "Tigress Financial raised its target to $285 from $280 and kept Buy, citing Qualcomm's growing role in AI chips for robots and cars.",
+   "detail": "Why it matters: a bullish voice, though most analysts rate the stock Hold.",
+   "source": "JKN",
+   "url": "https://news.jkn.co.kr/editions/english/post/1187539"
+  }
+ ],
+ "unconfirmed": [],
+ "analysts": {
+  "consensus_target": 196.21,
+  "high": 300.0,
+  "low": 120.0,
+  "ratings": {
+   "Strong Buy": 2,
+   "Buy": 11,
+   "Hold": 18,
+   "Sell": 2
+  },
+  "note": "Consensus is Hold (MarketBeat, 33 analysts). Tigress raised to $285 (Buy) this week. In November Baird cut to $300, UBS to $180, Freedom Broker downgraded to Hold, and Barclays cut to $150."
+ },
+ "fundamentals_period": "Q4 FY2026 (reported 4 Nov 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$10.44B (-7% y/y)",
+   "Bearish"
+  ],
+  [
+   "EPS (non-GAAP)",
+   "$2.17 (vs $2.16 expected)",
+   "Neutral"
+  ],
+  [
+   "Handset chips",
+   "$5.14B (-26% y/y)",
+   "Bearish"
+  ],
+  [
+   "Automotive",
+   "$1.99B (+89% y/y)",
+   "Bullish"
+  ],
+  [
+   "Q1 FY2027 guidance",
+   "$10.4-11.2B revenue, EPS $2.15-2.35",
+   "Neutral"
+  ],
+  [
+   "Data center",
+   "Over $650M expected in Q1; $5B target for FY2027",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Snapdragon 8 Elite Gen 6 / Elite Extreme Gen 6",
+    "kind": "Flagship phone chip",
+    "what": "2nm phone chips for Android flagships from Xiaomi, OnePlus, vivo, Motorola and others.",
+    "date": "Announced 22 Sep 2026",
+    "src": "Qualcomm",
+    "url": "https://www.qualcomm.com/news/releases/2026/09/snapdragon-leads-the-agentic-ai-age-with-two-of-the-world-s-fast"
+   },
+   {
+    "name": "AI200",
+    "kind": "Data center AI inference rack",
+    "what": "Rack-scale AI inference system with 768GB memory per card.",
+    "date": "Commercial availability planned for 2026",
+    "src": "Qualcomm",
+    "url": "https://www.qualcomm.com/news/releases/2025/10/qualcomm-unveils-ai200-and-ai250-redefining-rack-scale-data-cent"
+   },
+   {
+    "name": "Snapdragon automotive platforms",
+    "kind": "Car chips",
+    "what": "Digital cockpit and driver-assist chips; auto revenue nearly hit $2B last quarter.",
+    "date": "Shipping",
+    "src": "iPhoneWired",
+    "url": "https://iphonewired.com/industry/1200299/"
+   }
+  ],
+  "coming": [
+   {
+    "name": "AI250",
+    "kind": "Data center AI inference rack",
+    "status": "Announced",
+    "what": "Near-memory computing design claiming over 10x effective memory bandwidth.",
+    "date": "2027",
+    "src": "Qualcomm",
+    "url": "https://www.qualcomm.com/news/releases/2025/10/qualcomm-unveils-ai200-and-ai250-redefining-rack-scale-data-cent"
+   },
+   {
+    "name": "Snapdragon Sound Elite Gen 2",
+    "kind": "Audio chip for AI wearables",
+    "status": "Announced",
+    "what": "Audio platform for camera-equipped AI wearables.",
+    "date": "No date given",
+    "src": "All About Circuits",
+    "url": "https://allaboutcircuits.com/news/3-hardware-highlights-from-qualcomms-snapdragon-summit-2026/"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "2 Jan 2027",
+   "Likely deadline for Trump to sign or veto the export bill"
+  ],
+  [
+   "3 Feb 2027",
+   "Q1 FY2027 results (estimated date)"
+  ]
+ ],
+ "sources": "StockAnalysis (Reuters), Kalkine, Unusual Whales, JKN, MarketBeat, Yahoo Finance, iPhoneWired, InvestingLive, Qualcomm, TalkMarkets",
+ "zh": {
+  "headline": "高通确认全公司裁员，手机芯片销售萎缩；周二国会通过对华芯片出口法案后，高通随芯片股下跌约2%。",
+  "tldr": "高通12月21日收于165.15美元，12月22日再跌约2%（确切收盘价未核实）。在12月16-17日芯片股大幅反弹后，过去一周仍涨约11%，但年内下跌约4.5%。存储成本推高手机价格，手机芯片销售下滑，汽车和数据中心业务在增长。关键价位：支撑约146美元，阻力169美元。",
+  "short_term_text": "反弹遇到出口法案和裁员消息的抛压。中国是重要客户群，未来几天法案走向很关键。",
+  "long_term_text": "汽车业务（上季度+89%）和新的数据中心业务（2027财年目标50亿美元）是真正的增长引擎，但最大的手机业务下滑26%，并面临手机厂商自研芯片的竞争。",
+  "levels_text": "支撑约146美元（12月15日收盘）；阻力约169美元，即12月17-18日收盘价。",
+  "news": [
+   {
+    "tag": "人事",
+    "title": "高通确认全球裁员",
+    "text": "高通12月18日确认全公司裁员，包括其Alphawave数据中心部门约5%的员工。",
+    "detail": "重要性：削减成本有助于保护利润率，但也反映手机需求疲软。"
+   },
+   {
+    "tag": "政策",
+    "title": "出口法案压制芯片股",
+    "text": "对华芯片法案送交特朗普，高通12月21日跌2.2%，12月22日盘前跌约3.5%。中国客户占2026财年营收的42%。",
+    "detail": "重要性：高通是美国芯片公司中对中国依赖度最高的之一。"
+   },
+   {
+    "tag": "市场",
+    "title": "周中大幅反弹",
+    "text": "受对华芯片出口可能放宽的预期推动，股价12月16日大涨约8%，12月17日继续上涨。",
+    "detail": "重要性：股价对中国消息双向反应都很强烈。"
+   },
+   {
+    "tag": "分析师",
+    "title": "Tigress上调目标价",
+    "text": "Tigress Financial将目标价从280美元上调至285美元，维持买入，理由是高通在机器人和汽车AI芯片上的作用增强。",
+    "detail": "重要性：属于看多声音，但多数分析师评级为持有。"
+   }
+  ],
+  "unconfirmed": [],
+  "analyst_note": "共识评级为持有（MarketBeat，33位分析师）。本周Tigress上调至285美元（买入）。11月Baird下调至300美元，瑞银下调至180美元，Freedom Broker下调至持有，巴克莱下调至150美元。",
+  "fundamentals_period": "2026财年第四季度（2026年11月4日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "每股收益（非GAAP）",
+   "手机芯片",
+   "汽车",
+   "2027财年第一季度指引",
+   "数据中心"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "旗舰手机芯片",
+     "what": "2纳米手机芯片，用于小米、一加、vivo、摩托罗拉等的安卓旗舰机。",
+     "date": "2026年9月22日发布"
+    },
+    {
+     "kind": "数据中心AI推理机架",
+     "what": "机架级AI推理系统，每张卡768GB内存。",
+     "date": "计划2026年商用"
+    },
+    {
+     "kind": "汽车芯片",
+     "what": "数字座舱和驾驶辅助芯片；上季度汽车营收接近20亿美元。",
+     "date": "出货中"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "数据中心AI推理机架",
+     "status": "已公布",
+     "what": "近存计算设计，宣称有效内存带宽提升10倍以上。",
+     "date": "2027年"
+    },
+    {
+     "kind": "AI可穿戴音频芯片",
+     "status": "已公布",
+     "what": "面向带摄像头AI可穿戴设备的音频平台。",
+     "date": "未给出日期"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年1月2日",
+    "特朗普签署或否决出口法案的可能期限"
+   ],
+   [
+    "2027年2月3日",
+    "2027财年第一季度财报（预计日期）"
+   ]
+  ]
+ }
+}

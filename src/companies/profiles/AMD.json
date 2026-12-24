@@ -1,0 +1,161 @@
+{
+ "ticker": "AMD",
+ "as_of": "Q3 2026 results (3 Nov 2026)",
+ "about": {
+  "founded": "1969",
+  "founders": "Jerry Sanders and seven colleagues from Fairchild Semiconductor",
+  "hq": "Santa Clara, California, USA",
+  "ceo": "Lisa Su (CEO since 2014, also chair)",
+  "employees": "about 31,000 (end of 2025)",
+  "what": "AMD designs processors for servers (EPYC), PCs (Ryzen) and game consoles, AI accelerators (Instinct GPUs) and full AI server racks (Helios), plus embedded chips from its Xilinx purchase. Buyers include cloud companies, AI labs, PC makers and Sony and Microsoft for consoles. TSMC makes its chips.",
+  "story": "AMD was founded in 1969 and for decades was the second-source maker of x86 PC chips behind Intel. It bought graphics maker ATI in 2006 and spun off its factories as GlobalFoundries in 2009, but by 2014 it was struggling. Lisa Su became CEO that year and bet on the Zen chip design, which won back PC and server share from Intel. It bought Xilinx in 2022 and is now pushing hard into AI data center chips against Nvidia, with large deals with OpenAI and others."
+ },
+ "segments": [
+  {
+   "name": "Data Center",
+   "rev": 8.546,
+   "op": 2.882
+  },
+  {
+   "name": "Client & Gaming",
+   "rev": 3.722,
+   "op": 0.573
+  },
+  {
+   "name": "Embedded",
+   "rev": 1.109,
+   "op": 0.453
+  }
+ ],
+ "segments_note": "Q3 2026, $ billions. Data center is now 64% of sales (+97% y/y). Client was $2.95B (+7%) and Gaming $0.77B (-40%); AMD reports their profit together.",
+ "balance": {
+  "cash_bn": 15.8,
+  "debt_bn": 7.1,
+  "fcf_ttm_bn": 7.1,
+  "source": "AMD Q3 2026 results (SEC 8-K); free cash flow summed from StockAnalysis quarterly data"
+ },
+ "guidance": [
+  [
+   "Q4 revenue",
+   "about $17B ±3% (about +66% y/y)"
+  ],
+  [
+   "Q4 gross margin (non-GAAP)",
+   "about 55%"
+  ]
+ ],
+ "big_holder": "OpenAI holds a warrant for up to 160 million AMD shares that vests as it deploys AMD GPUs (2025 deal)",
+ "checkpoints": [
+  {
+   "name": "Data center growth stays very high",
+   "status": "green",
+   "value": "$8.5B, +97% y/y in Q3",
+   "note": "Data center almost doubled and drives the Q4 guide of about $17B."
+  },
+  {
+   "name": "MI450 and Helios rack ramp on time",
+   "status": "amber",
+   "value": "First systems live; volume scaling in Q4",
+   "note": "Big customers are running early systems, but volume shipments still have to show up in Q4 numbers."
+  },
+  {
+   "name": "Gross margin moves toward Nvidia's",
+   "status": "amber",
+   "value": "56% adjusted in Q3; about 55% guided",
+   "note": "Steady, but far below Nvidia's 75%, so AI chips are not yet lifting margins."
+  },
+  {
+   "name": "Cash flow keeps up with sales",
+   "status": "amber",
+   "value": "$0.55B in Q3; $7.1B over 12 months",
+   "note": "Q3 free cash flow was only 4% of sales, down from $1.9B a year earlier."
+  }
+ ],
+ "peers": [
+  {
+   "name": "AMD",
+   "ticker": "AMD",
+   "rev": "$13.4B",
+   "growth": 45,
+   "gm": 56,
+   "focus": "Data center $8.5B (+97%)"
+  },
+  {
+   "name": "Nvidia",
+   "ticker": "NVDA",
+   "rev": "$115.8B",
+   "growth": 103,
+   "gm": 74.9,
+   "focus": "Data center $107.6B (+110%)"
+  },
+  {
+   "name": "Intel",
+   "ticker": "INTC",
+   "rev": "$16.5B",
+   "growth": 21,
+   "gm": 44.1,
+   "focus": "Data center & AI $7.3B; main rival in PC and server CPUs"
+  },
+  {
+   "name": "Broadcom",
+   "ticker": "AVGO",
+   "rev": "$35.4B",
+   "growth": 97,
+   "gm": 72.6,
+   "focus": "AI chips $22.3B (+245%), custom chips compete for the same budgets"
+  }
+ ],
+ "peers_takeaway": "AMD is growing faster than Intel and now sells more data center chips than it, but it is far smaller than Nvidia and earns a much lower margin.",
+ "peers_note": "Latest reported quarter: AMD and Intel Q3 2026, Nvidia Q3 FY2027 (to 25 Oct 2026), Broadcom Q4 FY2026 (to 1 Nov 2026). Gross margins are adjusted where given (Broadcom's worked out from its adjusted gross profit).",
+ "zh": {
+  "about": {
+   "founders": "杰里·桑德斯与七位来自仙童半导体的同事",
+   "hq": "美国加利福尼亚州圣克拉拉",
+   "ceo": "苏姿丰（2014年起任CEO，兼董事长）",
+   "employees": "约31,000人（2025年底）",
+   "what": "AMD设计服务器处理器（EPYC）、电脑处理器（Ryzen）和游戏机芯片、AI加速器（Instinct GPU）和整机AI服务器机柜（Helios），以及收购赛灵思带来的嵌入式芯片。客户包括云公司、AI实验室、电脑厂商，以及索尼和微软（游戏机）。芯片由台积电代工。",
+   "story": "AMD创立于1969年，几十年来一直是英特尔之后的第二家x86电脑芯片供应商。2006年收购显卡公司ATI，2009年把工厂分拆为格芯，但到2014年经营困难。苏姿丰当年出任CEO，押注Zen架构，从英特尔手中夺回电脑和服务器份额。2022年收购赛灵思，目前正大力进军AI数据中心芯片，与英伟达竞争，并与OpenAI等签下大单。"
+  },
+  "segments": [
+   "数据中心",
+   "客户端与游戏",
+   "嵌入式"
+  ],
+  "segments_note": "2026年第三季度，单位十亿美元。数据中心已占销售额64%（同比+97%）。客户端29.5亿美元（+7%），游戏7.7亿美元（-40%）；AMD合并披露两者利润。",
+  "guidance": [
+   "第四季度营收",
+   "第四季度毛利率（非GAAP）"
+  ],
+  "big_holder": "OpenAI持有最多1.6亿股AMD股票的认股权证，随其部署AMD GPU逐步生效（2025年协议）",
+  "checkpoints": [
+   {
+    "name": "数据中心保持极高增长",
+    "value": "第三季度85亿美元，同比+97%",
+    "note": "数据中心几乎翻倍，支撑第四季度约170亿美元的指引。"
+   },
+   {
+    "name": "MI450和Helios机柜按时放量",
+    "value": "首批系统已上线；第四季度扩大量产",
+    "note": "大客户已在运行早期系统，但量产出货还需在第四季度数字中体现。"
+   },
+   {
+    "name": "毛利率向英伟达靠拢",
+    "value": "第三季度调整后56%；指引约55%",
+    "note": "保持稳定，但远低于英伟达的75%，AI芯片尚未拉高毛利率。"
+   },
+   {
+    "name": "现金流跟上销售增长",
+    "value": "第三季度5.5亿美元；12个月71亿美元",
+    "note": "第三季度自由现金流仅占销售额4%，低于去年同期的19亿美元。"
+   }
+  ],
+  "peers": [
+   "数据中心85亿美元（+97%）",
+   "数据中心1,076亿美元（+110%）",
+   "数据中心与AI 73亿美元；电脑和服务器CPU主要对手",
+   "AI芯片223亿美元（+245%），定制芯片争夺同一批预算"
+  ],
+  "peers_takeaway": "AMD增长快于英特尔，数据中心芯片销售额已超过英特尔，但规模远小于英伟达，毛利率也低得多。",
+  "peers_note": "最新已公布季度：AMD和英特尔为2026年第三季度，英伟达为2027财年第三季度（截至2026年10月25日），博通为2026财年第四季度（截至2026年11月1日）。毛利率尽量采用调整后数字（博通按其调整后毛利计算）。"
+ }
+}

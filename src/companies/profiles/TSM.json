@@ -1,0 +1,170 @@
+{
+ "ticker": "TSM",
+ "as_of": "Q3 2026 results (15 Oct 2026)",
+ "about": {
+  "founded": "1987",
+  "founders": "Morris Chang, backed by the Taiwan government and Philips",
+  "hq": "Hsinchu, Taiwan",
+  "ceo": "C.C. Wei (CEO since 2018; also chairman since June 2024)",
+  "employees": "about 91,500 (2025)",
+  "what": "TSMC is the world's largest contract chipmaker: it manufactures chips designed by other companies such as Nvidia, Apple, AMD and Qualcomm, and does not sell chips under its own name. It makes most of the world's most advanced AI and phone chips.",
+  "story": "Morris Chang founded TSMC in Hsinchu in February 1987 with money from Taiwan's government and Philips, creating the 'foundry' model of making chips only for others. It listed in Taiwan in 1993 and became the first Taiwanese company on the New York Stock Exchange in 1997. Winning Apple's iPhone chips from 2014 and later the AI chip boom made it the technology leader. It is now building factories in Arizona, Japan and Germany, and has raised its planned US investment to $265B."
+ },
+ "segments": [
+  {
+   "name": "High-performance computing (AI, servers, PCs)",
+   "rev": 31.8,
+   "op": null
+  },
+  {
+   "name": "Smartphone",
+   "rev": 9.8,
+   "op": null
+  },
+  {
+   "name": "IoT, automotive, consumer and other",
+   "rev": 5.1,
+   "op": null
+  }
+ ],
+ "segments_note": "Q3 2026, $ billions, worked out from TSMC's platform shares (HPC 68%, smartphone 21%) of $46.72B revenue; TSMC does not report profit by platform. By node, 3nm was 33% of wafer revenue, 5nm 28%, 7nm 10% and 2nm 8%.",
+ "balance": {
+  "cash_bn": 125.6,
+  "debt_bn": 25.6,
+  "source": "Q3 2026 management report: cash and marketable securities NT$4,017B, long-term debt NT$818B, converted at the quarter's NT$32 per US$. Q3 free cash flow alone was NT$477B (about $14.9B); no 12-month figure given."
+ },
+ "guidance": [
+  [
+   "Q4 revenue",
+   "$52.3B-$54.3B"
+  ],
+  [
+   "Q4 gross margin",
+   "65%-67%"
+  ],
+  [
+   "Q4 operating margin",
+   "56.5%-58.5%"
+  ],
+  [
+   "2026 capex",
+   "$60B-$64B"
+  ]
+ ],
+ "big_holder": "Taiwan's National Development Fund owns about 6.4% (Dec 2025)",
+ "checkpoints": [
+  {
+   "name": "AI and HPC demand keeps growing",
+   "status": "green",
+   "value": "Revenue +41.2% y/y; HPC 68% of sales",
+   "note": "Management says AI demand still exceeds supply, and 2026 growth is now seen at about 44%."
+  },
+  {
+   "name": "Gross margin stays above 60% despite new fabs",
+   "status": "green",
+   "value": "66.4% in Q3; Q4 guide 65%-67%",
+   "note": "Pricing power is holding margins high even with the costly 2nm ramp and overseas factories."
+  },
+  {
+   "name": "Technology lead holds",
+   "status": "green",
+   "value": "2nm already 8% of wafer revenue; A16 due 2027",
+   "note": "TSMC is first to volume on each new node, and rivals have not shown matching results."
+  },
+  {
+   "name": "Politics and trade stay manageable",
+   "status": "amber",
+   "value": "US export-control bill passed the House (22 Dec)",
+   "note": "Direct China exposure is limited, but Taiwan risk, US tariffs and export rules can swing the stock."
+  }
+ ],
+ "peers": [
+  {
+   "name": "TSMC",
+   "ticker": "TSM",
+   "rev": "$46.72B",
+   "growth": 41.2,
+   "gm": 66.4,
+   "focus": "HPC 68% of sales; 3nm 33% of wafers"
+  },
+  {
+   "name": "Samsung (chip division)",
+   "ticker": "005930.KS",
+   "rev": "KRW 147.1T (DS division)",
+   "growth": null,
+   "gm": null,
+   "focus": "Mostly memory; foundry gave no figures but won 2nm HPC orders"
+  },
+  {
+   "name": "Intel Foundry",
+   "ticker": "INTC",
+   "rev": "$6.7B",
+   "growth": 58,
+   "gm": null,
+   "focus": "Operating loss $1.85B; mostly Intel's own chips"
+  },
+  {
+   "name": "SMIC",
+   "ticker": "0981.HK",
+   "rev": "$3.19B",
+   "growth": 33.9,
+   "gm": 29.9,
+   "focus": "China's biggest foundry; 97% of capacity in use"
+  }
+ ],
+ "peers_takeaway": "TSMC is several times bigger than any foundry rival and far more profitable: Intel Foundry still loses money and SMIC's margin is less than half of TSMC's. Samsung's chip profits come mainly from memory, not contract manufacturing.",
+ "peers_note": "All are quarters to 30 Sep 2026 (Intel to 26 Sep). Intel Foundry revenue includes sales to Intel itself; Samsung does not break out foundry revenue, so its whole chip (DS) division is shown.",
+ "zh": {
+  "about": {
+   "founders": "张忠谋，台湾当局与飞利浦出资支持",
+   "hq": "台湾新竹",
+   "ceo": "魏哲家（2018年起任CEO；2024年6月起兼任董事长）",
+   "employees": "约91,500人（2025年）",
+   "what": "台积电是全球最大的晶圆代工厂：它为英伟达、苹果、AMD、高通等公司生产其设计的芯片，自己不以品牌卖芯片。全球最先进的AI和手机芯片大多由它制造。",
+   "story": "1987年2月，张忠谋在新竹创立台积电，资金来自台湾当局和飞利浦，开创了只为他人制造芯片的“代工”模式。1993年在台湾上市，1997年成为首家在纽约证券交易所上市的台湾企业。2014年起拿下苹果 iPhone 芯片订单，后来又赶上AI芯片热潮，使其成为技术领先者。目前正在美国亚利桑那、日本和德国建厂，并把在美国的计划投资提高到2650亿美元。"
+  },
+  "segments": [
+   "高性能计算（AI、服务器、电脑）",
+   "智能手机",
+   "物联网、汽车、消费电子及其他"
+  ],
+  "segments_note": "2026年第三季度，单位：十亿美元，按台积电公布的平台占比（高性能计算68%，智能手机21%）乘以467.2亿美元收入估算；公司不按平台披露利润。按制程，3纳米占晶圆收入33%，5纳米28%，7纳米10%，2纳米8%。",
+  "guidance": [
+   "第四季度收入",
+   "第四季度毛利率",
+   "第四季度营业利润率",
+   "2026年资本开支"
+  ],
+  "big_holder": "台湾“国家发展基金”持股约6.4%（2025年12月）",
+  "checkpoints": [
+   {
+    "name": "AI和高性能计算需求持续增长",
+    "value": "收入同比+41.2%；高性能计算占68%",
+    "note": "管理层表示AI需求仍超过供给，2026年增长预期上调至约44%。"
+   },
+   {
+    "name": "新厂投产下毛利率仍保持60%以上",
+    "value": "第三季度66.4%；第四季度指引65%-67%",
+    "note": "即使2纳米爬坡和海外工厂成本高，定价能力仍让利润率维持高位。"
+   },
+   {
+    "name": "技术领先地位保持",
+    "value": "2纳米已占晶圆收入8%；A16预计2027年量产",
+    "note": "每个新制程台积电都率先量产，对手尚未拿出同等成果。"
+   },
+   {
+    "name": "政治和贸易风险可控",
+    "value": "美国出口管制法案在众议院通过（12月22日）",
+    "note": "直接的中国业务占比有限，但台海风险、美国关税和出口规定都可能令股价波动。"
+   }
+  ],
+  "peers": [
+   "高性能计算占销售68%；3纳米占晶圆33%",
+   "以存储芯片为主；代工未披露数字，但赢得2纳米高性能计算订单",
+   "营业亏损18.5亿美元；主要为英特尔自家芯片",
+   "中国最大代工厂；产能利用率97%"
+  ],
+  "peers_takeaway": "台积电规模是任何代工对手的数倍，利润也高得多：英特尔代工仍在亏损，中芯国际的毛利率不到台积电的一半。三星的芯片利润主要来自存储，而不是代工。",
+  "peers_note": "均为截至2026年9月30日的季度（英特尔至9月26日）。英特尔代工收入包含对英特尔自身的销售；三星不单独披露代工收入，因此显示其整个芯片（DS）部门。"
+ }
+}

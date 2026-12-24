@@ -1,0 +1,279 @@
+{
+ "ticker": "CRWV",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 52.27,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 32.2,
+ "ytd_pct": -27.0,
+ "range_52w": null,
+ "market_cap": "$26B",
+ "next_earnings": null,
+ "headline": "CoreWeave jumped about 40% in four days to $55.51 on 18 Dec, then slipped as it left the Nasdaq-100 on 21 Dec. New funding now covers its existing backlog through 2027.",
+ "tldr": "CRWV closed at $52.27 on 22 Dec, up about 32% from the 15 Dec close of $39.55 but down 27% this year. The bounce followed a $3B share-and-warrant sale, a $4.3B investment-grade loan and over $1.5B of customer prepayments, which the company says fully fund its current backlog through 2027. Debt of nearly $47B, losses and reliance on OpenAI are still the big worries, and short sellers hold about 29% of the float. Watch $39.5 (the 2026 closing low) as support and about $56.6 as resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "Heavy short interest can cause sharp moves both ways. The Nasdaq-100 exit is done, so index selling pressure should ease, but OpenAI or AI-funding headlines can still swing the stock."
+ },
+ "long_term": {
+  "view": "Neutral",
+  "text": "A $132.5B backlog and 168% revenue growth show strong demand for its AI cloud. But interest costs are larger than operating profit, so the long-term case depends on turning that backlog into cash before debt becomes a problem."
+ },
+ "levels": {
+  "support": 39.5,
+  "resistance": 56.6,
+  "text": "Support at the $39.51 2026 closing low (20 Nov); resistance near $56.60, the highest close since 12 Nov."
+ },
+ "news": [
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Up about 40% in four days",
+   "text": "CRWV rose four sessions in a row from $39.55 on 15 Dec to $55.51 on 18 Dec. 24/7 Wall St found no single cause; short sellers hold about 28.8% of the float.",
+   "detail": "Why it matters: a crowded short position can fuel fast rallies, but also means many investors are betting against it.",
+   "source": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/20/coreweave-stock-is-up-40-in-4-days-short-sellers-are-still-circling/"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "Removed from the Nasdaq-100",
+   "text": "Nasdaq dropped CoreWeave from the Nasdaq-100 before the open on 21 Dec, only six months after it joined. The stock stays listed on Nasdaq.",
+   "detail": "Why it matters: index funds had to sell, and leaving the index can mean less steady buying in future.",
+   "source": "Stocks Down Under",
+   "url": "https://stocksdownunder.com/coreweave-stock-nasdaq-removal-financing-deal/"
+  },
+  {
+   "tag": "Deal",
+   "tone": "up",
+   "title": "Funding plan covers backlog through 2027",
+   "text": "CoreWeave sold $3B of shares and warrants at $60, closed a $4.3B investment-grade loan maturing in 2032, and expects over $1.5B in new customer prepayments.",
+   "detail": "Why it matters: it lowers the near-term risk of running short of money, though the new shares and warrants dilute owners.",
+   "source": "Webull",
+   "url": "https://www.webull.com/news/16052629448688640"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "OpenAI worries hit shares on 4 Dec",
+   "text": "CRWV fell 12% to about $48 after a WSJ report that OpenAI, a key customer, was missing its internal revenue targets.",
+   "detail": "Why it matters: OpenAI is a large part of the backlog, and debt of nearly $47B leaves little room if orders slow.",
+   "source": "KoalaGains",
+   "url": "https://koalagains.com/daily-top-movers/top-losers/details/e4f44b27-53c2-465b-967e-7f1a73abe4d4"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "am",
+   "title": "Mixed analyst moves",
+   "text": "Cantor Fitzgerald raised its target to $104 from $96 on 21 Dec, while MoffettNathanson cut to $71 and Mizuho started at Hold with a $50 target.",
+   "detail": "Why it matters: views are split widely, from $39 to $180, which shows how uncertain the outlook is.",
+   "source": "TipRanks",
+   "url": "https://www.tipranks.com/stocks/crwv/forecast"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "One site estimates OpenAI makes up about $22.4B of CoreWeave's $132.5B backlog; the company has not confirmed this figure.",
+   "source": "KoalaGains",
+   "url": "https://koalagains.com/daily-top-movers/top-losers/details/e4f44b27-53c2-465b-967e-7f1a73abe4d4"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 101.18,
+  "high": 180.0,
+  "low": 39.0,
+  "ratings": {
+   "Buy": 21,
+   "Hold": 7,
+   "Sell": 3
+  },
+  "note": "Cantor Fitzgerald raised its target to $104 (21 Dec); Oppenheimer ($150) and Citizens JMP ($180) kept Buy. MoffettNathanson cut to $71 (Hold), Northland to $179 (Buy), and Mizuho started at Hold, $50 (TipRanks, 31 analysts)."
+ },
+ "fundamentals_period": "Q3 2026 (reported 10 Nov 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$3.66B (+168% y/y)",
+   "Bullish"
+  ],
+  [
+   "Net loss",
+   "-$709M (-$1.27/share vs -$1.16 est.)",
+   "Bearish"
+  ],
+  [
+   "Backlog",
+   "$132.5B (up from $104B in June)",
+   "Bullish"
+  ],
+  [
+   "2026 revenue guide",
+   "$13.0-13.3B (raised)",
+   "Bullish"
+  ],
+  [
+   "Debt",
+   "Nearly $47B",
+   "Bearish"
+  ],
+  [
+   "2026 capex plan",
+   "$37-39B",
+   "Neutral"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Vera Rubin NVL72 cloud",
+    "kind": "AI GPU cloud",
+    "what": "Nvidia's newest rack-scale AI system rented by the hour; Cognition is the first production customer.",
+    "date": "Available since 30 Sep 2026",
+    "src": "CoreWeave",
+    "url": "https://coreweave.com/news/coreweave-delivers-nvidia-vera-rubin-nvl72-performance-at-production-scale-starting-with-cognition"
+   },
+   {
+    "name": "GB200 / GB300 NVL72 cloud",
+    "kind": "AI GPU cloud",
+    "what": "Earlier Nvidia Blackwell rack systems that make up much of its fleet.",
+    "date": "Deployed",
+    "src": "Network World",
+    "url": "https://www.networkworld.com/article/4229739/coreweave-brings-nvidia-vera-rubin-ai-tools-to-its-cloud-services.html"
+   },
+   {
+    "name": "Forge",
+    "kind": "AI development platform",
+    "what": "Software tools for building and running AI models, with a 30-day free trial of the Pro edition.",
+    "date": "Available since Oct 2026",
+    "src": "Network World",
+    "url": "https://www.networkworld.com/article/4229739/coreweave-brings-nvidia-vera-rubin-ai-tools-to-its-cloud-services.html"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Nvidia Vera CPU support",
+    "kind": "Cloud compute",
+    "status": "Announced",
+    "what": "Adding Nvidia's Vera CPU, with an initial setup of 128 CPUs per rack.",
+    "date": "No general availability date given",
+    "src": "Network World",
+    "url": "https://www.networkworld.com/article/4229739/coreweave-brings-nvidia-vera-rubin-ai-tools-to-its-cloud-services.html"
+   },
+   {
+    "name": "1.85 GW active power",
+    "kind": "Data center capacity",
+    "status": "Expected",
+    "what": "Company target for powered, running data-center capacity.",
+    "date": "End of 2026",
+    "src": "Let's Data Science",
+    "url": "https://letsdatascience.com/news/coreweave-beats-q3-revenue-estimates-raises-2026-guidance-ba-f4170a31"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "31 Dec 2026",
+   "Year-end check on 1.85 GW power and $20-21B exit ARR targets"
+  ],
+  [
+   "Feb-Mar 2027 (date not announced)",
+   "Q4 2026 results"
+  ]
+ ],
+ "sources": "24/7 Wall St, TipRanks, Webull, Stocks Down Under, KoalaGains, Let's Data Science, CoreWeave, Network World, FourWeekMBA",
+ "zh": {
+  "headline": "CoreWeave四天大涨约40%,12月18日收于55.51美元,随后在12月21日被移出纳斯达克100指数后回落。新融资已覆盖其现有订单到2027年的资金需求。",
+  "tldr": "CRWV在12月22日收于52.27美元,比12月15日的39.55美元上涨约32%,但今年累计下跌27%。反弹前公司完成了30亿美元的股票加认股权证发行、43亿美元投资级贷款,以及超过15亿美元的客户预付款,公司称这足以为到2027年的现有订单提供资金。近470亿美元的债务、亏损和对OpenAI的依赖仍是主要担忧,做空者持有约29%的流通股。关注39.5美元(2026年收盘低点)支撑和约56.6美元阻力。",
+  "short_term_text": "高空头仓位可能带来双向剧烈波动。纳斯达克100退出已完成,指数卖压应会减弱,但OpenAI或AI融资消息仍可能大幅影响股价。",
+  "long_term_text": "1325亿美元的订单储备和168%的营收增长显示AI云需求强劲。但利息支出大于经营利润,长期前景取决于能否在债务成为问题之前把订单转化为现金。",
+  "levels_text": "支撑在2026年收盘低点39.51美元(11月20日);阻力在56.60美元附近,即11月12日以来的最高收盘价。",
+  "news": [
+   {
+    "tag": "市场",
+    "title": "四天上涨约40%",
+    "text": "CRWV连续四个交易日上涨,从12月15日的39.55美元涨到12月18日的55.51美元。24/7 Wall St未找到单一原因;做空者持有约28.8%的流通股。",
+    "detail": "意义:拥挤的空头仓位可能推动快速反弹,但也说明很多投资者在押注下跌。"
+   },
+   {
+    "tag": "市场",
+    "title": "被移出纳斯达克100指数",
+    "text": "纳斯达克在12月21日开盘前将CoreWeave移出纳斯达克100指数,距其加入仅六个月。股票仍在纳斯达克上市。",
+    "detail": "意义:指数基金必须卖出,离开指数也可能意味着未来缺少稳定的买盘。"
+   },
+   {
+    "tag": "交易",
+    "title": "融资计划覆盖到2027年的订单",
+    "text": "CoreWeave以60美元发行30亿美元股票和认股权证,完成43亿美元、2032年到期的投资级贷款,并预计获得超过15亿美元新客户预付款。",
+    "detail": "意义:降低了短期资金短缺的风险,但新股和认股权证会稀释现有股东。"
+   },
+   {
+    "tag": "市场",
+    "title": "12月4日OpenAI担忧打压股价",
+    "text": "《华尔街日报》报道关键客户OpenAI未达内部收入目标后,CRWV下跌12%至约48美元。",
+    "detail": "意义:OpenAI占订单储备很大一部分,而近470亿美元的债务让公司在订单放缓时几乎没有缓冲。"
+   },
+   {
+    "tag": "分析师",
+    "title": "分析师观点分歧",
+    "text": "Cantor Fitzgerald在12月21日将目标价从96美元上调至104美元,而MoffettNathanson下调至71美元,瑞穗首次给予持有评级、目标价50美元。",
+    "detail": "意义:目标价从39美元到180美元差距很大,说明前景非常不确定。"
+   }
+  ],
+  "unconfirmed": [
+   "有网站估计OpenAI约占CoreWeave 1325亿美元订单储备中的224亿美元;公司未证实这一数字。"
+  ],
+  "analyst_note": "Cantor Fitzgerald上调目标价至104美元(12月21日);Oppenheimer(150美元)和Citizens JMP(180美元)维持买入。MoffettNathanson下调至71美元(持有),Northland下调至179美元(买入),瑞穗首次给予持有、50美元(TipRanks,31位分析师)。",
+  "fundamentals_period": "2026年第三季度(2026年11月10日公布)",
+  "fundamentals_labels": [
+   "营收",
+   "净亏损",
+   "订单储备",
+   "2026年营收指引",
+   "债务",
+   "2026年资本支出计划"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "AI GPU云",
+     "what": "按小时出租英伟达最新的机架级AI系统;Cognition是首个生产客户。",
+     "date": "2026年9月30日起可用"
+    },
+    {
+     "kind": "AI GPU云",
+     "what": "较早的英伟达Blackwell机架系统,是其算力的主要部分。",
+     "date": "已部署"
+    },
+    {
+     "kind": "AI开发平台",
+     "what": "用于构建和运行AI模型的软件工具,专业版提供30天免费试用。",
+     "date": "2026年10月起可用"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "云计算",
+     "status": "已宣布",
+     "what": "增加英伟达Vera CPU,初期每机架128颗CPU。",
+     "date": "未公布全面上市日期"
+    },
+    {
+     "kind": "数据中心容量",
+     "status": "预计",
+     "what": "公司对已通电运行的数据中心容量的目标。",
+     "date": "2026年底"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2026年12月31日",
+    "年底检验1.85吉瓦电力和200-210亿美元年末ARR目标"
+   ],
+   [
+    "2027年2-3月(日期未公布)",
+    "2026年第四季度财报"
+   ]
+  ]
+ }
+}

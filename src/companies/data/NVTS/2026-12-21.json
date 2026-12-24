@@ -1,0 +1,282 @@
+{
+ "ticker": "NVTS",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 7.15,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 7.0,
+ "ytd_pct": null,
+ "range_52w": [
+  5.83,
+  34.16
+ ],
+ "market_cap": "$2.2B",
+ "next_earnings": null,
+ "headline": "Navitas committed up to $100M to secure US silicon-carbide chip capacity at X-FAB in Texas. The stock rallied with chips to $8.09, then gave it back to $7.15 by 22 Dec.",
+ "tldr": "NVTS closed at $7.15 on 22 Dec, up about 7% over five trading days but down from $8.09 on 18 Dec and about 79% below its 52-week high. The main news was a deal to prepay up to $100M for silicon-carbide capacity at X-FAB's Lubbock, Texas plant through 2035. Sales are growing fast from a small base ($14.0M in Q3, $16.0M guided for Q4), but the company still loses money and the prepayment uses a big slice of its $531.5M cash. Watch $6.66-6.68 (mid-Dec lows) as support and about $8.10 as resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The stock moves sharply with chip-sector swings and has given back most of last week's rally. Q4 results, likely in early 2027, are the next real test."
+ },
+ "long_term": {
+  "view": "Neutral",
+  "text": "Navitas is well placed for 800V power in AI data centers, working with Nvidia and Microchip. But revenue is still tiny against its value, losses continue, and it has funded itself partly by selling shares."
+ },
+ "levels": {
+  "support": 6.66,
+  "resistance": 8.1,
+  "text": "Support near $6.66-6.68 (14-15 Dec closes); resistance around $8.09, the 18 Dec close."
+ },
+ "news": [
+  {
+   "tag": "Deal",
+   "tone": "am",
+   "title": "Up to $100M for US silicon-carbide capacity",
+   "text": "Navitas will prepay up to $100M for capacity at X-FAB's Lubbock, Texas foundry, in stages through 2028, getting priority supply and credits on future wafer orders. The deal runs through 2035.",
+   "detail": "Why it matters: it secures supply for AI data-center power chips, but it is a large commitment next to $14M of quarterly sales.",
+   "source": "TIKR",
+   "url": "https://www.tikr.com/blog/navitas-commits-up-to-100-million-to-a-texas-fab-its-quarterly-revenue-is-14-million"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Shares jump with the chip rally",
+   "text": "NVTS rose about 11% early on 17 Dec, helped by the X-FAB news and a sector-wide chip rally, and closed at $8.09 on 18 Dec.",
+   "detail": "Why it matters: the gain did not hold; the stock was back at $7.15 by 22 Dec.",
+   "source": "IBTimes",
+   "url": "https://ibtimes.com.au/navitas-semiconductor-shares-rise-chip-rally-ai-data-centres-1880820"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "am",
+   "title": "New coverage and target cuts",
+   "text": "Susquehanna started at Hold with a $7 target, Needham cut to $12 from $15 (Buy) and Jefferies cut to $8 from $10 (Hold). Rosenblatt kept Buy at $13.",
+   "detail": "Why it matters: analysts see the AI power story but are lowering expectations on timing.",
+   "source": "TipRanks",
+   "url": "https://www.tipranks.com/stocks/nvts/forecast"
+  },
+  {
+   "tag": "Earnings",
+   "tone": "up",
+   "title": "Q3 sales up 38%; Q4 guided higher",
+   "text": "Q3 revenue was $14.0M, up 33% from Q2 and 38% from a year ago, with non-GAAP gross margin of 40.0%. Q4 is guided to $16.0M, about 119% higher than a year ago.",
+   "detail": "Why it matters: growth is speeding up, but the non-GAAP operating loss was still $10.9M.",
+   "source": "SEC filing",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001821769/000162828026069489/exhibit991-navitassemicond.htm"
+  }
+ ],
+ "unconfirmed": [],
+ "analysts": {
+  "consensus_target": 10.93,
+  "high": 13.0,
+  "low": 7.0,
+  "ratings": {
+   "Buy": 3,
+   "Hold": 2,
+   "Sell": 1
+  },
+  "note": "In mid-December Susquehanna started at Hold ($7), Needham cut to $12 (Buy), Jefferies cut to $8 (Hold) and Rosenblatt kept Buy at $13. Morgan Stanley's last rating is Sell (TipRanks, 6 analysts)."
+ },
+ "fundamentals_period": "Q3 2026 (reported 3 Nov 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$14.0M (+38% y/y, +33% q/q)",
+   "Bullish"
+  ],
+  [
+   "Gross margin (non-GAAP)",
+   "40.0%",
+   "Neutral"
+  ],
+  [
+   "Operating loss (non-GAAP)",
+   "-$10.9M",
+   "Bearish"
+  ],
+  [
+   "EPS (non-GAAP / GAAP)",
+   "-$0.03 / -$0.14",
+   "Bearish"
+  ],
+  [
+   "Cash",
+   "$531.5M (30 Sep 2026)",
+   "Bullish"
+  ],
+  [
+   "Q4 guidance",
+   "$16.0M +/-$0.5M",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "GaNFast Gen 5 (US-made)",
+    "kind": "Gallium nitride power chips",
+    "what": "Fast, efficient power chips; first US-made units shipped through GlobalFoundries.",
+    "date": "First shipments in Q3 2026",
+    "src": "SEC filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001821769/000162828026069489/exhibit991-navitassemicond.htm"
+   },
+   {
+    "name": "GeneSiC silicon carbide",
+    "kind": "High-voltage power chips",
+    "what": "SiC power chips for AI data centers, grid and industry, now also licensed to Magnachip.",
+    "date": "On sale",
+    "src": "SEC filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001821769/000162828026069489/exhibit991-navitassemicond.htm"
+   },
+   {
+    "name": "800V-to-12V power board with Nvidia",
+    "kind": "AI data-center power design",
+    "what": "Power delivery board built with Nvidia for its 800V rack architecture.",
+    "date": "Announced 12 Oct 2026",
+    "src": "SEC filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001821769/000162828026069489/exhibit991-navitassemicond.htm"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Claros vertical power (IVR)",
+    "kind": "Chip-level power delivery",
+    "status": "Confirmed",
+    "what": "Power technology placed next to or under AI processors, from the Claros acquisition closed 6 Oct 2026.",
+    "date": "In development; no launch date given",
+    "src": "SEC filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001821769/000162828026069489/exhibit991-navitassemicond.htm"
+   },
+   {
+    "name": "10 kV SiC power chips",
+    "kind": "Ultra-high-voltage SiC",
+    "status": "Announced",
+    "what": "Being developed after Navitas was picked by the US government.",
+    "date": "No date given",
+    "src": "SEC filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001821769/000162828026069489/exhibit991-navitassemicond.htm"
+   },
+   {
+    "name": "X-FAB Texas SiC capacity",
+    "kind": "Manufacturing capacity",
+    "status": "Confirmed",
+    "what": "Expansion to 14,000 SiC wafer starts per month at Lubbock, Texas.",
+    "date": "Payments Q2 2027 and Q2 2028; full capacity by 2030",
+    "src": "Finviz (Business Wire)",
+    "url": "https://finviz.com/news/433460/navitas-and-x-fab-announce-long-term-strategic-partnership-to-boost-us-domestic-sic-manufacturing-for-the-next-gen-ai-infrastructure-market"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "Feb-Mar 2027 (date not announced)",
+   "Q4 2026 results (guided $16.0M revenue)"
+  ],
+  [
+   "Q2 2027",
+   "Second $25M X-FAB payment, tied to production milestones"
+  ],
+  [
+   "Q2 2028",
+   "Final $50M X-FAB payment"
+  ]
+ ],
+ "sources": "SEC filing, TIKR, TipRanks, IBTimes, Stocktwits, Fox Business, Finviz (Business Wire)",
+ "zh": {
+  "headline": "纳微半导体承诺投入最多1亿美元,锁定X-FAB德州工厂的美国碳化硅芯片产能。股价随芯片股反弹至8.09美元,但到12月22日回落至7.15美元。",
+  "tldr": "NVTS在12月22日收于7.15美元,五个交易日上涨约7%,但低于12月18日的8.09美元,较52周高点低约79%。主要消息是公司将预付最多1亿美元,在2035年前锁定X-FAB德州拉伯克工厂的碳化硅产能。营收从小基数快速增长(第三季度1400万美元,第四季度指引1600万美元),但公司仍在亏损,且这笔预付款占其5.315亿美元现金的相当比例。关注6.66-6.68美元(12月中旬低点)支撑和约8.10美元阻力。",
+  "short_term_text": "股价随芯片板块大幅波动,上周的反弹已大部分回吐。预计2027年初公布的第四季度财报是下一个真正的考验。",
+  "long_term_text": "纳微在AI数据中心800V电源领域位置有利,与英伟达和Microchip合作。但相对其市值,营收仍很小,亏损持续,并且部分依靠增发股票融资。",
+  "levels_text": "支撑在6.66-6.68美元附近(12月14-15日收盘);阻力在8.09美元左右(12月18日收盘)。",
+  "news": [
+   {
+    "tag": "交易",
+    "title": "最多1亿美元锁定美国碳化硅产能",
+    "text": "纳微将分阶段(至2028年)预付最多1亿美元,获得X-FAB德州拉伯克代工厂的产能,享有优先供货和未来晶圆订单抵扣。协议有效期至2035年。",
+    "detail": "意义:为AI数据中心电源芯片锁定供应,但相对每季度1400万美元的营收,这是一笔很大的承诺。"
+   },
+   {
+    "tag": "市场",
+    "title": "随芯片股大涨",
+    "text": "受X-FAB消息和芯片板块整体上涨带动,NVTS在12月17日早盘上涨约11%,12月18日收于8.09美元。",
+    "detail": "意义:涨幅没有守住;到12月22日股价回到7.15美元。"
+   },
+   {
+    "tag": "分析师",
+    "title": "新覆盖与下调目标价",
+    "text": "Susquehanna首次覆盖给予持有、目标价7美元,Needham将目标价从15美元下调至12美元(买入),Jefferies从10美元下调至8美元(持有)。Rosenblatt维持买入,目标价13美元。",
+    "detail": "意义:分析师认可AI电源逻辑,但下调了对兑现时间的预期。"
+   },
+   {
+    "tag": "财报",
+    "title": "第三季度营收增长38%;第四季度指引更高",
+    "text": "第三季度营收1400万美元,环比增长33%,同比增长38%,非GAAP毛利率40.0%。第四季度指引1600万美元,同比增长约119%。",
+    "detail": "意义:增长在加速,但非GAAP经营亏损仍有1090万美元。"
+   }
+  ],
+  "unconfirmed": [],
+  "analyst_note": "12月中旬,Susquehanna首次覆盖给予持有(7美元),Needham下调至12美元(买入),Jefferies下调至8美元(持有),Rosenblatt维持买入、13美元。摩根士丹利最近的评级为卖出(TipRanks,6位分析师)。",
+  "fundamentals_period": "2026年第三季度(2026年11月3日公布)",
+  "fundamentals_labels": [
+   "营收",
+   "毛利率(非GAAP)",
+   "经营亏损(非GAAP)",
+   "每股收益(非GAAP / GAAP)",
+   "现金",
+   "第四季度指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "氮化镓功率芯片",
+     "what": "快速高效的功率芯片;首批美国制造产品经格芯出货。",
+     "date": "2026年第三季度首批出货"
+    },
+    {
+     "kind": "高压功率芯片",
+     "what": "用于AI数据中心、电网和工业的碳化硅功率芯片,现也授权给Magnachip。",
+     "date": "在售"
+    },
+    {
+     "kind": "AI数据中心电源设计",
+     "what": "与英伟达合作、用于其800V机架架构的电源板。",
+     "date": "2026年10月12日发布"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "芯片级供电",
+     "status": "已确认",
+     "what": "放置在AI处理器旁边或下方的供电技术,来自2026年10月6日完成收购的Claros。",
+     "date": "开发中;未公布上市日期"
+    },
+    {
+     "kind": "超高压碳化硅",
+     "status": "已宣布",
+     "what": "纳微获美国政府选中后正在开发。",
+     "date": "未公布日期"
+    },
+    {
+     "kind": "制造产能",
+     "status": "已确认",
+     "what": "拉伯克工厂碳化硅产能扩至每月1.4万片晶圆投片。",
+     "date": "2027年第二季度和2028年第二季度付款;2030年前达到满产能"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年2-3月(日期未公布)",
+    "2026年第四季度财报(指引营收1600万美元)"
+   ],
+   [
+    "2027年第二季度",
+    "第二笔2500万美元X-FAB付款,与生产里程碑挂钩"
+   ],
+   [
+    "2028年第二季度",
+    "最后一笔5000万美元X-FAB付款"
+   ]
+  ]
+ }
+}

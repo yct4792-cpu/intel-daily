@@ -1,0 +1,161 @@
+{
+ "ticker": "AMZN",
+ "as_of": "Q3 2026 results (29 Oct 2026)",
+ "about": {
+  "founded": "1994",
+  "founders": "Jeff Bezos",
+  "hq": "Seattle, Washington, USA",
+  "ceo": "Andy Jassy (CEO since July 2021; Jeff Bezos is executive chairman)",
+  "employees": "about 1,638,000 (30 Sep 2026)",
+  "what": "Amazon runs the world's biggest online store and marketplace, plus Prime, advertising, Whole Foods and devices. Its cloud arm, AWS, rents computing power, storage and AI chips to businesses and is where most of its profit comes from.",
+  "story": "Jeff Bezos started the company in his garage in Bellevue, Washington, in July 1994 as an online bookstore, first called Cadabra. It went public in 1997, opened to outside sellers in 2000 and launched Prime in 2005. In 2006 it started Amazon Web Services, which grew into the largest cloud business, and in 2017 it bought Whole Foods for $13.7B. Bezos handed the CEO job to Andy Jassy in 2021; Amazon is now spending heavily on AI data centres, its own Trainium chips and its Amazon Leo satellite network."
+ },
+ "segments": [
+  {
+   "name": "North America",
+   "rev": 112.9,
+   "op": 8.7
+  },
+  {
+   "name": "International",
+   "rev": 43.1,
+   "op": 1.6
+  },
+  {
+   "name": "AWS",
+   "rev": 46.0,
+   "op": 17.8
+  }
+ ],
+ "segments_note": "Q3 2026, $ billions. AWS is less than a quarter of sales but about 63% of operating profit.",
+ "balance": {
+  "cash_bn": 114.2,
+  "debt_bn": 173.1,
+  "fcf_ttm_bn": -42.4,
+  "source": "Q3 2026 results release (cash plus marketable securities; long-term debt)"
+ },
+ "guidance": [
+  [
+   "Q4 net sales",
+   "$240.0B-$247.0B (+12% to +16%)"
+  ],
+  [
+   "Q4 operating income",
+   "$28.5B-$33.5B"
+  ]
+ ],
+ "big_holder": "Jeff Bezos owns about 8.1% (after a gift in Nov 2026)",
+ "checkpoints": [
+  {
+   "name": "AWS growth stays above 30%",
+   "status": "green",
+   "value": "+39% y/y to $46.0B in Q3",
+   "note": "Cloud growth has sped up and AWS profit rose 55%."
+  },
+  {
+   "name": "Shop profits keep improving",
+   "status": "green",
+   "value": "North America op. income +82%; margin 7.7%",
+   "note": "Retail is turning into a real profit engine, not just a sales engine."
+  },
+  {
+   "name": "AI spending turns into cash, not just costs",
+   "status": "red",
+   "value": "Free cash flow -$42.4B over 12 months",
+   "note": "Spending on data centres is far ahead of cash coming in, and 2027 spending is set to rise again."
+  },
+  {
+   "name": "Total profit margin holds near records",
+   "status": "green",
+   "value": "13.9% operating margin in Q3 (record)",
+   "note": "Margins are at their best ever even with the heavy AI build-out."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "rev": "$201.9B",
+   "growth": 12,
+   "gm": 53.2,
+   "focus": "AWS $46.0B, +39%"
+  },
+  {
+   "name": "Microsoft",
+   "ticker": "MSFT",
+   "rev": "$92.3B",
+   "growth": 19,
+   "gm": null,
+   "focus": "Azure +48%"
+  },
+  {
+   "name": "Alphabet",
+   "ticker": "GOOGL",
+   "rev": "$127.6B",
+   "growth": 25,
+   "gm": null,
+   "focus": "Google Cloud $30.7B, +103%"
+  },
+  {
+   "name": "Walmart",
+   "ticker": "WMT",
+   "rev": "$188.8B",
+   "growth": 5.2,
+   "gm": null,
+   "focus": "Online sales +17%; ads +25%"
+  }
+ ],
+ "peers_takeaway": "AWS is still the biggest cloud, but Azure and especially Google Cloud are growing faster from smaller bases. In shopping, Amazon grows faster than Walmart, which is catching up online.",
+ "peers_note": "Amazon, Alphabet: Q3 2026 to 30 Sep; Microsoft: fiscal Q1 2027 to 30 Sep 2026; Walmart: fiscal Q3 2027 to 31 Oct 2026. Amazon's gross margin is worked out from its cost of sales; rivals' gross margins were not checked.",
+ "zh": {
+  "about": {
+   "founders": "杰夫·贝索斯",
+   "hq": "美国华盛顿州西雅图",
+   "ceo": "安迪·贾西（2021年7月起任CEO；贝索斯任执行董事长）",
+   "employees": "约163.8万人（2026年9月30日）",
+   "what": "亚马逊经营全球最大的网上商店和第三方卖家平台，还有 Prime 会员、广告、全食超市和电子设备。旗下云计算部门 AWS 向企业出租算力、存储和AI芯片，是公司大部分利润的来源。",
+   "story": "1994年7月，杰夫·贝索斯在华盛顿州贝尔维尤的车库里创办了这家网上书店，最初叫 Cadabra。公司1997年上市，2000年向外部卖家开放，2005年推出 Prime。2006年推出亚马逊云服务（AWS），后来成为全球最大的云业务；2017年以137亿美元收购全食超市。2021年贝索斯把CEO交给安迪·贾西；如今亚马逊正大举投资AI数据中心、自研 Trainium 芯片和 Amazon Leo 卫星网络。"
+  },
+  "segments": [
+   "北美",
+   "国际",
+   "AWS 云服务"
+  ],
+  "segments_note": "2026年第三季度，单位：十亿美元。AWS 占销售额不到四分之一，却贡献约63%的营业利润。",
+  "guidance": [
+   "第四季度净销售额",
+   "第四季度营业利润"
+  ],
+  "big_holder": "杰夫·贝索斯持股约8.1%（2026年11月赠股后）",
+  "checkpoints": [
+   {
+    "name": "AWS 增速保持30%以上",
+    "value": "第三季度同比+39%，达460亿美元",
+    "note": "云业务增速加快，AWS 利润增长55%。"
+   },
+   {
+    "name": "零售利润持续改善",
+    "value": "北美营业利润+82%；利润率7.7%",
+    "note": "零售业务正在变成真正的利润来源，而不只是销售额。"
+   },
+   {
+    "name": "AI投资能变成现金而不只是成本",
+    "value": "过去12个月自由现金流为-424亿美元",
+    "note": "数据中心支出远超现金流入，而2027年支出还将再增加。"
+   },
+   {
+    "name": "整体利润率保持在纪录水平附近",
+    "value": "第三季度营业利润率13.9%（历史新高）",
+    "note": "即使大举建设AI，利润率仍处于历史最佳。"
+   }
+  ],
+  "peers": [
+   "AWS 460亿美元，+39%",
+   "Azure +48%",
+   "谷歌云307亿美元，+103%",
+   "线上销售+17%；广告+25%"
+  ],
+  "peers_takeaway": "AWS 仍是最大的云平台，但 Azure 尤其是谷歌云以更小的基数增长更快。在零售方面，亚马逊增速高于沃尔玛，而沃尔玛正在线上追赶。",
+  "peers_note": "亚马逊、Alphabet：2026年第三季度（至9月30日）；微软：2027财年第一季度（至2026年9月30日）；沃尔玛：2027财年第三季度（至2026年10月31日）。亚马逊毛利率按其销售成本计算；对手毛利率未核实。"
+ }
+}

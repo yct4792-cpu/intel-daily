@@ -1,0 +1,306 @@
+{
+ "ticker": "ASML",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 1350.0,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 6.1,
+ "ytd_pct": null,
+ "range_52w": [
+  1035.15,
+  1999.96
+ ],
+ "market_cap": "$517B",
+ "next_earnings": "27 Jan 2027",
+ "headline": "ASML fell 4.2% on Tuesday after Congress passed a China chip export bill that tells allies like the Netherlands to match US limits on chipmaking tools. The bill still needs Trump's signature.",
+ "tldr": "ASML closed at $1,350 on 22 Dec, giving back part of a strong mid-December rally (still up about 6% over five trading days). The worry is the export bill's tool section (the MATCH Act part), which could squeeze ASML's China sales; ASML says the vote brings no immediate change to its business. Watch whether Trump signs it by 2 Jan, and Q4 results on 27 Jan. Key levels: about $1,272 support and $1,434 resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The bill is the swing factor. A signature would likely weigh on the stock again, while a veto or pocket veto could bring a relief bounce. Thin holiday trading can make moves bigger."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "ASML is the only maker of EUV machines and says planned supply for 2027 and 2028 will not fully meet demand. China rules are the main risk, since China was expected to be about 20% of 2026 sales."
+ },
+ "levels": {
+  "support": 1272,
+  "resistance": 1434,
+  "text": "Support near $1,272 (the 14-15 Dec closes); resistance at $1,434, the 18 Dec close before the bill news."
+ },
+ "news": [
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Congress passes China chip export bill",
+   "text": "The House passed the Export Controls Modernization Act 331-0 on 21 Dec after the Senate. Its tool section pushes allies, including the Netherlands, to match US controls within 150 days.",
+   "detail": "Why it matters: tighter Dutch rules could cut ASML's China sales and service work. Trump has not said whether he will sign.",
+   "source": "Tech Times",
+   "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "ASML drops 4.2% as chip stocks slide",
+   "text": "ASML fell 4.16% on 22 Dec as the chip ETF SMH lost 4.7%. ASML said the vote \"does not in itself introduce immediate changes\" to its operations.",
+   "detail": "Why it matters: the selloff erased the gains of 17-18 Dec, showing how sensitive the stock is to China headlines.",
+   "source": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Strong rally earlier in the week",
+   "text": "ASML rose from $1,272 on 15 Dec to $1,434 on 18 Dec as chip equipment stocks rebounded on AI memory and High-NA EUV demand.",
+   "detail": "Why it matters: buyers were active before the bill news, so the dip starts from a higher base.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/news/market-movers/262353073-market-movers-asml-20261217"
+  },
+  {
+   "tag": "Deal",
+   "tone": "neu",
+   "title": "2026 share buyback finished",
+   "text": "ASML bought 365,306 shares for about EUR 457M from 14-18 Dec and said this completes the buyback program announced on 28 Jan 2026.",
+   "detail": "Why it matters: steady buying support from the company ends for now; watch for a new program with Q4 results.",
+   "source": "Finviz (company release)",
+   "url": "https://finviz.com/news/435531/asml-reports-transactions-and-completion-of-its-current-share-buyback-program"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "am",
+   "title": "Wells Fargo trims target",
+   "text": "Wells Fargo cut its target to $2,200 from $2,400 on 17 Dec but kept Overweight. New Street upgraded to Buy on 7 Dec.",
+   "detail": "Why it matters: analysts still see big upside, but they are pricing in more China risk.",
+   "source": "MarketBeat",
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/ASML/forecast/"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "One analyst model in a market note says new US rules on older DUV tools and servicing in China could cut ASML earnings by up to 27%.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/news/market-movers/262353073-market-movers-asml-20261217"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 2161.86,
+  "high": 2623.0,
+  "low": 1415.0,
+  "ratings": {
+   "Strong Buy": 2,
+   "Buy": 17,
+   "Hold": 1,
+   "Sell": 2
+  },
+  "note": "Average target is about 60% above the price (MarketBeat, 22 analysts). Wells Fargo cut to $2,200 (Overweight) on 17 Dec; New Street upgraded to Buy on 7 Dec; JPMorgan trimmed to $2,350 in October."
+ },
+ "fundamentals_period": "Q3 2026 (reported 14 Oct 2026)",
+ "fundamentals": [
+  [
+   "Net sales",
+   "EUR 11.7B (+55% y/y, record)",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "57.5%",
+   "Bullish"
+  ],
+  [
+   "Net income",
+   "EUR 5.0B",
+   "Bullish"
+  ],
+  [
+   "EPS",
+   "EUR 12.95",
+   "Bullish"
+  ],
+  [
+   "Q4 2026 guidance",
+   "EUR 14.2-15.2B sales, ~57% margin",
+   "Bullish"
+  ],
+  [
+   "Full-year 2026 outlook",
+   "EUR 44-45B sales, ~56% margin",
+   "Neutral"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "TWINSCAN NXE:3800E",
+    "kind": "Low-NA EUV scanner",
+    "what": "ASML's current workhorse EUV tool for 3nm and 2nm chips; ASML expected to ship about 65 low-NA EUV machines in 2026.",
+    "date": "Released, shipping",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-lithograpy-roadmap-examined-from-duv-to-hyper-na"
+   },
+   {
+    "name": "TWINSCAN EXE:5200B",
+    "kind": "High-NA EUV scanner",
+    "what": "Second-generation High-NA tool; Intel was first to install and accept it and began high-volume output with High-NA on Intel 18A.",
+    "date": "Released; HVM milestone 15 Jul 2026",
+    "src": "ASML",
+    "url": "https://www.asml.com/news/press-releases/2026/high-na-euv-reaches-new-readiness-milestone"
+   },
+   {
+    "name": "DUV immersion scanners",
+    "kind": "DUV lithography",
+    "what": "Older but high-volume tools; these and their servicing are the products most exposed to new China limits.",
+    "date": "On sale",
+    "src": "Global Banking & Finance (Reuters)",
+    "url": "https://www.globalbankingandfinance.com/asml-shares-fall-us-congress-plan-restrict-china-exports/"
+   }
+  ],
+  "coming": [
+   {
+    "name": "TWINSCAN NXE:3800F",
+    "kind": "Low-NA EUV scanner",
+    "status": "Announced",
+    "what": "Faster low-NA EUV tool (at least 260 wafers per hour) for 2nm-class chips.",
+    "date": "2027-2028",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-lithograpy-roadmap-examined-from-duv-to-hyper-na"
+   },
+   {
+    "name": "EUV capacity expansion",
+    "kind": "Manufacturing capacity",
+    "status": "Confirmed",
+    "what": "ASML plans 30% more low-NA EUV and DUV immersion capacity in 2027 and is studying a further 30% for 2028.",
+    "date": "2027",
+    "src": "SEC 6-K (Q3 2026 release)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm"
+   },
+   {
+    "name": "TWINSCAN EXE:5400E",
+    "kind": "High-NA EUV scanner",
+    "status": "Announced",
+    "what": "Next High-NA generation for A10/A7-class chips, now in development.",
+    "date": "2032-2033",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-lithograpy-roadmap-examined-from-duv-to-hyper-na"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "2 Jan 2027",
+   "Likely deadline for Trump to sign or veto the export bill"
+  ],
+  [
+   "3 Jan 2027",
+   "Current Congress ends (pocket veto possible)"
+  ],
+  [
+   "27 Jan 2027",
+   "Q4 2026 results"
+  ]
+ ],
+ "sources": "Tech Times, StockTitan, TradingKey, Finviz, MarketBeat, Benzinga, SEC 6-K, ASML, Tom's Hardware",
+ "zh": {
+  "headline": "国会通过对华芯片出口法案，要求荷兰等盟友对齐美国的设备管制，ASML周二下跌4.2%。法案仍需特朗普签署。",
+  "tldr": "ASML 12月22日收于1,350美元，回吐了12月中旬的部分涨幅（五个交易日仍涨约6%）。市场担心法案中的设备条款（MATCH法案部分）会压缩ASML的中国销售；ASML表示投票本身不会立即改变其业务。关注特朗普是否在1月2日前签署，以及1月27日的第四季度财报。关键价位：支撑约1,272美元，阻力1,434美元。",
+  "short_term_text": "法案是关键变量。若签署，股价可能再受压；若否决或口袋否决，可能出现反弹。假期成交清淡，波动可能放大。",
+  "long_term_text": "ASML是唯一的EUV光刻机制造商，并表示2027和2028年的计划产能无法完全满足需求。中国政策是主要风险，预计中国约占2026年销售的20%。",
+  "levels_text": "支撑约1,272美元（12月14-15日收盘价）；阻力为1,434美元，即法案消息前12月18日的收盘价。",
+  "news": [
+   {
+    "tag": "政策",
+    "title": "国会通过对华芯片出口法案",
+    "text": "众议院12月21日以331比0通过《出口管制现代化法案》，参议院此前已通过。其设备条款要求荷兰等盟友在150天内对齐美国管制。",
+    "detail": "重要性：荷兰收紧规则可能削减ASML在华销售和服务业务。特朗普尚未表态是否签署。"
+   },
+   {
+    "tag": "市场",
+    "title": "芯片股下挫，ASML跌4.2%",
+    "text": "12月22日ASML下跌4.16%，芯片ETF SMH跌4.7%。ASML称投票\"本身不会立即改变\"其运营。",
+    "detail": "重要性：这次下跌抹去了12月17-18日的涨幅，显示股价对中国相关消息非常敏感。"
+   },
+   {
+    "tag": "市场",
+    "title": "本周早些时候强劲反弹",
+    "text": "受AI存储和High-NA EUV需求带动，ASML从12月15日的1,272美元涨至12月18日的1,434美元。",
+    "detail": "重要性：法案消息前买盘活跃，回调的起点较高。"
+   },
+   {
+    "tag": "交易",
+    "title": "2026年股票回购完成",
+    "text": "ASML在12月14-18日回购365,306股，约4.57亿欧元，并表示2026年1月28日宣布的回购计划已完成。",
+    "detail": "重要性：公司的持续买盘暂告一段落，关注第四季度财报时是否宣布新计划。"
+   },
+   {
+    "tag": "分析师",
+    "title": "富国银行下调目标价",
+    "text": "富国银行12月17日将目标价从2,400美元下调至2,200美元，维持\"增持\"。New Street于12月7日上调至\"买入\"。",
+    "detail": "重要性：分析师仍看到较大上行空间，但已计入更多中国风险。"
+   }
+  ],
+  "unconfirmed": [
+   "一份市场报道称，某分析师模型认为美国对中国旧款DUV设备及服务的新限制可能使ASML盈利最多减少27%。"
+  ],
+  "analyst_note": "平均目标价比现价高约60%（MarketBeat，22位分析师）。富国银行12月17日下调至2,200美元（增持）；New Street 12月7日上调至买入；摩根大通10月下调至2,350美元。",
+  "fundamentals_period": "2026年第三季度（2026年10月14日公布）",
+  "fundamentals_labels": [
+   "净销售额",
+   "毛利率",
+   "净利润",
+   "每股收益",
+   "2026年第四季度指引",
+   "2026全年展望"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "低NA EUV光刻机",
+     "what": "ASML目前主力EUV设备，用于3纳米和2纳米芯片；预计2026年出货约65台低NA EUV。",
+     "date": "已发布，出货中"
+    },
+    {
+     "kind": "高NA EUV光刻机",
+     "what": "第二代High-NA设备；英特尔率先安装验收，并已在Intel 18A上用High-NA量产。",
+     "date": "已发布；2026年7月15日达成量产里程碑"
+    },
+    {
+     "kind": "DUV光刻",
+     "what": "较旧但出货量大的设备；这类设备及其服务最受中国新限制影响。",
+     "date": "在售"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "低NA EUV光刻机",
+     "status": "已公布",
+     "what": "更快的低NA EUV设备（每小时至少260片晶圆），用于2纳米级芯片。",
+     "date": "2027-2028年"
+    },
+    {
+     "kind": "产能",
+     "status": "已确认",
+     "what": "ASML计划2027年将低NA EUV和DUV浸没式产能提高30%，并研究2028年再提高30%。",
+     "date": "2027年"
+    },
+    {
+     "kind": "高NA EUV光刻机",
+     "status": "已公布",
+     "what": "下一代High-NA设备，面向A10/A7级芯片，目前在开发中。",
+     "date": "2032-2033年"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年1月2日",
+    "特朗普签署或否决出口法案的可能期限"
+   ],
+   [
+    "2027年1月3日",
+    "本届国会结束（可能口袋否决）"
+   ],
+   [
+    "2027年1月27日",
+    "2026年第四季度财报"
+   ]
+  ]
+ }
+}

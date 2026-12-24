@@ -1,0 +1,66 @@
+{
+ "ticker": "ORCL",
+ "as_of": "Q2 FY2027 results (14 Dec 2026)",
+ "about": {
+  "founded": "1977",
+  "founders": "Larry Ellison, Bob Miner, Ed Oates",
+  "hq": "Austin, Texas, USA",
+  "ceo": "Clay Magouyrk and Mike Sicilia (co-CEOs since Sep 2025); Larry Ellison is chairman and CTO",
+  "employees": "about 141,000 (May 2026)",
+  "what": "Oracle sells database software, business apps (Fusion, NetSuite, health records) and, more and more, cloud computing power. Its fastest-growing business rents huge AI computer clusters to firms such as OpenAI, Meta and Google.",
+  "story": "Larry Ellison and two partners started the company in 1977 and built one of the first commercial relational databases. Oracle went public in 1986 and grew into the biggest business-database maker, then bought PeopleSoft, Sun Microsystems, NetSuite and Cerner to add apps and hardware. It was late to the cloud, but from 2024 its AI data-center deals turned it into a major AI cloud supplier. In September 2025 Safra Catz stepped aside and two co-CEOs took over, and the company is now borrowing heavily to build data centers."
+ },
+ "segments": [
+  {"name": "Cloud infrastructure (OCI)", "rev": 10.04, "op": null},
+  {"name": "Cloud applications (SaaS)", "rev": 4.29, "op": null},
+  {"name": "Software license and support", "rev": 5.64, "op": null},
+  {"name": "Services", "rev": 1.40, "op": null},
+  {"name": "Hardware", "rev": 0.72, "op": null}
+ ],
+ "segments_note": "Q2 FY2027 (to 30 Nov 2026), $ billions. Cloud is now 65% of sales; profit by business line is not given in the results release. Total operating profit was $7.43B (GAAP).",
+ "balance": {"cash_bn": 33.9, "debt_bn": 134.9, "fcf_ttm_bn": -43.2, "source": "Oracle Q2 FY27 results release; free cash flow from StockAnalysis quarterly data (last 4 quarters)"},
+ "guidance": [
+  ["Q3 revenue growth", "+36% to +40% (US dollars)"],
+  ["Q3 cloud revenue growth", "+75% to +81% (US dollars)"],
+  ["Q3 adjusted EPS", "$2.03 to $2.11"],
+  ["FY2027 capex", "$90B to $95B"]
+ ],
+ "big_holder": "Larry Ellison is the largest shareholder; he had pledged 413 million shares as loan collateral (Sep 2026 proxy)",
+ "checkpoints": [
+  {"name": "Cloud infrastructure keeps growing very fast", "status": "green", "value": "$10.0B, +146% y/y in Q2", "note": "AI capacity is turning into revenue faster than Oracle planned, and Q3 cloud growth is guided at 75-81%."},
+  {"name": "Backlog turns into revenue", "status": "amber", "value": "RPO $638B, +22% y/y but down from $664B in August", "note": "The order book is huge, but it shrank this quarter and a large part depends on OpenAI."},
+  {"name": "Free cash flow turns positive", "status": "red", "value": "-$24.4B in Q2; -$43.2B over 12 months", "note": "Building data centers costs far more than the business brings in today; Oracle expects about -$5B in the second half of FY27."},
+  {"name": "Debt stays manageable", "status": "amber", "value": "Debt about $134.9B vs cash $33.9B", "note": "Oracle says new funding covers its plans through FY2030, but interest costs and credit ratings need watching."}
+ ],
+ "peers": [
+  {"name": "Oracle", "ticker": "ORCL", "rev": "$22.1B", "growth": 38, "gm": null, "focus": "Cloud infrastructure $10.0B, +146%"},
+  {"name": "Amazon Web Services", "ticker": "AMZN", "rev": "$46.0B", "growth": 39, "gm": null, "focus": "Operating profit $17.8B, about 39% of AWS sales"},
+  {"name": "Microsoft Cloud", "ticker": "MSFT", "rev": "$63.9B", "growth": 30, "gm": null, "focus": "Azure grew 48%"},
+  {"name": "Google Cloud", "ticker": "GOOGL", "rev": "$30.7B", "growth": 103, "gm": null, "focus": "Operating profit $11.1B, about 36% margin"}
+ ],
+ "peers_takeaway": "Oracle's cloud infrastructure business is still much smaller than AWS, Microsoft and Google, but it is growing faster than all except Google Cloud. Unlike the big three, Oracle has no large cash-rich side business to pay for the build-out, so it relies on debt.",
+ "peers_note": "Oracle: whole company, quarter to 30 Nov 2026. Rivals: cloud units only, quarter to 30 Sep 2026 (Microsoft Cloud is Microsoft's own wider cloud measure; Azure revenue is not given in dollars). Gross margin is not reported for these units.",
+ "zh": {
+  "about": {
+   "founders": "拉里·埃里森（Larry Ellison）、鲍勃·迈纳（Bob Miner）、埃德·奥茨（Ed Oates）",
+   "hq": "美国得克萨斯州奥斯汀",
+   "ceo": "克莱·马古尔克（Clay Magouyrk）与迈克·西西里亚（Mike Sicilia），2025年9月起任联席CEO；拉里·埃里森任董事长兼首席技术官",
+   "employees": "约14.1万人（2026年5月）",
+   "what": "甲骨文销售数据库软件、企业应用（Fusion、NetSuite、医疗病历系统），并越来越多地出售云计算算力。增长最快的业务是向OpenAI、Meta、谷歌等公司出租大型AI计算集群。",
+   "story": "1977年，拉里·埃里森与两位伙伴创立公司，打造了最早的商用关系型数据库之一。甲骨文于1986年上市，成长为最大的企业数据库厂商，随后收购PeopleSoft、Sun Microsystems、NetSuite和Cerner，补齐应用和硬件。它进入云计算较晚，但从2024年起，AI数据中心订单使其成为主要的AI云供应商。2025年9月萨弗拉·卡兹卸任，由两位联席CEO接手；公司目前正大举借债建设数据中心。"
+  },
+  "segments": ["云基础设施（OCI）", "云应用（SaaS）", "软件许可与支持", "服务", "硬件"],
+  "segments_note": "2027财年第二季度（截至2026年11月30日），单位十亿美元。云业务已占销售额的65%；业绩公告未按业务线披露利润。公司整体经营利润为74.3亿美元（GAAP）。",
+  "guidance": ["第三季度营收增长", "第三季度云营收增长", "第三季度调整后每股收益", "2027财年资本开支"],
+  "big_holder": "拉里·埃里森是最大股东；截至2026年9月委托书，他已将4.13亿股质押用于个人贷款",
+  "checkpoints": [
+   {"name": "云基础设施保持高速增长", "value": "第二季度100亿美元，同比增长146%", "note": "AI算力转化为收入的速度快于甲骨文的计划，第三季度云业务增长指引为75-81%。"},
+   {"name": "订单储备转化为收入", "value": "剩余履约义务6380亿美元，同比增长22%，但低于8月的6640亿美元", "note": "订单规模巨大，但本季度有所下降，且很大一部分依赖OpenAI。"},
+   {"name": "自由现金流转正", "value": "第二季度-244亿美元；过去12个月-432亿美元", "note": "建设数据中心的花费远超目前业务带来的现金；公司预计2027财年下半年约为-50亿美元。"},
+   {"name": "债务保持可控", "value": "债务约1349亿美元，现金339亿美元", "note": "公司称新融资足以支撑到2030财年的计划，但利息成本和信用评级仍需关注。"}
+  ],
+  "peers": ["云基础设施100亿美元，增长146%", "经营利润178亿美元，约占AWS销售额的39%", "Azure增长48%", "经营利润111亿美元，利润率约36%"],
+  "peers_takeaway": "甲骨文的云基础设施业务规模仍远小于AWS、微软和谷歌，但增速高于除谷歌云以外的所有对手。与三大巨头不同，甲骨文没有现金充裕的大型副业来支付扩建费用，因此依赖借债。",
+  "peers_note": "甲骨文：公司整体，截至2026年11月30日的季度。对手：仅云业务部门，截至2026年9月30日的季度（Microsoft Cloud是微软自己的广义云指标；Azure未披露美元营收）。这些部门未披露毛利率。"
+ }
+}

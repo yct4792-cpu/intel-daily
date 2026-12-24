@@ -1,0 +1,160 @@
+{
+ "ticker": "SPCX",
+ "as_of": "Q3 2026 results (20 Oct 2026)",
+ "about": {
+  "founded": "2002",
+  "founders": "Elon Musk",
+  "hq": "Starbase, Texas, USA",
+  "ceo": "Elon Musk (founder, CEO since 2002)",
+  "employees": "over 22,000 (31 Mar 2026)",
+  "what": "SpaceX launches rockets (Falcon 9, Dragon and the new Starship) and sells Starlink satellite internet to homes, ships, planes and governments. Since merging with xAI it also sells AI services such as the Grok models, AI computing power and the Cursor coding tool.",
+  "story": "Elon Musk founded SpaceX in 2002 in California to cut the cost of going to space. Reusable Falcon 9 boosters made it the world's busiest launch company, and Starlink grew into its biggest money-maker. In February 2026 it merged with Musk's AI company xAI (which already owned X) in an all-stock deal valuing the group at about $1.25 trillion. It listed on Nasdaq on 12 Jun 2026 at $135 a share, raising $75B, then bought Cursor's maker for about $60B in stock. In December 2026 Starship Flight 16 caught both the booster and the ship for the first time."
+ },
+ "segments": [
+  {
+   "name": "AI (Super Intelligence)",
+   "rev": 7.56,
+   "op": 0.43
+  },
+  {
+   "name": "Connectivity (Starlink)",
+   "rev": 5.25,
+   "op": 2.37
+  },
+  {
+   "name": "Space (launch)",
+   "rev": 1.77,
+   "op": -0.01
+  }
+ ],
+ "segments_note": "Q3 2026, $ billions. AI is now just over half of revenue, but Starlink still earns most of the operating profit.",
+ "balance": {
+  "cash_bn": 89.9,
+  "debt_bn": 38.8,
+  "source": "Q3 2026 10-Q via SEC-API and StockTitan (cash includes marketable securities; debt includes finance leases). Trailing free cash flow not published; Q3 alone was about -$10.0B."
+ },
+ "guidance": [
+  [
+   "Q1 2027 revenue",
+   "$33-37B (CFO, as reported by TechCrunch and CNBC)"
+  ],
+  [
+   "Q4 2026 capital spending",
+   "$35-40B"
+  ]
+ ],
+ "big_holder": "Elon Musk owns about 6.4 billion shares and holds about 82% of the votes through super-voting shares",
+ "checkpoints": [
+  {
+   "name": "Starlink keeps growing fast and profitably",
+   "status": "green",
+   "value": "Connectivity revenue +69% y/y to $5.25B; $2.37B operating profit in Q3",
+   "note": "Starlink is the steady earner that pays for the rest, and both sales and profit are rising quickly."
+  },
+  {
+   "name": "The AI unit turns its huge spending into profit",
+   "status": "amber",
+   "value": "AI revenue $7.56B but only $0.43B operating profit; $16.4B of Q3 capex went to AI",
+   "note": "Sales are soaring, but profit is thin after heavy costs, including $1.2B of Cursor stock pay."
+  },
+  {
+   "name": "Cash burn stays covered",
+   "status": "amber",
+   "value": "Free cash flow about -$10.0B in Q3; $89.9B cash vs $38.8B debt; Q4 capex guided $35-40B",
+   "note": "The cash pile is large, but Q4 spending will be roughly double Q3, so the cushion can shrink fast."
+  },
+  {
+   "name": "Starship becomes fully reusable",
+   "status": "green",
+   "value": "Flight 16 caught the booster (21 Dec) and the ship (22 Dec)",
+   "note": "Full reuse is the key to much cheaper launches; it has worked once and now needs to repeat often."
+  }
+ ],
+ "peers": [
+  {
+   "name": "SpaceX",
+   "ticker": "SPCX",
+   "rev": "$14.58B",
+   "growth": 161,
+   "gm": 62.4,
+   "focus": "AI $7.56B; Starlink $5.25B"
+  },
+  {
+   "name": "Rocket Lab",
+   "ticker": "RKLB",
+   "rev": "$268M",
+   "growth": 73,
+   "gm": 33.6,
+   "focus": "Space systems $215M; launch $53M"
+  },
+  {
+   "name": "AST SpaceMobile",
+   "ticker": "ASTS",
+   "rev": "$42.3M",
+   "growth": 187,
+   "gm": null,
+   "focus": "Satellite-to-phone network; $1.3B contracted backlog"
+  },
+  {
+   "name": "Viasat",
+   "ticker": "VSAT",
+   "rev": "$1.18B",
+   "growth": 3,
+   "gm": 32.1,
+   "focus": "Defense $366M (+20%); communication services -3%"
+  }
+ ],
+ "peers_takeaway": "SpaceX is far bigger and faster-growing than any listed space rival, and its gross margin is about double theirs. Rocket Lab is the closest launch competitor but is still a fraction of the size.",
+ "peers_note": "All quarters ended 30 Sep 2026 (Viasat's fiscal Q2 2027). Gross margins for SpaceX (from SEC-API), Rocket Lab and Viasat are worked out from reported revenue and cost; AST's is not meaningful yet.",
+ "zh": {
+  "about": {
+   "founders": "埃隆·马斯克",
+   "hq": "美国得克萨斯州 Starbase",
+   "ceo": "埃隆·马斯克（创始人，2002年起任CEO）",
+   "employees": "超过22,000人（2026年3月31日）",
+   "what": "SpaceX 发射火箭（猎鹰9号、龙飞船和新的星舰），并向家庭、船舶、飞机和政府出售星链卫星上网服务。与 xAI 合并后，它还出售 AI 服务，例如 Grok 模型、AI 算力和 Cursor 编程工具。",
+   "story": "马斯克于2002年在加州创立 SpaceX，目标是降低进入太空的成本。可回收的猎鹰9号助推器让它成为全球最繁忙的发射公司，星链则成长为最大的赚钱业务。2026年2月，它以全股票方式与马斯克的 AI 公司 xAI（当时已拥有 X）合并，合并后估值约1.25万亿美元。2026年6月12日以每股135美元在纳斯达克上市，募资750亿美元，随后以约600亿美元股票收购 Cursor 的母公司。2026年12月，星舰第16次飞行首次同时回收了助推器和飞船。"
+  },
+  "segments": [
+   "AI（超级智能）",
+   "通信（星链）",
+   "航天（发射）"
+  ],
+  "segments_note": "2026年第三季度，单位：十亿美元。AI 现在占收入一半多一点，但营业利润大部分仍来自星链。",
+  "guidance": [
+   "2027年第一季度收入",
+   "2026年第四季度资本开支"
+  ],
+  "big_holder": "马斯克持有约64亿股，并通过高投票权股份掌握约82%的投票权",
+  "checkpoints": [
+   {
+    "name": "星链保持快速增长并持续赚钱",
+    "value": "第三季度通信收入同比增长69%至52.5亿美元；营业利润23.7亿美元",
+    "note": "星链是支撑其他业务的稳定现金来源，销售和利润都在快速上升。"
+   },
+   {
+    "name": "AI 业务把巨额投入变成利润",
+    "value": "AI 收入75.6亿美元，但营业利润只有4.3亿美元；第三季度资本开支中164亿美元投向 AI",
+    "note": "销售暴增，但在高成本（包括12亿美元 Cursor 股票薪酬）之后利润很薄。"
+   },
+   {
+    "name": "烧钱速度仍有现金覆盖",
+    "value": "第三季度自由现金流约 -100亿美元；现金899亿美元，债务388亿美元；第四季度资本开支指引350-400亿美元",
+    "note": "现金很多，但第四季度支出约为第三季度的两倍，缓冲可能很快缩小。"
+   },
+   {
+    "name": "星舰实现完全重复使用",
+    "value": "第16次飞行回收了助推器（12月21日）和飞船（12月22日）",
+    "note": "完全回收是大幅降低发射成本的关键；已成功一次，接下来需要经常重复。"
+   }
+  ],
+  "peers": [
+   "AI 75.6亿美元；星链 52.5亿美元",
+   "航天系统 2.15亿美元；发射 0.53亿美元",
+   "卫星直连手机网络；已签约订单13亿美元",
+   "国防 3.66亿美元（+20%）；通信服务 -3%"
+  ],
+  "peers_takeaway": "SpaceX 的规模和增速远超任何上市的航天对手，毛利率约为它们的两倍。Rocket Lab 是最接近的发射竞争者，但规模仍只是其零头。",
+  "peers_note": "均为截至2026年9月30日的季度（Viasat 为2027财年第二季度）。SpaceX（来自 SEC-API）、Rocket Lab 和 Viasat 的毛利率由公布的收入和成本计算；AST 的毛利率目前没有参考意义。"
+ }
+}

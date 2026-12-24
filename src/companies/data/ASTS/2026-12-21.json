@@ -1,0 +1,316 @@
+{
+ "ticker": "ASTS",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 32.83,
+ "price_date": "21 Dec 2026",
+ "week_change_pct": 40.1,
+ "ytd_pct": -54.8,
+ "range_52w": [
+  21.74,
+  133.86
+ ],
+ "market_cap": "~$9.1B (est.)",
+ "next_earnings": "~1 Mar 2027 (expected, not confirmed)",
+ "headline": "AT&T, Verizon and T-Mobile's joint venture picked AST SpaceMobile as its first satellite-to-phone partner. The stock jumped 17% on Monday, then gave back about 7% on Tuesday because the deal is not final yet.",
+ "tldr": "ASTS closed at $32.83 on 21 Dec, up about 40% from the 14 Dec close of $23.43, after the carrier deal and a FirstNet call handoff test. On 22 Dec it traded near $30.4 midday, down about 7%, as traders took profits. The deal is only an agreement in principle and terms are not public. Watch the next launch dates; support is near $28.4 and resistance near $35.4.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "Big news is now priced in and the stock is overbought after a 40% jump. Without a firm launch date or signed contracts, swings of 5-10% a day are likely."
+ },
+ "long_term": {
+  "view": "Neutral",
+  "text": "If launches go on time and carriers sign, AST could start paid service in 2027 with a large market. But it burns cash fast, carries about $4.1B of debt, and depends on other companies' rockets."
+ },
+ "levels": {
+  "support": 28.37,
+  "resistance": 35.41,
+  "text": "First support is about $28.4 then $25.3; resistance sits near Monday's high of $35.4."
+ },
+ "news": [
+  {
+   "tag": "Deal",
+   "tone": "up",
+   "title": "Big three US carriers pick AST",
+   "text": "On 21 Dec the AT&T, Verizon and T-Mobile joint venture named AST its first direct-to-device satellite partner. Shares hit $35.46 intraday and closed up 16.8% at $32.83.",
+   "detail": "Why it matters: it puts nearly all US phone users within reach of AST's network, but it is non-exclusive and final contracts are still to be signed.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/21/ast-spacemobile-stock-jumps-26-after-att-verizon-and-t-mobile-pick-it-as-their-satellite-partner/"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "Stock gives back 7% the next day",
+   "text": "On 22 Dec ASTS fell about 7% to around $30.4 midday as the rally cooled. It is still down about 55-58% for 2026.",
+   "detail": "Why it matters: the market wants signed terms and launch dates, not just headlines.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/22/ast-spacemobile-is-down-7-today-and-58-this-year-despite-a-big-three-wireless-carrier-win-can-asts-hit-53-by-2028/"
+  },
+  {
+   "tag": "Product",
+   "tone": "up",
+   "title": "FirstNet calls hand off to satellite",
+   "text": "On 16 Dec AST and AT&T moved live calls and data between the FirstNet public-safety network and BlueBird satellites on normal phones. The stock closed at $28.13 on 18 Dec, up 8.4% that day.",
+   "detail": "Why it matters: it is the third handoff test since November and shows the system works with ordinary phones.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/ast-spacemobile-stock-rises-firstnet-handoff-2026-12-18"
+  },
+  {
+   "tag": "Product",
+   "tone": "am",
+   "title": "Satellites ship, but launches still waiting",
+   "text": "BlueBird 19 left Texas for Florida, joining 17 and 18 for a New Glenn launch slated for early Q1 2027. BlueBirds 14-16 have waited at Cape Canaveral since September for a SpaceX date.",
+   "detail": "Why it matters: AST needs about 25 satellites for trials and about 45 by mid-2027; it has 13 in orbit now.",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/asts-52-week-bluebird-19-shipment-fund-manufacturing-delays-ending-launch-savings/cN5U8KoRaGB"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "down",
+   "title": "Two brokers cut targets to $30",
+   "text": "Berenberg cut to Hold with a $30 target (from $92) on 27 Nov, and Barclays moved to Equal Weight with a $30 target (from $60) on 30 Nov.",
+   "detail": "Why it matters: both say launch capacity AST does not control is the main risk.",
+   "source": "TIKR",
+   "url": "https://www.tikr.com/blog/ast-spacemobile-soars-25-in-a-week-but-two-analysts-just-cut-their-targets-to-30"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "24/7 Wall St. raises the idea of a separate direct deal with T-Mobile; neither company has said so.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/22/ast-spacemobile-is-down-7-today-and-58-this-year-despite-a-big-three-wireless-carrier-win-can-asts-hit-53-by-2028/"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 53.32,
+  "high": 93.0,
+  "low": 30.0,
+  "ratings": {
+   "Strong Buy": 1,
+   "Buy": 4,
+   "Hold": 7,
+   "Sell": 1
+  },
+  "note": "Berenberg (Hold, $30) and Barclays (Equal Weight, $30) cut targets in late November. Consensus and counts are from 24/7 Wall St.; the $30-$93 target range is from Benzinga's 9-analyst set."
+ },
+ "fundamentals_period": "Q3 2026 (reported 9 Nov 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$42.3M (+187% y/y; est. $46M)",
+   "Neutral"
+  ],
+  [
+   "Loss per share",
+   "-$0.44",
+   "Neutral"
+  ],
+  [
+   "Net loss",
+   "$132.4M",
+   "Bearish"
+  ],
+  [
+   "2026 revenue guide",
+   "$150M-$200M (reaffirmed)",
+   "Neutral"
+  ],
+  [
+   "Cash vs debt",
+   "~$3.2B cash; $4.08B long-term debt",
+   "Bearish"
+  ],
+  [
+   "Contracted backlog",
+   "$1.3B",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "BlueBird network (pre-commercial)",
+    "kind": "Satellite-to-phone network",
+    "what": "13 satellites in orbit doing live tests with AT&T and FirstNet on normal phones; no paid subscriber service yet.",
+    "date": "Testing now",
+    "src": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/22/ast-spacemobile-is-down-7-today-and-58-this-year-despite-a-big-three-wireless-carrier-win-can-asts-hit-53-by-2028/"
+   },
+   {
+    "name": "US government services",
+    "kind": "Government contracts",
+    "what": "16 US government awards including a Space Force sensing contract worth about $100M.",
+    "date": "In progress",
+    "src": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/17/asts-stock-has-fallen-the-bigger-story-may-be-just-beginning/"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Intermittent US service",
+    "kind": "Satellite-to-phone service",
+    "status": "Expected",
+    "what": "Part-time coverage in the US, Canada, Japan, Saudi Arabia and the UK.",
+    "date": "Targeted before end of 2026",
+    "src": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/17/asts-stock-has-fallen-the-bigger-story-may-be-just-beginning/"
+   },
+   {
+    "name": "BlueBirds 17-19",
+    "kind": "Satellites",
+    "status": "Expected",
+    "what": "Three satellites on Blue Origin's New Glenn, which has not flown since a May pad explosion.",
+    "date": "Early Q1 2027",
+    "src": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/asts-52-week-bluebird-19-shipment-fund-manufacturing-delays-ending-launch-savings/cN5U8KoRaGB"
+   },
+   {
+    "name": "Commercial service",
+    "kind": "Satellite-to-phone service",
+    "status": "Expected",
+    "what": "Full paid service once about 45 satellites are up; AST targets $1B revenue in its first 12 months.",
+    "date": "Mid-2027",
+    "src": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/asts-52-week-bluebird-19-shipment-fund-manufacturing-delays-ending-launch-savings/cN5U8KoRaGB"
+   },
+   {
+    "name": "Blacklift",
+    "kind": "Own reusable rocket",
+    "status": "Announced",
+    "what": "AST's own rocket to carry up to five BlueBirds per flight and cut launch cost per satellite by about 75%.",
+    "date": "Late 2028",
+    "src": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/asts-52-week-bluebird-19-shipment-fund-manufacturing-delays-ending-launch-savings/cN5U8KoRaGB"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "End Dec 2026",
+   "Intermittent US service target"
+  ],
+  [
+   "Early Q1 2027",
+   "BlueBirds 17-19 launch on New Glenn"
+  ],
+  [
+   "~1 Mar 2027",
+   "Q4 2026 results (expected)"
+  ],
+  [
+   "Mid-2027",
+   "~45 satellites and commercial service"
+  ]
+ ],
+ "sources": "24/7 Wall St., Benzinga, Unusual Whales, Stocktwits, TIKR, FX Leaders",
+ "zh": {
+  "headline": "AT&T、Verizon 和 T-Mobile 的合资公司选中 AST SpaceMobile 作为首个卫星直连手机合作伙伴。股价周一大涨17%，但因协议尚未最终敲定，周二回吐约7%。",
+  "tldr": "ASTS 12月21日收于32.83美元，较12月14日收盘价23.43美元上涨约40%，受运营商合作和 FirstNet 通话切换测试推动。12月22日盘中跌约7%至30.4美元左右，投资者获利了结。该协议只是原则性协议，条款未公开。关注下一次发射日期；支撑约28.4美元，阻力约35.4美元。",
+  "short_term_text": "利好已基本反映在股价中，大涨40%后已超买。在没有确定发射日期或签署合同前，单日5-10%的波动可能持续。",
+  "long_term_text": "如果发射按时进行且运营商签约，AST 有望在2027年开始收费服务，市场空间很大。但公司烧钱快，负债约41亿美元，并依赖其他公司的火箭。",
+  "levels_text": "第一支撑约28.4美元，其次25.3美元；阻力在周一高点35.4美元附近。",
+  "news": [
+   {
+    "tag": "合作",
+    "title": "美国三大运营商选中 AST",
+    "text": "12月21日，AT&T、Verizon 和 T-Mobile 的合资公司宣布 AST 为首个直连手机卫星合作伙伴。股价盘中触及35.46美元，收涨16.8%至32.83美元。",
+    "detail": "重要性：几乎覆盖全美手机用户，但合作非独家，最终合同尚未签署。"
+   },
+   {
+    "tag": "市场",
+    "title": "次日回吐7%",
+    "text": "12月22日 ASTS 盘中跌约7%至30.4美元左右。2026年至今仍下跌约55-58%。",
+    "detail": "重要性：市场需要看到签署的条款和发射日期，而不只是新闻标题。"
+   },
+   {
+    "tag": "产品",
+    "title": "FirstNet 通话切换至卫星",
+    "text": "12月16日，AST 与 AT&T 在普通手机上实现 FirstNet 公共安全网络与 BlueBird 卫星之间的通话和数据切换。12月18日股价收于28.13美元，当日涨8.4%。",
+    "detail": "重要性：这是11月以来第三次切换测试，证明系统可用普通手机运行。"
+   },
+   {
+    "tag": "产品",
+    "title": "卫星已运抵，但发射仍在等待",
+    "text": "BlueBird 19 已从德州运往佛州，与17、18号一起等待2027年一季度初搭乘 New Glenn 发射。BlueBird 14-16 自9月起一直在卡纳维拉尔角等待 SpaceX 的发射日期。",
+    "detail": "重要性：AST 试运行需要约25颗卫星，2027年中需约45颗，目前在轨13颗。"
+   },
+   {
+    "tag": "分析师",
+    "title": "两家券商将目标价下调至30美元",
+    "text": "Berenberg 于11月27日下调至持有，目标价从92美元降至30美元；Barclays 于11月30日调整为持股观望，目标价从60美元降至30美元。",
+    "detail": "重要性：两家都认为 AST 无法控制的发射能力是主要风险。"
+   }
+  ],
+  "unconfirmed": [
+   "24/7 Wall St. 提出可能与 T-Mobile 另签直接协议的设想；双方均未证实。"
+  ],
+  "analyst_note": "Berenberg（持有，30美元）和 Barclays（持股观望，30美元）在11月下旬下调目标价。共识价和评级数量来自 24/7 Wall St.；30-93美元的目标价区间来自 Benzinga 统计的9位分析师。",
+  "fundamentals_period": "2026年第三季度（2026年11月9日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "每股亏损",
+   "净亏损",
+   "2026年营收指引",
+   "现金与债务",
+   "已签约订单"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "卫星直连手机网络",
+     "what": "13颗在轨卫星正与 AT&T 和 FirstNet 在普通手机上进行实测；尚无付费用户服务。",
+     "date": "测试中"
+    },
+    {
+     "kind": "政府合同",
+     "what": "共16项美国政府合同，包括价值约1亿美元的太空军传感合同。",
+     "date": "执行中"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "卫星直连手机服务",
+     "status": "预期",
+     "what": "在美国、加拿大、日本、沙特和英国提供间歇性覆盖。",
+     "date": "目标2026年底前"
+    },
+    {
+     "kind": "卫星",
+     "status": "预期",
+     "what": "三颗卫星搭乘蓝色起源的 New Glenn 发射，该火箭自5月发射台爆炸后尚未飞行。",
+     "date": "2027年一季度初"
+    },
+    {
+     "kind": "卫星直连手机服务",
+     "status": "预期",
+     "what": "约45颗卫星到位后提供全面收费服务；AST 目标首12个月营收10亿美元。",
+     "date": "2027年中"
+    },
+    {
+     "kind": "自研可复用火箭",
+     "status": "已宣布",
+     "what": "每次可运载最多五颗 BlueBird，单颗卫星发射成本降低约75%。",
+     "date": "2028年底"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2026年12月底",
+    "美国间歇性服务目标"
+   ],
+   [
+    "2027年一季度初",
+    "BlueBird 17-19 搭乘 New Glenn 发射"
+   ],
+   [
+    "约2027年3月1日",
+    "2026年第四季度财报（预期）"
+   ],
+   [
+    "2027年中",
+    "约45颗卫星及商业服务"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "ticker": "QCOM",
+ "as_of": "Q4 FY2026 results (5 Nov 2026)",
+ "about": {
+  "founded": "1985",
+  "founders": "Irwin Jacobs, Andrew Viterbi and five colleagues",
+  "hq": "San Diego, California, USA",
+  "ceo": "Cristiano Amon (CEO since June 2021)",
+  "employees": "about 57,000",
+  "what": "Qualcomm designs Snapdragon chips for phones, cars, PCs and smart devices, and is moving into data center AI chips. It also earns licence fees from almost every phone maker for its wireless patents. Other companies, mainly TSMC and Samsung, make its chips.",
+  "story": "Qualcomm was started in 1985 by Irwin Jacobs, Andrew Viterbi and five others and made its name with CDMA, a wireless technology that became part of 3G phone networks. It built a very profitable patent licensing business alongside its Snapdragon phone chips. A planned purchase of NXP was dropped in 2018, and a long legal fight with Apple was settled in 2019. Under Cristiano Amon it has pushed into cars, PCs and data centers, buying Alphawave in December 2025, while Apple moves to its own modems."
+ },
+ "segments": [
+  {
+   "name": "Handset chips",
+   "rev": 5.14,
+   "op": null
+  },
+  {
+   "name": "Automotive chips",
+   "rev": 1.99,
+   "op": null
+  },
+  {
+   "name": "IoT chips",
+   "rev": 1.89,
+   "op": null
+  },
+  {
+   "name": "Licensing (QTL)",
+   "rev": 1.3,
+   "op": 0.92
+  }
+ ],
+ "segments_note": "Q4 FY2026 (quarter to 27 Sep 2026), $ billions. Total revenue $10.44B, down 7% from a year ago; the three chip lines together (QCT) made $2.14B before tax, a 24% margin. Handsets fell 26% while automotive rose 89%.",
+ "balance": {
+  "cash_bn": 7.7,
+  "debt_bn": 15.1,
+  "fcf_ttm_bn": 8.7,
+  "source": "Qualcomm FY2026 results and 10-K via Zacks, sec-api and StockAnalysis (cash includes marketable securities)"
+ },
+ "guidance": [
+  [
+   "Q1 FY2027 revenue",
+   "$10.4-11.2B"
+  ],
+  [
+   "Q1 EPS (adj.)",
+   "$2.15-2.35"
+  ],
+  [
+   "Q1 chip revenue (QCT)",
+   "$9.0-9.6B"
+  ],
+  [
+   "Q1 QCT profit margin",
+   "20-22%"
+  ]
+ ],
+ "checkpoints": [
+  {
+   "name": "Non-phone growth replaces Apple",
+   "status": "green",
+   "value": "Automotive $1.99B, +89% y/y",
+   "note": "Cars are now Qualcomm's fastest-growing business and almost twice last year's size."
+  },
+  {
+   "name": "Phone chip sales stabilise",
+   "status": "red",
+   "value": "Handsets $5.14B, -26% y/y",
+   "note": "Phone chip sales fell sharply and Apple is shifting most iPhones to its own modems."
+  },
+  {
+   "name": "Chip profit margin holds",
+   "status": "red",
+   "value": "QCT margin 24% (29.5% a year ago); 20-22% guided",
+   "note": "The chip unit's margin is falling and the next-quarter guide is lower still."
+  },
+  {
+   "name": "Data center reaches $5B target",
+   "status": "amber",
+   "value": "$5B FY2027 target, not yet reported separately",
+   "note": "Management reaffirmed the goal and data center moves into the chip unit from Q1, so clearer numbers should come with the next report."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Qualcomm",
+   "ticker": "QCOM",
+   "rev": "$10.44B",
+   "growth": -7,
+   "gm": 50.7,
+   "focus": "Automotive $1.99B (+89%)"
+  },
+  {
+   "name": "MediaTek",
+   "ticker": "2454.TW",
+   "rev": "NT$168.1B",
+   "growth": 18,
+   "gm": 46.3,
+   "focus": "First AI accelerator shipping; about $16B target for 2027"
+  },
+  {
+   "name": "Intel",
+   "ticker": "INTC",
+   "rev": "$16.5B",
+   "growth": 21,
+   "gm": 44.1,
+   "focus": "Data center $7.3B; rival in PC chips"
+  },
+  {
+   "name": "NXP",
+   "ticker": "NXPI",
+   "rev": "$3.79B",
+   "growth": 19,
+   "gm": 58.6,
+   "focus": "Automotive $2.07B (+13%)"
+  }
+ ],
+ "peers_takeaway": "Qualcomm is the only one of these four whose sales fell, because of weak phone chips and the Apple exit. Its car business is now almost as big as NXP's and growing much faster.",
+ "peers_note": "Qualcomm: quarter to 27 Sep 2026 (GAAP margin). MediaTek: July-September 2026. Intel: Q3 2026 (adjusted margin). NXP: quarter to 27 Sep 2026 (adjusted margin).",
+ "zh": {
+  "about": {
+   "founders": "Irwin Jacobs、Andrew Viterbi及另外五位同事",
+   "hq": "美国加利福尼亚州圣迭戈",
+   "ceo": "Cristiano Amon（2021年6月起任CEO）",
+   "employees": "约57,000人",
+   "what": "高通设计用于手机、汽车、电脑和智能设备的骁龙芯片，并正进军数据中心AI芯片。它还向几乎所有手机厂商收取无线专利授权费。芯片主要由台积电和三星代工生产。",
+   "story": "高通由Irwin Jacobs、Andrew Viterbi等七人于1985年创立，凭借CDMA无线技术成名，该技术成为3G网络的一部分。它在骁龙手机芯片之外建立了利润极高的专利授权业务。2018年放弃收购恩智浦，2019年与苹果的长期诉讼达成和解。在Cristiano Amon带领下，高通进军汽车、电脑和数据中心，并于2025年12月收购Alphawave，而苹果正转向自研调制解调器。"
+  },
+  "segments": [
+   "手机芯片",
+   "汽车芯片",
+   "物联网芯片",
+   "专利授权（QTL）"
+  ],
+  "segments_note": "2026财年第四季度（截至2026年9月27日），单位：十亿美元。总营收104.4亿美元，同比下降7%；三条芯片业务合计（QCT）税前利润21.4亿美元，利润率24%。手机芯片下降26%，汽车芯片增长89%。",
+  "guidance": [
+   "2027财年第一季度营收",
+   "第一季度每股收益（调整后）",
+   "第一季度芯片营收（QCT）",
+   "第一季度QCT利润率"
+  ],
+  "checkpoints": [
+   {
+    "name": "非手机业务弥补苹果流失",
+    "value": "汽车19.9亿美元，同比+89%",
+    "note": "汽车已成为高通增长最快的业务，规模接近去年的两倍。"
+   },
+   {
+    "name": "手机芯片销售企稳",
+    "value": "手机芯片51.4亿美元，同比-26%",
+    "note": "手机芯片销售大幅下滑，苹果正把大部分iPhone转向自研调制解调器。"
+   },
+   {
+    "name": "芯片业务利润率守住",
+    "value": "QCT利润率24%（去年同期29.5%）；指引20-22%",
+    "note": "芯片部门利润率下滑，下季度指引更低。"
+   },
+   {
+    "name": "数据中心达到50亿美元目标",
+    "value": "2027财年目标50亿美元，尚未单独披露",
+    "note": "管理层重申目标；数据中心从第一季度起并入芯片部门，下次财报应能看到更清楚的数据。"
+   }
+  ],
+  "peers": [
+   "汽车19.9亿美元（+89%）",
+   "首款AI加速器开始出货；2027年目标约160亿美元",
+   "数据中心73亿美元；电脑芯片竞争对手",
+   "汽车20.7亿美元（+13%）"
+  ],
+  "peers_takeaway": "四家公司中只有高通营收下滑，原因是手机芯片疲弱和苹果流失。它的汽车业务规模已接近恩智浦，而且增长快得多。",
+  "peers_note": "高通：截至2026年9月27日的季度（GAAP毛利率）。联发科：2026年7-9月。英特尔：2026年第三季度（调整后毛利率）。恩智浦：截至2026年9月27日的季度（调整后毛利率）。"
+ }
+}

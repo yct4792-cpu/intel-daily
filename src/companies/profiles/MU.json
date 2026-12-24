@@ -1,0 +1,170 @@
+{
+ "ticker": "MU",
+ "as_of": "Q1 FY2027 results (Dec 2026)",
+ "about": {
+  "founded": "1978",
+  "founders": "Ward Parkinson, Joe Parkinson, Dennis Wilson, Doug Pitman",
+  "hq": "Boise, Idaho, USA",
+  "ceo": "Sanjay Mehrotra (CEO since May 2017; co-founded SanDisk)",
+  "employees": "about 61,000 (Sept 2026)",
+  "what": "Micron makes memory chips: DRAM, which computers use as working memory, high-bandwidth memory (HBM) stacked next to AI chips, and NAND flash for storage and SSDs. It sells to cloud and AI data centers, PC and phone makers, and car and industrial companies.",
+  "story": "Micron began in 1978 as a small chip design firm in the basement of a Boise dental office and started making its own DRAM in the early 1980s, helped by Idaho investors including potato farmer J.R. Simplot. It survived many boom-and-bust memory cycles that pushed most US rivals out. It bought Japan's Elpida in 2013, making it one of only three big DRAM makers next to Samsung and SK hynix. The AI boom turned HBM into its fastest-growing product, and fiscal 2026 revenue reached a record $133B."
+ },
+ "segments": [
+  {
+   "name": "Cloud Memory (CMBU)",
+   "rev": 20.909,
+   "op": 16.31
+  },
+  {
+   "name": "Core Data Center (CDBU)",
+   "rev": 20.892,
+   "op": 17.97
+  },
+  {
+   "name": "Mobile and Client (MCBU)",
+   "rev": 13.485,
+   "op": 12.0
+  },
+  {
+   "name": "Automotive and Embedded (AEBU)",
+   "rev": 8.323,
+   "op": 6.91
+  }
+ ],
+ "segments_note": "Q1 FY2027 (quarter to 3 Dec 2026), $ billions. Total revenue $63.6B, up 366% from a year ago; by product, DRAM was $46.5B and NAND $16.6B. Segment profits are worked out from the operating margins Micron reports, so they are approximate.",
+ "balance": {
+  "cash_bn": 119.2,
+  "debt_bn": 4.7,
+  "fcf_ttm_bn": 94.9,
+  "source": "Micron Q1 FY2027 and Q4 FY2026 releases (cash includes long-term marketable investments; adjusted free cash flow)"
+ },
+ "guidance": [
+  [
+   "Q2 revenue",
+   "$68.0B ± $1.5B"
+  ],
+  [
+   "Q2 gross margin",
+   "about 87%"
+  ],
+  [
+   "Q2 EPS (adj.)",
+   "$43.50 ± $1.00"
+  ]
+ ],
+ "checkpoints": [
+  {
+   "name": "HBM stays sold out",
+   "status": "green",
+   "value": "Sold out for 2027; HBM4 ramping",
+   "note": "Micron says 2027 HBM pricing and volumes are already fixed and HBM4 shipments should pass HBM3E early in 2027."
+  },
+  {
+   "name": "Margins hold near the peak",
+   "status": "green",
+   "value": "87.0% adj. gross margin; about 87% guided",
+   "note": "Margins held flat from last quarter and the Q2 guide keeps them there."
+  },
+  {
+   "name": "NAND demand holds up",
+   "status": "amber",
+   "value": "NAND bits shipped fell slightly; prices up low-20s %",
+   "note": "NAND revenue still rose on price, but the CEO warned of weaker near-term NAND demand from export rules and soft consumer sales."
+  },
+  {
+   "name": "Spending stays disciplined",
+   "status": "amber",
+   "value": "Net capex $11.7B in Q1; about $24B in first half",
+   "note": "Big new factories support growth but could add too much supply if AI demand slows, the classic memory-cycle risk."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Micron",
+   "ticker": "MU",
+   "rev": "$63.6B",
+   "growth": 366,
+   "gm": 87.0,
+   "focus": "HBM sold out for 2027"
+  },
+  {
+   "name": "SK hynix",
+   "ticker": "000660.KS",
+   "rev": "KRW 104.6T",
+   "growth": 328,
+   "gm": null,
+   "focus": "Operating margin 80%; HBM4 now main product"
+  },
+  {
+   "name": "Samsung Electronics (chips)",
+   "ticker": "005930.KS",
+   "rev": "KRW 147.1T",
+   "growth": null,
+   "gm": null,
+   "focus": "Chip division profit KRW 106.5T; HBM4 sales scaled up"
+  },
+  {
+   "name": "SanDisk",
+   "ticker": "SNDK",
+   "rev": "$11.0B",
+   "growth": 378,
+   "gm": 85.1,
+   "focus": "Data center $4.8B (+61% q/q)"
+  }
+ ],
+ "peers_takeaway": "All memory makers are posting record results from AI demand. Micron's growth and margins are in line with SK hynix, the HBM leader, while Samsung is the biggest by revenue.",
+ "peers_note": "Micron: quarter to 3 Dec 2026. SK hynix and Samsung: July-September 2026 (Samsung figure is its chip division; neither gives a gross margin). SanDisk: quarter to 2 Oct 2026. Margins adjusted where given.",
+ "zh": {
+  "about": {
+   "founders": "Ward Parkinson、Joe Parkinson、Dennis Wilson、Doug Pitman",
+   "hq": "美国爱达荷州博伊西",
+   "ceo": "Sanjay Mehrotra（2017年5月起任CEO，闪迪联合创始人）",
+   "employees": "约61,000人（2026年9月）",
+   "what": "美光生产存储芯片：电脑用作工作内存的DRAM、紧贴AI芯片堆叠的高带宽内存（HBM），以及用于存储和固态硬盘的NAND闪存。客户包括云端和AI数据中心、电脑和手机厂商，以及汽车和工业企业。",
+   "story": "美光于1978年在博伊西一家牙科诊所的地下室创立，最初是芯片设计公司，1980年代初在包括土豆大王J.R. Simplot在内的爱达荷投资者支持下开始自产DRAM。它熬过了多次存储芯片的繁荣与萧条周期，而大多数美国对手都被淘汰。2013年收购日本尔必达，成为与三星、SK海力士并列的三大DRAM厂商之一。AI热潮让HBM成为增长最快的产品，2026财年营收创下1330亿美元纪录。"
+  },
+  "segments": [
+   "云端内存（CMBU）",
+   "核心数据中心（CDBU）",
+   "移动与客户端（MCBU）",
+   "汽车与嵌入式（AEBU）"
+  ],
+  "segments_note": "2027财年第一季度（截至2026年12月3日），单位：十亿美元。总营收636亿美元，同比增长366%；按产品分，DRAM 465亿美元，NAND 166亿美元。分部利润根据美光公布的营业利润率推算，为近似值。",
+  "guidance": [
+   "第二季度营收",
+   "第二季度毛利率",
+   "第二季度每股收益（调整后）"
+  ],
+  "checkpoints": [
+   {
+    "name": "HBM持续售罄",
+    "value": "2027年已售罄；HBM4正在量产爬坡",
+    "note": "美光表示2027年HBM的价格和数量已经敲定，HBM4出货量预计在2027年初超过HBM3E。"
+   },
+   {
+    "name": "利润率维持在高位",
+    "value": "调整后毛利率87.0%；指引约87%",
+    "note": "毛利率与上季度持平，第二季度指引维持在同一水平。"
+   },
+   {
+    "name": "NAND需求保持稳定",
+    "value": "NAND出货位元小幅下降；价格上涨约20%出头",
+    "note": "NAND营收靠涨价仍在增长，但CEO警告出口规定和消费疲软将削弱近期NAND需求。"
+   },
+   {
+    "name": "资本开支保持克制",
+    "value": "第一季度净资本开支117亿美元；上半年约240亿美元",
+    "note": "新工厂支撑增长，但若AI需求放缓可能造成供应过剩，这是存储周期的典型风险。"
+   }
+  ],
+  "peers": [
+   "2027年HBM已售罄",
+   "营业利润率80%；HBM4成为主力产品",
+   "芯片部门利润106.5万亿韩元；HBM4销售大幅扩大",
+   "数据中心48亿美元（环比+61%）"
+  ],
+  "peers_takeaway": "各存储芯片厂商都因AI需求创下纪录业绩。美光的增速和利润率与HBM龙头SK海力士相当，三星则营收规模最大。",
+  "peers_note": "美光：截至2026年12月3日的季度。SK海力士和三星：2026年7-9月（三星为芯片部门数据；两者均未公布毛利率）。闪迪：截至2026年10月2日的季度。有调整后毛利率的使用调整后数据。"
+ }
+}

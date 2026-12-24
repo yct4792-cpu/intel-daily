@@ -1,0 +1,293 @@
+{
+ "id": "2026-12-23-pm",
+ "date": "2026-12-23",
+ "session": "PM",
+ "short_headline": "Chip bill unsigned, pocket veto possible",
+ "edition": "Wed 23 Dec 2026 · PM",
+ "price": 56.87,
+ "change_pct": -3.9,
+ "close_line": "Close Tue 22 Dec 2026 · open $57.31 · range $55.44–$57.31 · vol 86M",
+ "range_52w": "$34.95 – $142.35",
+ "headline": "The China chip export bill is still unsigned. Asked about it, Trump said only \"We'll see, I'm looking at it now\", and he worries it could push chip stocks down. A pocket veto (letting it die unsigned before 3 Jan) is possible. The US market opens tonight at 10:30 PM Malaysia time.",
+ "tldr": "Intel is at $56.87 after Tuesday's −3.9% drop on the China chip bill. Trump is noncommittal, and analysts see a pocket veto as more likely than an open veto. A veto would likely help chip stocks, and a signature could pressure them. Key levels: $55.4 support and $59.3 resistance.",
+ "returns": [
+  [
+   "1 week",
+   11
+  ],
+  [
+   "1 month",
+   11
+  ],
+  [
+   "3 months",
+   -54
+  ],
+  [
+   "1 year",
+   56
+  ]
+ ],
+ "short_term": {
+  "view": "Neutral",
+  "text": "The export-curbs headline knocked the rebound back. Until the bill is signed or vetoed (and China responds), expect choppy trading between $51 and $61.5 in thin Christmas-week volume. If $55.4 holds, buyers are still defending the dip."
+ },
+ "long_term": {
+  "view": "Bearish",
+  "text": "Price is far below the 200-day ($88.70), and the 50-day ($66.60) is below it, a \"death cross\". Tighter China rules add a new headwind. The bull case still rests on 18A and 14A winning outside foundry customers, and Q4 results on 28 Jan are the next proof point."
+ },
+ "levels": {
+  "low": 50,
+  "high": 62,
+  "support": [
+   51,
+   55.4
+  ],
+  "resistance": [
+   59.3,
+   61.5
+  ],
+  "support_text": "Holding $55.4 (Tuesday's low) keeps the rebound alive. Below it, $51 is next.",
+  "resistance_text": "A close back above $59.3 would restart the move toward $61.5."
+ },
+ "candle_note": "Tuesday was a red day that gapped down from Monday's $59.20 close, on higher volume (86M vs 76M). Sellers were in control all day.",
+ "averages": [
+  [
+   "5-day",
+   57.42
+  ],
+  [
+   "20-day",
+   56.86
+  ],
+  [
+   "50-day",
+   66.6
+  ],
+  [
+   "200-day",
+   88.7
+  ]
+ ],
+ "news": [
+  {
+   "tag": "Policy",
+   "tone": "am",
+   "title": "Trump noncommittal on the chip export bill",
+   "text": "Congress passed it unanimously. Trump said \"We'll see\", and a White House memo reportedly argues current laws are enough.",
+   "source": "ABC News",
+   "detail": "Why it matters: a veto would likely lift chip stocks, Intel included; a signature keeps the new China rules and the policy risk that comes with them.",
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+  },
+  {
+   "tag": "Policy",
+   "tone": "am",
+   "title": "Pocket veto possible before 3 Jan",
+   "text": "If Congress has adjourned, leaving the bill unsigned kills it before the new Congress starts. Some analysts see that as likelier than a formal veto, which would probably be overridden.",
+   "source": "Tech Times",
+   "detail": "Why it matters: the deadline is unclear, so the outcome could land any day before 3 Jan. Expect headline-driven moves until then.",
+   "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+  },
+  {
+   "tag": "Ownership",
+   "tone": "up",
+   "title": "\"Made a lot of money on Intel\"",
+   "text": "Trump said the US government's roughly 10% stake in Intel has paid off, a reminder that Washington is a major shareholder.",
+   "source": "ABC11",
+   "detail": "Why it matters: a large government shareholder gives Intel political support, but it also ties the stock more closely to Washington's decisions.",
+   "url": "https://abc11.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
+  },
+  {
+   "tag": "Sector",
+   "tone": "down",
+   "title": "Chip stocks rattled by the bill",
+   "text": "Nvidia, ASML and other chip names fell on Tuesday. China, Japan and the EU objected to the bill.",
+   "source": "NBC News",
+   "detail": "Why it matters: Intel fell with the sector, so its next moves may follow chip-sector news as much as its own.",
+   "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "One site headlined that Trump is weighing a veto \"ahead of Wednesday signing\". No signing date has been confirmed.",
+   "source": "TLDR Daily",
+   "url": "https://tldrdailynews.com/news/top-news/politics/trump-weighs-veto-on-sweeping-chip-export-bill-ahead-of-wednesday-signing-o7suljbmep"
+  },
+  {
+   "text": "Reports disagree on the veto timing: 10 days from formal presentation, or 3 Jan.",
+   "source": "Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/chip-export-bill-sits-with-trump-as-ten-day-veto-clock-runs"
+  },
+  {
+   "text": "Intel is said to be pitching a cheaper AI chip into Nvidia's China gap. Single source.",
+   "source": "Blockonomi",
+   "url": "https://blockonomi.com/intel-intc-stock-steps-into-nvidias-china-gap-with-a-cheaper-ai-chip/"
+  }
+ ],
+ "targets": [
+  [
+   "Street high",
+   150
+  ],
+  [
+   "Consensus",
+   89
+  ],
+  [
+   "BofA",
+   60
+  ],
+  [
+   "Cantor",
+   60
+  ],
+  [
+   "Wells Fargo",
+   50
+  ]
+ ],
+ "ratings": {
+  "Strong Buy": 1,
+  "Buy": 13,
+  "Hold": 28,
+  "Sell": 1
+ },
+ "analyst_note": "No new rating changes since last week. The consensus still lags the recent cuts, and more trims are likely if the China rules hit outlooks.",
+ "fundamentals_period": "Q3 2026, reported 30 Oct",
+ "fundamentals": [
+  [
+   "Q3 revenue",
+   "$16.5B",
+   "Bullish"
+  ],
+  [
+   "Adjusted EPS (guide $0.38)",
+   "$0.52",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "44.1%",
+   "Neutral"
+  ],
+  [
+   "Q4 revenue guide",
+   "$15–16B",
+   "Neutral"
+  ],
+  [
+   "Foundry operating loss",
+   "−$1.9B",
+   "Bearish"
+  ],
+  [
+   "Outside foundry revenue",
+   "$411M",
+   "Bearish"
+  ],
+  [
+   "18A share of PC chip revenue",
+   "~33%",
+   "Bullish"
+  ]
+ ],
+ "fundamentals_note": "The Q4 guide includes about $300M lost to an incident at Fab 28 in Israel.",
+ "catalysts": [
+  [
+   "Tonight, 10:30 PM",
+   "US session: does $55.4 hold?"
+  ],
+  [
+   "Next ~10 days",
+   "Trump signs, vetoes or lets the chip bill die"
+  ],
+  [
+   "24–25 Dec",
+   "Christmas: half-day on 24th, closed 25th"
+  ],
+  [
+   "3 Jan 2027",
+   "New Congress meets (pocket-veto cutoff)"
+  ],
+  [
+   "12 Jan 2027",
+   "Lawsuit lead-plaintiff deadline"
+  ],
+  [
+   "28 Jan 2027",
+   "Q4 results"
+  ]
+ ],
+ "sources": "ABC News, ABC11, NBC News, Tech Times, TMGM, SCMP",
+ "zh": {
+  "support_text": "守住 $55.4（周二低点）反弹就还在；跌破则下看 $51。",
+  "resistance_text": "收盘重回 $59.3 之上，才能重启涨势，目标 $61.5。",
+  "candle_note": "周二是一根跳空低开的阴线：从周一收盘 $59.20 低开，成交量放大（8600万股，前一日7600万）。全天由卖方主导。",
+  "short_term_text": "出口管制的消息打断了反弹。在特朗普签署或否决法案（以及中国回应）之前，圣诞周成交清淡，预计在 $51 至 $61.5 之间震荡。若 $55.4 守住，说明买方仍在逢低承接。",
+  "long_term_text": "股价远低于200日均线（$88.70），50日均线（$66.60）也已跌破200日均线，形成“死亡交叉”。更严格的对华规则带来新的逆风。看涨逻辑仍取决于18A/14A能否赢得外部代工客户，1月28日的第四季财报是下一个验证点。",
+  "close_line": "12月22日（周二）收盘 · 开盘 $57.31 · 区间 $55.44–$57.31 · 成交 8600万股",
+  "short_headline": "芯片法案未签，可能被“口袋否决”",
+  "headline": "对华芯片出口法案仍未签署。被问及此事时，特朗普只说“再看看，我正在研究”，并担心它会拉低芯片股。他可能采取“口袋否决”（在1月3日前不签字让法案失效）。美股今晚马来西亚时间10:30开盘。",
+  "tldr": "受对华芯片法案影响，英特尔周二下跌3.9%，报 $56.87。特朗普态度不明，分析师认为“口袋否决”的可能性高于公开否决。否决可能利好芯片股，签署则可能施压。关键价位：支撑 $55.4，阻力 $59.3。",
+  "news": [
+   {
+    "tag": "政策",
+    "title": "特朗普对芯片出口法案不置可否",
+    "text": "国会一致通过该法案。特朗普说“再看看”，据报白宫一份备忘录认为现有法律已经足够。",
+    "detail": "为何重要：否决很可能提振包括英特尔在内的芯片股；签署则会让新的对华规则及其政策风险落地。"
+   },
+   {
+    "tag": "政策",
+    "title": "1月3日前可能出现“口袋否决”",
+    "text": "如果国会已休会，不签字就能让法案在新一届国会开始前失效。部分分析师认为这比正式否决更可能发生，因为正式否决很可能被推翻。",
+    "detail": "为何重要：截止日期不明确，结果可能在1月3日前任何一天揭晓。在此之前股价可能随新闻波动。"
+   },
+   {
+    "tag": "股权",
+    "title": "“我们在英特尔身上赚了很多钱”",
+    "text": "特朗普表示，美国政府持有的约10%英特尔股份已经获利，这提醒市场华盛顿是英特尔的大股东。",
+    "detail": "为何重要：政府作为大股东为英特尔带来政治支持，但也让股价与华盛顿的决定绑得更紧。"
+   },
+   {
+    "tag": "板块",
+    "title": "芯片股受法案冲击",
+    "text": "英伟达、阿斯麦等芯片股周二下跌。中国、日本和欧盟都对该法案表示反对。",
+    "detail": "为何重要：英特尔随板块下跌，接下来的走势可能既看自身消息，也看芯片板块的消息。"
+   }
+  ],
+  "unconfirmed": [
+   "有网站标题称特朗普“在周三签署前”考虑否决，但签署日期并未得到证实。",
+   "关于否决期限的报道不一：有的说从正式呈交起算10天，有的说是1月3日。",
+   "据称英特尔正推出更便宜的AI芯片，填补英伟达在中国的空缺。仅单一来源。"
+  ],
+  "analyst_note": "上周以来没有新的评级变化。共识价仍落后于近期的下调，如果对华规则影响业绩展望，可能还会有更多下调。",
+  "catalysts": [
+   [
+    "今晚10:30",
+    "美股交易：$55.4 能否守住？"
+   ],
+   [
+    "未来约10天",
+    "特朗普签署、否决或让法案失效"
+   ],
+   [
+    "12月24–25日",
+    "圣诞节：24日半天交易，25日休市"
+   ],
+   [
+    "2027年1月3日",
+    "新一届国会召开（口袋否决截止）"
+   ],
+   [
+    "2027年1月12日",
+    "集体诉讼首席原告申请截止"
+   ],
+   [
+    "2027年1月28日",
+    "第四季财报"
+   ]
+  ],
+  "fundamentals_period": "2026年第三季，10月30日公布",
+  "fundamentals_note": "第四季指引已计入以色列 Fab 28 工厂事故造成的约3亿美元损失。"
+ }
+}

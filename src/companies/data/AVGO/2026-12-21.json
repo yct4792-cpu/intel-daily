@@ -1,0 +1,298 @@
+{
+ "ticker": "AVGO",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 388.94,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": null,
+ "ytd_pct": null,
+ "range_52w": [
+  278.0,
+  495.0
+ ],
+ "market_cap": "$1.86T",
+ "next_earnings": "3 Mar 2027 (expected, not confirmed)",
+ "headline": "Broadcom gave back part of its post-earnings rally as Congress passed AI chip export limits and a report said it will back most of the financing for OpenAI's Jalapeño chip.",
+ "tldr": "Broadcom closed at $388.94 on 22 Dec, down 2.7% on the day, after jumping about 25% from its 7 Dec pre-earnings level of $310. Strong Q4 results and a higher FY2027 AI revenue forecast of $125B drove the rally. This week the China chip export bill and worries about guaranteeing OpenAI's chip loans pulled it back. Watch about $350 as support and $400 as resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The stock ran hard after earnings, and two new worries (the export bill awaiting the President's signature and OpenAI financing guarantees) may keep it choppy for a few weeks."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "AI chip revenue grew 245% last quarter and management expects about $125B of AI revenue in FY2027. The risks are that five customers make up about half of revenue and that guarantees for customers' chip financing could grow to about $50B."
+ },
+ "levels": {
+  "support": 350,
+  "resistance": 400,
+  "text": "Support near $350, the 11 Dec post-earnings close; resistance near $400, where the rally stalled on 21 Dec."
+ },
+ "news": [
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Chip stocks fall as export bill heads to the President",
+   "text": "Broadcom closed down 2.71% at $388.94 on 22 Dec, after falling as much as about 5% early, as Congress passed limits on AI chip sales to China.",
+   "detail": "Why it matters: about 14% of Broadcom's FY2026 revenue ($14.5B) was shipped to China, though the company says most of it ends up in devices sold in the US and Europe.",
+   "source": "Kalkine Media",
+   "url": "https://kalkine.com/news/artificial-intelligence/why-broadcom-nasdaqavgo-stock-keeps-swinging-on-ai-financing-and-export-headlines"
+  },
+  {
+   "tag": "Deal",
+   "tone": "am",
+   "title": "Broadcom to back most of OpenAI's chip financing (FT)",
+   "text": "The Financial Times reported on 20 Dec that Broadcom agreed to guarantee most of the financing, worth tens of billions of dollars, for rolling out OpenAI's Jalapeño chip. Neither company has announced it.",
+   "detail": "Why it matters: it helps lock in a big customer, but Broadcom could be left with the bill if OpenAI cannot pay.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/21/broadcom-is-reportedly-co-signing-openais-chip-bill/"
+  },
+  {
+   "tag": "Earnings",
+   "tone": "up",
+   "title": "Record Q4 and a bigger AI forecast",
+   "text": "Q4 revenue rose 97% to $35.44B and AI chip revenue rose 245% to $22.3B. Broadcom guided Q1 revenue to about $38.7B and raised its FY2027 AI revenue forecast to $125B from $115B.",
+   "detail": "Why it matters: growth is speeding up, and the guide was above what analysts expected.",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7"
+  },
+  {
+   "tag": "Market",
+   "tone": "am",
+   "title": "Five customers now bring in half of revenue",
+   "text": "Broadcom's five largest end customers made up about 50% of FY2026 revenue, up from about 40% a year earlier.",
+   "detail": "Why it matters: losing or delaying one big AI customer would hurt more than before.",
+   "source": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9267805/five-customers-now-bring-in-half-of-broadcoms-revenue"
+  },
+  {
+   "tag": "People",
+   "tone": "neu",
+   "title": "CEO files to sell a small block of shares",
+   "text": "Hock Tan filed a Form 144 dated 21 Dec for a planned sale of 18,836 shares, about $7.4M. No completed sale had shown up yet.",
+   "detail": "Why it matters: the amount is small next to his holdings, so it says little about his view.",
+   "source": "Kalkine Media",
+   "url": "https://kalkine.com/news/artificial-intelligence/why-broadcom-nasdaqavgo-stock-keeps-swinging-on-ai-financing-and-export-headlines"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "The FT's report that Broadcom will guarantee most of OpenAI's Jalapeño chip financing has not been confirmed by either company, and the size of Broadcom's share is not public.",
+   "source": "Blockonomi",
+   "url": "https://blockonomi.com/broadcom-avgo-stock-slides-as-openai-financing-risks-and-us-chip-restrictions-rattle-investors/"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 519.17,
+  "high": 715.0,
+  "low": 350.0,
+  "ratings": {
+   "Buy": 33,
+   "Hold": 6,
+   "Sell": 0
+  },
+  "note": "MarketBeat data (39 analysts; Buy includes Strong Buy). The average target slipped from $525.19 a month ago. Citi named Broadcom its top compute chip pick for 2027; Baird's target is $690."
+ },
+ "fundamentals_period": "Q4 FY2026 (reported 9 Dec 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$35.44B (+97% y/y)",
+   "Bullish"
+  ],
+  [
+   "AI chip revenue",
+   "$22.3B (+245% y/y)",
+   "Bullish"
+  ],
+  [
+   "Adjusted EPS",
+   "$3.91 (vs about $3.85 expected)",
+   "Bullish"
+  ],
+  [
+   "Operating margin",
+   "About 66%",
+   "Bullish"
+  ],
+  [
+   "Free cash flow",
+   "$13.3B (38% of revenue)",
+   "Bullish"
+  ],
+  [
+   "Q1 FY2027 guidance",
+   "Revenue about $38.7B; AI about $26B",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Custom AI accelerators (XPUs)",
+    "kind": "Custom AI chips",
+    "what": "AI chips designed for customers such as Google, Meta and OpenAI; the main driver of the $22.3B AI revenue.",
+    "date": "Shipping",
+    "src": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7"
+   },
+   {
+    "name": "Tomahawk 6",
+    "kind": "AI data centre Ethernet switch chip",
+    "what": "102.4 Tbps switch chip that can link hundreds of AI chips; in volume production.",
+    "date": "Volume shipping since Mar 2026",
+    "src": "Broadcom IR",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-now-shipping-worlds-first-1024-tbps-switch-production"
+   },
+   {
+    "name": "Infrastructure software (VMware)",
+    "kind": "Enterprise software",
+    "what": "Software unit with $8.91B of Q4 revenue, up 28%.",
+    "date": "On sale",
+    "src": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7"
+   }
+  ],
+  "coming": [
+   {
+    "name": "OpenAI Jalapeño",
+    "kind": "Custom AI inference chip",
+    "status": "Confirmed",
+    "what": "OpenAI's first in-house AI chip, built with Broadcom; first in a multi-generation platform.",
+    "date": "Initial deployment end-2026",
+    "src": "OpenAI",
+    "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/"
+   },
+   {
+    "name": "OpenAI 1.3 GW custom chip roll-out",
+    "kind": "AI data centre build",
+    "status": "Expected",
+    "what": "Hock Tan said OpenAI plans to deploy 1.3 gigawatts of custom chips.",
+    "date": "2027",
+    "src": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/21/broadcom-is-reportedly-co-signing-openais-chip-bill/"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "Pending",
+   "President's decision on the China AI chip export bill"
+  ],
+  [
+   "31 Jan 2027",
+   "Fiscal Q1 ends (guide: revenue about $38.7B)"
+  ],
+  [
+   "3 Mar 2027",
+   "Q1 FY2027 results (expected date)"
+  ],
+  [
+   "2027",
+   "OpenAI's 1.3 GW custom chip deployment"
+  ]
+ ],
+ "sources": "Kalkine Media, Blockonomi, GuruFocus, 24/7 Wall St., Stocktwits, StockAnalysis, Broadcom IR, OpenAI",
+ "zh": {
+  "headline": "国会通过AI芯片出口限制，加上有报道称博通将为OpenAI的Jalapeño芯片提供大部分融资担保，博通回吐了部分财报后涨幅。",
+  "tldr": "博通12月22日收于388.94美元，当日跌2.7%；此前从12月7日财报前的310美元涨了约25%。强劲的第四季度业绩和上调至1250亿美元的2027财年AI收入预测推动了上涨。本周对华芯片出口法案和为OpenAI芯片贷款担保的担忧使股价回落。支撑看约350美元，阻力看400美元。",
+  "short_term_text": "财报后涨幅很大，加上两个新担忧（等待总统签署的出口法案和OpenAI融资担保），未来几周可能来回震荡。",
+  "long_term_text": "上季度AI芯片收入增长245%，管理层预计2027财年AI收入约1250亿美元。风险是五大客户约占一半收入，以及为客户芯片融资提供的担保可能增至约500亿美元。",
+  "levels_text": "支撑在约350美元（12月11日财报后的收盘价）；阻力在约400美元（12月21日涨势停住的位置）。",
+  "news": [
+   {
+    "tag": "政策",
+    "title": "出口法案送交总统，芯片股下跌",
+    "text": "国会通过限制向中国出售AI芯片的法案后，博通12月22日早盘一度跌约5%，收盘跌2.71%至388.94美元。",
+    "detail": "意义：博通2026财年约14%收入（145亿美元）发往中国，但公司称大部分最终用于在美欧销售的设备。"
+   },
+   {
+    "tag": "交易",
+    "title": "金融时报：博通将为OpenAI芯片融资提供大部分担保",
+    "text": "金融时报12月20日报道，博通同意为OpenAI推出Jalapeño芯片所需的数百亿美元融资提供大部分担保。两家公司都未宣布。",
+    "detail": "意义：这有助于锁定大客户，但如果OpenAI无法偿还，博通可能要承担损失。"
+   },
+   {
+    "tag": "财报",
+    "title": "第四季度创纪录，AI预测上调",
+    "text": "第四季度收入增长97%至354.4亿美元，AI芯片收入增长245%至223亿美元。公司预计第一季度收入约387亿美元，并把2027财年AI收入预测从1150亿美元上调到1250亿美元。",
+    "detail": "意义：增长在加速，指引高于分析师预期。"
+   },
+   {
+    "tag": "市场",
+    "title": "五大客户贡献一半收入",
+    "text": "博通五大终端客户约占2026财年收入的50%，一年前约为40%。",
+    "detail": "意义：失去或推迟一个大型AI客户，影响会比以前更大。"
+   },
+   {
+    "tag": "人物",
+    "title": "CEO申报出售少量股票",
+    "text": "陈福阳提交了12月21日的Form 144，计划出售18,836股，约740万美元，目前尚未显示完成出售。",
+    "detail": "意义：相对他的持股规模很小，不太反映他的看法。"
+   }
+  ],
+  "unconfirmed": [
+   "金融时报关于博通将为OpenAI Jalapeño芯片融资提供大部分担保的报道尚未获两家公司确认，博通承担的份额也未公开。"
+  ],
+  "analyst_note": "MarketBeat数据（39位分析师；买入含强力买入）。平均目标价比一个月前的525.19美元略有下降。花旗将博通列为2027年计算芯片首选股；Baird目标价690美元。",
+  "fundamentals_period": "2026财年第四季度（2026年12月9日公布）",
+  "fundamentals_labels": [
+   "收入",
+   "AI芯片收入",
+   "调整后每股收益",
+   "营业利润率",
+   "自由现金流",
+   "2027财年第一季度指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "定制AI芯片",
+     "what": "为谷歌、Meta、OpenAI等客户设计的AI芯片，是223亿美元AI收入的主要来源。",
+     "date": "出货中"
+    },
+    {
+     "kind": "AI数据中心以太网交换芯片",
+     "what": "102.4 Tbps交换芯片，可连接数百颗AI芯片；已量产。",
+     "date": "2026年3月起量产出货"
+    },
+    {
+     "kind": "企业软件",
+     "what": "软件业务第四季度收入89.1亿美元，增长28%。",
+     "date": "在售"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "定制AI推理芯片",
+     "status": "已确认",
+     "what": "OpenAI与博通合作的首款自研AI芯片，是多代平台的第一款。",
+     "date": "2026年底首批部署"
+    },
+    {
+     "kind": "AI数据中心建设",
+     "status": "预计",
+     "what": "陈福阳表示OpenAI计划部署1.3吉瓦定制芯片。",
+     "date": "2027年"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "待定",
+    "总统对华AI芯片出口法案的决定"
+   ],
+   [
+    "2027年1月31日",
+    "财年第一季度结束（指引收入约387亿美元）"
+   ],
+   [
+    "2027年3月3日",
+    "2027财年第一季度业绩（预计日期）"
+   ],
+   [
+    "2027年",
+    "OpenAI 1.3吉瓦定制芯片部署"
+   ]
+  ]
+ }
+}

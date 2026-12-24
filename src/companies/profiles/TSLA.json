@@ -1,0 +1,156 @@
+{
+ "ticker": "TSLA",
+ "as_of": "Q3 2026 results (21 Oct 2026)",
+ "about": {
+  "founded": "2003",
+  "founders": "Martin Eberhard, Marc Tarpenning (Elon Musk joined as lead investor and chair in 2004)",
+  "hq": "Austin, Texas, USA",
+  "ceo": "Elon Musk (CEO since 2008)",
+  "employees": "134,785 (end of 2025)",
+  "what": "Tesla makes electric cars (Model 3, Y, S, X, Cybertruck, Semi), big batteries for power grids and homes (Megapack, Powerwall), and sells Full Self-Driving software and charging. It is building a robotaxi service (Cybercab) and Optimus humanoid robots.",
+  "story": "Tesla was founded in 2003 and Elon Musk led its early funding, becoming CEO in 2008. The Roadster sports car (2008) and Model S (2012) proved electric cars could be desirable, and the cheaper Model 3 and Model Y made it the world's best-known EV maker. It built Gigafactories in the US, China and Germany and a fast-growing energy storage business. Sales have stalled since 2024 as Chinese rivals like BYD caught up, and Musk now pitches Tesla as an AI and robotics company; merger talks with SpaceX ended without a deal in December 2026."
+ },
+ "segments": [
+  {
+   "name": "Automotive",
+   "rev": 20.56,
+   "op": null
+  },
+  {
+   "name": "Energy generation & storage",
+   "rev": 2.881,
+   "op": null
+  },
+  {
+   "name": "Services & other",
+   "rev": 4.605,
+   "op": null
+  }
+ ],
+ "segments_note": "Q3 2026, $ billions. Cars are 73% of sales (-3% y/y), energy fell 16%, and services grew 33%. Tesla does not report operating profit by segment; total operating profit was $0.72B.",
+ "balance": {
+  "cash_bn": 45.4,
+  "debt_bn": 16.4,
+  "fcf_ttm_bn": 3.3,
+  "source": "StockAnalysis (Q3 2026 10-Q data); free cash flow summed from its quarterly figures"
+ },
+ "guidance": [
+  [
+   "Delivery and profit guidance",
+   "None given; aiming for full factory use"
+  ]
+ ],
+ "big_holder": "Elon Musk owns about a fifth of Tesla's shares",
+ "checkpoints": [
+  {
+   "name": "Car sales grow again",
+   "status": "red",
+   "value": "Deliveries 486,532, -2% y/y",
+   "note": "Deliveries and car revenue are still shrinking; Q4 deliveries in early January are the next test."
+  },
+  {
+   "name": "Profit margin recovers",
+   "status": "red",
+   "value": "Operating margin 2.6%; operating profit -56%",
+   "note": "Gross margin improved to 19.6%, but rising spending wiped out most of the profit."
+  },
+  {
+   "name": "Robotaxi and FSD start paying",
+   "status": "amber",
+   "value": "Paid Cybercab rides in Austin; EU approved FSD on 15 Dec",
+   "note": "Real progress, but revenue is still small and unsupervised driving at scale is not proven."
+  },
+  {
+   "name": "Energy storage keeps growing",
+   "status": "amber",
+   "value": "Energy revenue -16% y/y to $2.9B",
+   "note": "Tesla blamed tariff refunds; the new Texas Megapack plant should help from here."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Tesla",
+   "ticker": "TSLA",
+   "rev": "$28.0B",
+   "growth": 0,
+   "gm": 19.6,
+   "focus": "Deliveries 486,532 (-2%)"
+  },
+  {
+   "name": "BYD",
+   "ticker": "1211.HK",
+   "rev": "¥221.5B",
+   "growth": 13.6,
+   "gm": 18.0,
+   "focus": "1.32M vehicles (+19%); exports 550,704 (+137%)"
+  },
+  {
+   "name": "General Motors",
+   "ticker": "GM",
+   "rev": "$50.0B",
+   "growth": 2.9,
+   "gm": null,
+   "focus": "Adjusted EBIT $4.1B (8.2% margin); EV write-downs shrinking"
+  },
+  {
+   "name": "Rivian",
+   "ticker": "RIVN",
+   "rev": "$2.16B",
+   "growth": 38,
+   "gm": 8,
+   "focus": "Record 19,248 deliveries; R2 now its best seller"
+  }
+ ],
+ "peers_takeaway": "Tesla still has the best gross margin of these carmakers, but BYD sells almost three times as many vehicles and is growing fast abroad, while Tesla's sales are flat.",
+ "peers_note": "All Q3 2026 (to 30 Sep). BYD in Chinese yuan, gross margin as worked out by Electrek; GM does not report gross margin.",
+ "zh": {
+  "about": {
+   "founders": "马丁·艾伯哈德、马克·塔彭宁（马斯克于2004年以领投人和董事长身份加入）",
+   "hq": "美国得克萨斯州奥斯汀",
+   "ceo": "埃隆·马斯克（2008年起任CEO）",
+   "employees": "134,785人（2025年底）",
+   "what": "特斯拉生产电动车（Model 3、Y、S、X、Cybertruck、Semi卡车），为电网和家庭生产大型储能电池（Megapack、Powerwall），并销售全自动驾驶（FSD）软件和充电服务。它正在打造无人出租车服务（Cybercab）和Optimus人形机器人。",
+   "story": "特斯拉成立于2003年，马斯克主导早期融资，2008年出任CEO。Roadster跑车（2008年）和Model S（2012年）证明电动车也能令人向往，更便宜的Model 3和Model Y使它成为全球最知名的电动车品牌。它在美国、中国和德国建立超级工厂，储能业务快速成长。2024年以来，比亚迪等中国对手追上，销量停滞，马斯克如今把特斯拉定位为AI和机器人公司；2026年12月与SpaceX的合并谈判未能达成协议。"
+  },
+  "segments": [
+   "汽车",
+   "能源发电与储能",
+   "服务及其他"
+  ],
+  "segments_note": "2026年第三季度，单位十亿美元。汽车占销售额73%（同比-3%），能源下降16%，服务增长33%。特斯拉未按分部披露营业利润；总营业利润为7.2亿美元。",
+  "guidance": [
+   "交付量与利润指引"
+  ],
+  "big_holder": "埃隆·马斯克持有特斯拉约五分之一股份",
+  "checkpoints": [
+   {
+    "name": "汽车销量重回增长",
+    "value": "交付486,532辆，同比-2%",
+    "note": "交付量和汽车收入仍在下降；1月初公布的第四季度交付量是下一个考验。"
+   },
+   {
+    "name": "利润率回升",
+    "value": "营业利润率2.6%；营业利润-56%",
+    "note": "毛利率升至19.6%，但开支上升吃掉了大部分利润。"
+   },
+   {
+    "name": "无人出租车和FSD开始赚钱",
+    "value": "奥斯汀Cybercab已收费载客；欧盟12月15日批准FSD",
+    "note": "进展真实，但收入仍小，大规模无人监督驾驶尚未证实。"
+   },
+   {
+    "name": "储能业务持续增长",
+    "value": "能源收入同比-16%至29亿美元",
+    "note": "特斯拉归因于关税退款；得州新Megapack工厂之后应有帮助。"
+   }
+  ],
+  "peers": [
+   "交付486,532辆（-2%）",
+   "销量132万辆（+19%）；出口550,704辆（+137%）",
+   "调整后息税前利润41亿美元（利润率8.2%）；电动车减值缩小",
+   "交付19,248辆创纪录；R2成为最畅销车型"
+  ],
+  "peers_takeaway": "在这些车企中特斯拉毛利率仍最高，但比亚迪销量约为其三倍且海外增长迅速，而特斯拉销售持平。",
+  "peers_note": "均为2026年第三季度（截至9月30日）。比亚迪以人民币计，毛利率为Electrek计算；通用汽车不公布毛利率。"
+ }
+}

@@ -1,0 +1,23 @@
+[
+ {"t":"NVDA","ex":"NASDAQ","name":"Nvidia","zh":"英伟达"},
+ {"t":"AMD","ex":"NASDAQ","name":"AMD","zh":"超威半导体"},
+ {"t":"GOOGL","ex":"NASDAQ","name":"Alphabet (Google)","zh":"谷歌（Alphabet）"},
+ {"t":"TSLA","ex":"NASDAQ","name":"Tesla","zh":"特斯拉"},
+ {"t":"SPCX","ex":"NASDAQ","name":"SpaceX","zh":"SpaceX"},
+ {"t":"MSFT","ex":"NASDAQ","name":"Microsoft","zh":"微软"},
+ {"t":"AVGO","ex":"NASDAQ","name":"Broadcom","zh":"博通"},
+ {"t":"META","ex":"NASDAQ","name":"Meta","zh":"Meta"},
+ {"t":"ORCL","ex":"NYSE","name":"Oracle","zh":"甲骨文"},
+ {"t":"MRVL","ex":"NASDAQ","name":"Marvell","zh":"美满电子"},
+ {"t":"CRWV","ex":"NASDAQ","name":"CoreWeave","zh":"CoreWeave"},
+ {"t":"NVTS","ex":"NASDAQ","name":"Navitas","zh":"纳微半导体"},
+ {"t":"ASTS","ex":"NASDAQ","name":"AST SpaceMobile","zh":"AST SpaceMobile"},
+ {"t":"AMZN","ex":"NASDAQ","name":"Amazon","zh":"亚马逊"},
+ {"t":"SNOW","ex":"NYSE","name":"Snowflake","zh":"Snowflake"},
+ {"t":"TSM","ex":"NYSE","name":"TSMC","zh":"台积电"},
+ {"t":"ASML","ex":"NASDAQ","name":"ASML","zh":"阿斯麦"},
+ {"t":"SNDK","ex":"NASDAQ","name":"SanDisk","zh":"闪迪"},
+ {"t":"MU","ex":"NASDAQ","name":"Micron","zh":"美光"},
+ {"t":"QCOM","ex":"NASDAQ","name":"Qualcomm","zh":"高通"},
+ {"t":"ARM","ex":"NASDAQ","name":"Arm","zh":"Arm"}
+]

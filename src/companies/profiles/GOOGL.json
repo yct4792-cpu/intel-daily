@@ -1,0 +1,150 @@
+{
+ "ticker": "GOOGL",
+ "as_of": "Q3 2026 results (28 Oct 2026)",
+ "about": {
+  "founded": "1998 (Alphabet formed as parent in 2015)",
+  "founders": "Larry Page, Sergey Brin",
+  "hq": "Mountain View, California, USA",
+  "ceo": "Sundar Pichai (CEO of Google since 2015 and of Alphabet since 2019)",
+  "employees": "204,757 (30 Sep 2026)",
+  "what": "Alphabet owns Google: Search, YouTube, Android, Chrome and Gmail, paid for mostly by advertisers. Google Cloud rents computing, its own TPU AI chips and Gemini AI models to businesses. Smaller 'Other Bets' include Waymo self-driving cars.",
+  "story": "Larry Page and Sergey Brin started Google as Stanford PhD students in 1998 with a better way to rank web pages, and search ads made it hugely profitable. It bought YouTube in 2006, launched Android and Chrome, and bought the AI lab DeepMind in 2014. In 2015 it reorganised under a parent called Alphabet, with Sundar Pichai running Google and, from 2019, Alphabet. Since ChatGPT it has raced to put its Gemini AI models into Search and Cloud, while spending record sums on data centers."
+ },
+ "segments": [
+  {
+   "name": "Google Services (Search, YouTube, Android)",
+   "rev": 96.302,
+   "op": 39.157
+  },
+  {
+   "name": "Google Cloud",
+   "rev": 30.709,
+   "op": 11.121
+  },
+  {
+   "name": "Other Bets (Waymo etc.)",
+   "rev": 0.372,
+   "op": -2.047
+  }
+ ],
+ "segments_note": "Q3 2026, $ billions. Services is still three-quarters of sales (+11% y/y) but Cloud more than doubled (+103%) and now earns 36 cents of profit per dollar. Company-wide costs not in any segment were a $7.7B loss.",
+ "balance": {
+  "cash_bn": 265.1,
+  "debt_bn": 125.1,
+  "fcf_ttm_bn": 19.7,
+  "source": "Alphabet Q3 2026 results (SEC 8-K)"
+ },
+ "guidance": [
+  [
+   "2026 capital spending",
+   "$195-205B"
+  ],
+  [
+   "2027 capital spending",
+   "to rise significantly (CFO)"
+  ]
+ ],
+ "big_holder": "Co-founders Larry Page and Sergey Brin hold 10-vote Class B shares, giving them outsized voting control",
+ "checkpoints": [
+  {
+   "name": "Cloud keeps growing and stays profitable",
+   "status": "green",
+   "value": "$30.7B, +103% y/y; $11.1B profit",
+   "note": "Cloud doubled and its profit tripled; backlog was reported at about $561B."
+  },
+  {
+   "name": "Search holds up as AI changes it",
+   "status": "green",
+   "value": "Search revenue +12% y/y to $63.4B",
+   "note": "Search still grows double digits and queries grew at a five-year high."
+  },
+  {
+   "name": "AI spending pays back in cash",
+   "status": "red",
+   "value": "Q3 free cash flow -$9.1B; $19.7B over 12 months",
+   "note": "Capex of $51.4B in one quarter, with more planned for 2027, is eating the cash the business makes."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Alphabet",
+   "ticker": "GOOGL",
+   "rev": "$127.6B",
+   "growth": 25,
+   "gm": 59.7,
+   "focus": "Google Cloud $30.7B (+103%)"
+  },
+  {
+   "name": "Microsoft",
+   "ticker": "MSFT",
+   "rev": "$92.3B",
+   "growth": 19,
+   "gm": 67.8,
+   "focus": "Azure $33.2B (+48%)"
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "rev": "$201.9B",
+   "growth": 12,
+   "gm": 53.2,
+   "focus": "AWS $46.0B (+39%)"
+  },
+  {
+   "name": "Meta",
+   "ticker": "META",
+   "rev": "$64.6B",
+   "growth": 26,
+   "gm": 79.3,
+   "focus": "Ads business; $9.89B legal charge cut operating margin to 20%"
+  }
+ ],
+ "peers_takeaway": "Google Cloud is now growing much faster than Azure and AWS, though it is still smaller than both. Alphabet's overall growth sits between Microsoft's and Meta's.",
+ "peers_note": "Latest reported quarter to 30 Sep 2026 (Microsoft's fiscal Q1 2027). Gross margins worked out from each company's reported revenue and cost of revenue.",
+ "zh": {
+  "about": {
+   "founders": "拉里·佩奇、谢尔盖·布林",
+   "hq": "美国加利福尼亚州山景城",
+   "ceo": "桑达尔·皮查伊（2015年起任谷歌CEO，2019年起任Alphabet CEO）",
+   "employees": "204,757人（2026年9月30日）",
+   "what": "Alphabet旗下是谷歌：搜索、YouTube、安卓、Chrome和Gmail，主要靠广告主付费。谷歌云向企业出租算力、自研TPU AI芯片和Gemini AI模型。规模较小的“其他业务”包括Waymo自动驾驶汽车。",
+   "story": "拉里·佩奇和谢尔盖·布林1998年在斯坦福读博时创立谷歌，用更好的网页排名方法起家，搜索广告让它获利丰厚。2006年收购YouTube，推出安卓和Chrome，2014年收购AI实验室DeepMind。2015年重组为母公司Alphabet，皮查伊执掌谷歌，2019年起执掌Alphabet。ChatGPT出现后，它加速把Gemini模型用于搜索和云业务，同时在数据中心上投入创纪录的资金。"
+  },
+  "segments": [
+   "谷歌服务（搜索、YouTube、安卓）",
+   "谷歌云",
+   "其他业务（Waymo等）"
+  ],
+  "segments_note": "2026年第三季度，单位十亿美元。服务业务仍占销售额约四分之三（同比+11%），但云业务增长超一倍（+103%），每1美元收入赚36美分利润。不属于任何分部的公司层面成本亏损77亿美元。",
+  "guidance": [
+   "2026年资本支出",
+   "2027年资本支出"
+  ],
+  "big_holder": "联合创始人拉里·佩奇和谢尔盖·布林持有每股10票的B类股，拥有超比例的投票控制权",
+  "checkpoints": [
+   {
+    "name": "云业务持续增长并保持盈利",
+    "value": "307亿美元，同比+103%；利润111亿美元",
+    "note": "云收入翻倍、利润增至三倍；报道的未交付订单约5,610亿美元。"
+   },
+   {
+    "name": "搜索在AI冲击下站稳",
+    "value": "搜索收入同比+12%至634亿美元",
+    "note": "搜索仍保持两位数增长，查询量增速创五年新高。"
+   },
+   {
+    "name": "AI投入能否换回现金",
+    "value": "第三季度自由现金流-91亿美元；12个月197亿美元",
+    "note": "单季资本支出514亿美元，2027年还将更多，正在吞噬业务产生的现金。"
+   }
+  ],
+  "peers": [
+   "谷歌云307亿美元（+103%）",
+   "Azure 332亿美元（+48%）",
+   "AWS 460亿美元（+39%）",
+   "广告业务；98.9亿美元法律费用使营业利润率降至20%"
+  ],
+  "peers_takeaway": "谷歌云增速已远超Azure和AWS，但规模仍小于两者。Alphabet整体增速介于微软和Meta之间。",
+  "peers_note": "最新已公布季度，截至2026年9月30日（微软为2027财年第一季度）。毛利率按各公司公布的收入和收入成本计算。"
+ }
+}

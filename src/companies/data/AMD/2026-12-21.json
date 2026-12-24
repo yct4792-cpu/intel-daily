@@ -1,0 +1,307 @@
+{
+ "ticker": "AMD",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 475.64,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 14.4,
+ "ytd_pct": 122.1,
+ "range_52w": [
+  190.95,
+  649.42
+ ],
+ "market_cap": "about $780B",
+ "next_earnings": "2 Feb 2027 (expected)",
+ "headline": "AMD fell 5.8% to $475.64 on 22 Dec, a steeper drop than Nvidia, after Congress sent the China chip export bill to President Trump. AMD says its China data center GPU sales are not material.",
+ "tldr": "AMD closed at $475.64 on 22 Dec, still about 14% above its 15 Dec close of $415.79 after a strong chip rally on 17-18 Dec. The export bill hit the whole sector, though most of AMD's China sales are PCs, consoles and CPUs that the bill does not cover. Watch Trump's decision on the bill and whether the Helios rack ramp stays on track into Q4 results. Key levels: $463 support (Tuesday's low) and $505 resistance (Monday's close).",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The stock swings hard (a typical day moves about 2.8%), and the bill decision plus thin holiday trading can push it either way. Holding $463 keeps the rebound alive; losing it points back toward the $405-$415 mid-December lows."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "Data center sales nearly doubled a year ago and AMD guides about $17B for Q4 (about +66%), with management targeting over 80% growth in 2027. The risk is the price: about 100x trailing earnings and roughly 27x 2027 estimates, so any slip in the MI450/Helios ramp would hurt."
+ },
+ "levels": {
+  "support": 463,
+  "resistance": 505,
+  "text": "Tuesday's $463 low is first support with the mid-December $405-$415 zone below; a close back above $505 would show buyers are back in control."
+ },
+ "news": [
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Export bill knocks AMD 5.8%",
+   "text": "AMD closed at $475.64 on 22 Dec, down from $504.94, after the House passed the China chip export package 331-0. Customers billed in China and Hong Kong were 22.4% of 2025 revenue.",
+   "detail": "Why it matters: most of that China revenue is PCs, consoles and CPUs, not the AI chips the bill targets, so the selloff may be bigger than the direct impact.",
+   "source": "Kalkine Media",
+   "url": "https://kalkine.com/news/technology/whats-behind-advanced-micro-devices-nasdaqamd-export-bill-selloff"
+  },
+  {
+   "tag": "Policy",
+   "tone": "am",
+   "title": "Chip tracking rule could reach AMD",
+   "text": "Commerce Secretary Lutnick has said he expects a rule within a month requiring software that disables chips shipped to China, covering chipmakers beyond Nvidia.",
+   "detail": "Why it matters: location tracking is the nearest new cost for AMD; Nvidia already asks overseas operators for it, AMD has not said how it will comply.",
+   "source": "The Inference",
+   "url": "https://theinference.org/article/amd-fell-5-after-the-house-passed-the-ai-chip-export-bill-331-0"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Chip rally lifts AMD 11.6%",
+   "text": "On 17 Dec AMD jumped 11.6% as chip stocks surged after Washington signalled H200-level sales to China can continue.",
+   "detail": "Why it matters: AMD trades as a high-beta AI chip name; sector mood moves it as much as its own news.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/nvidia-best-day-since-huang-return/"
+  },
+  {
+   "tag": "People",
+   "tone": "neu",
+   "title": "Leadership reshuffle",
+   "text": "On 8 Dec AMD named CTO Mark Papermaster president, put Dan McNamara over the data center business from January and said Forrest Norrod retires in September 2027. Lisa Su stays CEO.",
+   "detail": "Why it matters: it sharpens focus on the AI GPU push but adds hand-over risk during the key Helios ramp.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/09/amd-shakes-up-its-leadership-in-the-middle-of-the-ai-chip-race"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "down",
+   "title": "BofA trims target to $550",
+   "text": "BofA cut its AMD target to $550 from $700 and kept Buy; Rosenblatt held Buy and $700. Citi cut to $720 from $800 on 10 Dec.",
+   "detail": "Why it matters: analysts still like the story but are pricing in a lower multiple after the AI chip selloff.",
+   "source": "FinanceFeeds",
+   "url": "https://financefeeds.com/amd-stock-gains-nvidia-china-halt-2026-gap/"
+  }
+ ],
+ "unconfirmed": [],
+ "analysts": {
+  "consensus_target": 646.19,
+  "high": 1250.0,
+  "low": 500.0,
+  "ratings": {
+   "Strong Buy": 42,
+   "Buy": 6,
+   "Hold": 6,
+   "Sell": 0,
+   "Strong Sell": 0
+  },
+  "note": "Data as of 10 Dec (54 analysts, S&P Global via StockAnalysis), before later cuts. Since then BofA cut to $550 from $700 (Buy); earlier Citi cut to $720 from $800 and Barclays kept $665; Erste downgraded to Hold on 27 Nov."
+ },
+ "fundamentals_period": "Q3 2026 (reported 3 Nov 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$13.4B (+45% y/y, record)",
+   "Bullish"
+  ],
+  [
+   "Data center revenue",
+   "$8.5B (+97% y/y)",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "54% GAAP / 56% non-GAAP",
+   "Neutral"
+  ],
+  [
+   "EPS (non-GAAP)",
+   "$2.09 (+74% y/y); GAAP $1.46",
+   "Bullish"
+  ],
+  [
+   "Gaming revenue",
+   "$773M (-40% y/y)",
+   "Bearish"
+  ],
+  [
+   "Q4 guidance",
+   "About $17B ±3% (about +66% y/y), margin about 55%",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Instinct MI450 series",
+    "kind": "Data center AI GPU",
+    "what": "AMD's current AI accelerator, now the main driver of data center growth.",
+    "date": "Launched (ramping in 2H 2026)",
+    "src": "AMD (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+   },
+   {
+    "name": "Helios rack",
+    "kind": "Rack-scale AI system",
+    "what": "Full rack of MI450 GPUs and 6th Gen EPYC CPUs; Anthropic, Meta, Microsoft, OpenAI and Oracle run workloads on first systems.",
+    "date": "First systems live; production scaling in Q4 2026",
+    "src": "AMD (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+   },
+   {
+    "name": "Ryzen AI Max PRO 400",
+    "kind": "AI PC processor",
+    "what": "High-end laptop and mini-PC chip, sold in systems from HP, Lenovo, Framework and GMKtec.",
+    "date": "Available now (Q3 2026)",
+    "src": "AMD (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+   }
+  ],
+  "coming": [
+   {
+    "name": "EPYC Venice (Zen 6)",
+    "kind": "Server CPU",
+    "status": "Confirmed",
+    "what": "6th Gen EPYC server chip used in Helios; AMD is scaling production.",
+    "date": "Production ramp Q4 2026",
+    "src": "AMD (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+   },
+   {
+    "name": "Instinct MI500 + Helios 500",
+    "kind": "Data center AI GPU and rack",
+    "status": "Announced",
+    "what": "Next-gen CDNA 6 GPU paired with EPYC Verano CPUs in a denser rack.",
+    "date": "2027",
+    "src": "TechSpot",
+    "url": "https://www.techspot.com/news/113233-amd-confirms-zen-7-epyc-florence-2028-previews.html"
+   },
+   {
+    "name": "MI600 + EPYC Florence (Zen 7)",
+    "kind": "Data center GPU and CPU",
+    "status": "Announced",
+    "what": "Helios 600 rack with MI600 GPUs; Zen 7 server CPUs.",
+    "date": "2028",
+    "src": "TechSpot",
+    "url": "https://www.techspot.com/news/113233-amd-confirms-zen-7-epyc-florence-2028-previews.html"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "23 Dec 2026",
+   "US PCE inflation and Q3 GDP"
+  ],
+  [
+   "By early Jan 2027",
+   "Trump signs, vetoes or lets the chip export bill lapse"
+  ],
+  [
+   "5-9 Jan 2027",
+   "CES in Las Vegas"
+  ],
+  [
+   "2 Feb 2027 (expected)",
+   "Q4 2026 results"
+  ]
+ ],
+ "sources": "Kalkine Media, AroundPrague, Gurufocus, The Inference, StockAnalysis, 24/7 Wall St., FinanceFeeds, AMD SEC filing, TechSpot",
+ "zh": {
+  "headline": "国会把对华芯片出口法案送交特朗普后，AMD 12月22日下跌5.8%至475.64美元，跌幅大于英伟达。AMD表示其对华数据中心GPU销售并不重要。",
+  "tldr": "AMD 12月22日收于475.64美元，在12月17至18日芯片股大涨后，仍比12月15日的415.79美元收盘价高约14%。出口法案拖累整个板块，但AMD在中国的销售主要是电脑、游戏机和CPU，不在法案范围内。关注特朗普对法案的决定，以及Helios机柜的产能爬坡能否顺利延续到第四季度财报。关键价位：支撑463美元（周二低点），阻力505美元（周一收盘）。",
+  "short_term_text": "股价波动很大（平均每天约2.8%），法案结果加上假期清淡交易可能推动股价朝任一方向。守住463美元则反弹仍在；跌破则可能回到12月中旬405至415美元的低点。",
+  "long_term_text": "一年前数据中心营收几乎翻倍，AMD预计第四季度营收约170亿美元（约增长66%），管理层目标是2027年增长超过80%。风险在于估值：约为过去12个月盈利的100倍、2027年预期的约27倍，MI450/Helios爬坡一旦不顺就会受伤。",
+  "levels_text": "周二低点463美元是第一支撑，下方是12月中旬405至415美元区间；收盘重新站上505美元，才说明买方重新掌控局面。",
+  "news": [
+   {
+    "tag": "政策",
+    "title": "出口法案令AMD下跌5.8%",
+    "text": "众议院以331比0通过对华芯片出口法案包后，AMD 12月22日从504.94美元跌至475.64美元收盘。2025年中国和香港客户占营收的22.4%。",
+    "detail": "重要性：这部分中国营收大多是电脑、游戏机和CPU，并非法案针对的AI芯片，所以股价跌幅可能大于实际影响。"
+   },
+   {
+    "tag": "政策",
+    "title": "芯片追踪规定可能波及AMD",
+    "text": "商务部长卢特尼克表示，预计一个月内出台规定，要求芯片内置软件，一旦被运到中国就会停用，范围不止英伟达。",
+    "detail": "重要性：位置追踪是AMD最近的新增成本；英伟达已要求海外运营商配合，AMD尚未说明如何遵守。"
+   },
+   {
+    "tag": "市场",
+    "title": "芯片股大涨带动AMD涨11.6%",
+    "text": "12月17日华盛顿暗示H200级别芯片仍可卖给中国，芯片股大涨，AMD上涨11.6%。",
+    "detail": "重要性：AMD是高波动的AI芯片股，板块情绪对它的影响不亚于自身消息。"
+   },
+   {
+    "tag": "人事",
+    "title": "管理层调整",
+    "text": "12月8日AMD任命首席技术官Mark Papermaster为总裁，Dan McNamara将从1月起负责数据中心业务，Forrest Norrod将于2027年9月退休。苏姿丰继续担任CEO。",
+    "detail": "重要性：这有助于聚焦AI GPU，但在Helios关键爬坡期也带来交接风险。"
+   },
+   {
+    "tag": "分析师",
+    "title": "美银把目标价降至550美元",
+    "text": "美银把AMD目标价从700美元降至550美元，维持买入；Rosenblatt维持买入和700美元目标。花旗12月10日从800美元降至720美元。",
+    "detail": "重要性：分析师仍看好前景，但在AI芯片股回调后给予更低的估值倍数。"
+   }
+  ],
+  "unconfirmed": [],
+  "analyst_note": "数据截至12月10日（StockAnalysis/标普全球，54位分析师），未包含之后的下调。此后美银从700美元降至550美元（买入）；此前花旗从800美元降至720美元，巴克莱维持665美元；Erste于11月27日下调至持有。",
+  "fundamentals_period": "2026年第三季度（2026年11月3日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "数据中心营收",
+   "毛利率",
+   "每股收益（非GAAP）",
+   "游戏业务营收",
+   "第四季度指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "数据中心AI GPU",
+     "what": "AMD目前的AI加速器，是数据中心增长的主要动力。",
+     "date": "已推出（2026年下半年爬坡）"
+    },
+    {
+     "kind": "机柜级AI系统",
+     "what": "整机柜搭载MI450 GPU和第六代EPYC CPU；Anthropic、Meta、微软、OpenAI和甲骨文已在首批系统上运行工作负载。",
+     "date": "首批系统已上线；2026年第四季度扩大生产"
+    },
+    {
+     "kind": "AI个人电脑处理器",
+     "what": "高端笔记本和迷你电脑芯片，惠普、联想、Framework和GMKtec有售。",
+     "date": "已上市（2026年第三季度）"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "服务器CPU",
+     "status": "已确认",
+     "what": "用于Helios的第六代EPYC服务器芯片，AMD正在扩大生产。",
+     "date": "2026年第四季度量产爬坡"
+    },
+    {
+     "kind": "数据中心AI GPU及机柜",
+     "status": "已宣布",
+     "what": "下一代CDNA 6 GPU，搭配EPYC Verano CPU，组成更密集的机柜。",
+     "date": "2027年"
+    },
+    {
+     "kind": "数据中心GPU和CPU",
+     "status": "已宣布",
+     "what": "搭载MI600 GPU的Helios 600机柜；Zen 7服务器CPU。",
+     "date": "2028年"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2026年12月23日",
+    "美国PCE通胀和第三季度GDP数据"
+   ],
+   [
+    "2027年1月初前",
+    "特朗普签署、否决或让芯片出口法案自动失效"
+   ],
+   [
+    "2027年1月5至9日",
+    "拉斯维加斯CES展"
+   ],
+   [
+    "2027年2月2日（预计）",
+    "2026年第四季度业绩"
+   ]
+  ]
+ }
+}

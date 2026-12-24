@@ -1,0 +1,324 @@
+{
+ "ticker": "SPCX",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 150.35,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 0.7,
+ "ytd_pct": null,
+ "range_52w": [
+  104.83,
+  225.64
+ ],
+ "market_cap": "$2.06T",
+ "next_earnings": "25 Feb 2027",
+ "headline": "SpaceX caught both halves of Starship on Flight 16, the first full recovery of an orbital rocket, but the stock slipped with a wider AI and chip sell-off.",
+ "tldr": "SpaceX (Nasdaq: SPCX) closed at $150.35 on 22 Dec, down 0.9% on the day and about 1% lower over two days, after a 20% run from $128 on 7 Dec. Flight 16 caught the booster on 21 Dec and the ship on 22 Dec, a big step toward cheap, fully reusable launches. The stock fell anyway as Congress passed new AI chip export limits and tech stocks sold off. Watch $141 as support and $158 then $172 as resistance; Q4 results are due 25 Feb 2027.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "Good Starship news is already out, and the stock is now tied to the mood around AI stocks. Extra supply from the December lock-up expiry and the Trump Accounts share gifts may cap rallies for a few weeks."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "Revenue more than doubled last quarter and the company turned a $4.4B profit, led by its AI unit and Starlink. A fully reusable Starship could cut launch costs sharply, but AI spending is huge and the valuation is about $2T, so the stock will swing hard."
+ },
+ "levels": {
+  "support": 141,
+  "resistance": 158,
+  "text": "Support near $141 (and the $135 IPO price below it); resistance near $158, then about $172."
+ },
+ "news": [
+  {
+   "tag": "Product",
+   "tone": "up",
+   "title": "Starship Flight 16: booster and ship both caught",
+   "text": "Flight 16 launched on 21 Dec, caught the Super Heavy booster at the tower, put 24 next-generation Starlink satellites in orbit, and caught the ship on 22 Dec.",
+   "detail": "Why it matters: it is the first full recovery of an orbital rocket, which is the key to much cheaper launches for Starlink and future orbital data centres.",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "Stock dips as AI chip export bill hits tech",
+   "text": "SPCX closed down 0.94% at $150.35 on 22 Dec as the Nasdaq fell 1.08% after Congress passed new AI chip export limits. Peers Rocket Lab and AST SpaceMobile fell about 8%.",
+   "detail": "Why it matters: about half of SpaceX revenue now comes from AI, so the stock trades with AI and chip names, not only with rocket news.",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/"
+  },
+  {
+   "tag": "People",
+   "tone": "am",
+   "title": "About $2.8B of shares gifted to children's Trump Accounts",
+   "text": "From 21 Dec SpaceX issued about 9.2 million new shares and Musk matched them from his own stake, one share each per active account, under a lock-up waiver from Goldman Sachs.",
+   "detail": "Why it matters: the new shares add only about 0.07% dilution, and the gifted shares must be held for years, but Musk has floated doing it again every year.",
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/22/why-is-spacex-stock-falling-on-tuesday/"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "up",
+   "title": "Morgan Stanley keeps $300 target; Freedom starts at Buy",
+   "text": "Morgan Stanley kept Overweight and $300, valuing the AI business at $170 a share. Freedom Capital Markets started coverage at Buy with a $220 target.",
+   "detail": "Why it matters: most of the bull case now rests on the AI unit, not on rockets, so AI news will drive targets.",
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/22/why-is-spacex-stock-falling-on-tuesday/"
+  },
+  {
+   "tag": "Deal",
+   "tone": "neu",
+   "title": "Arizona county approves AI supercomputer campus",
+   "text": "Cochise County, Arizona, approved SpaceX Super Intelligence's (formerly xAI) planned supercomputer campus. Ground has not been broken yet.",
+   "detail": "Why it matters: it adds to a large build-out of AI data centres, which means more capital spending ahead.",
+   "source": "ROIC.ai",
+   "url": "https://www.roic.ai/news/spacex-super-intelligence-touts-164-billion-community-investment-as-arizona-approves-supercomputer-campus-12-10-2026"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "Reuters reported SpaceX is building its own AI chip with Broadcom; Musk replied \"Not true\" without saying which part he disputed.",
+   "source": "Gotrade (citing Reuters)",
+   "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-21-2026/"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 252.42,
+  "high": 800.0,
+  "low": 70.0,
+  "ratings": {},
+  "note": "Consensus is Buy across 42 analysts (StockAnalysis); rating counts were not available. Morgan Stanley kept $300, Goldman Sachs $245, Jefferies $210; Wells Fargo cut to $240 from $274; Freedom Capital Markets started at Buy, $220."
+ },
+ "fundamentals_period": "Q3 2026 (reported 20 Oct 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$14.58B (+161% y/y)",
+   "Bullish"
+  ],
+  [
+   "AI segment revenue",
+   "$7.56B (about 52% of total)",
+   "Bullish"
+  ],
+  [
+   "Connectivity (Starlink) revenue",
+   "$5.25B",
+   "Bullish"
+  ],
+  [
+   "Net income",
+   "$4.4B (vs $1.05B loss a year ago)",
+   "Bullish"
+  ],
+  [
+   "EPS",
+   "$0.35 (vs $0.15 expected)",
+   "Bullish"
+  ],
+  [
+   "Capital spending",
+   "$19.59B in the quarter (up from $6.88B)",
+   "Bearish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Starlink",
+    "kind": "Satellite internet",
+    "what": "Broadband service sold to homes, businesses and governments; the connectivity segment earned $2.37B operating income in Q3.",
+    "date": "On sale",
+    "src": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/22/spacexs-starship-flight-16-catches-super-heavy-booster-for-first-time/"
+   },
+   {
+    "name": "AI compute and Grok (SpaceX Super Intelligence)",
+    "kind": "AI models and data centre compute",
+    "what": "The former xAI business; it brought in $7.56B of revenue in Q3, more than launches and Starlink combined.",
+    "date": "On sale",
+    "src": "Axios",
+    "url": "https://axios.com/2026/10/20/spacex-earnings-ai-elon-musk"
+   },
+   {
+    "name": "Falcon 9 and Starship launch services",
+    "kind": "Space launch",
+    "what": "Launches for customers and for its own Starlink network; the space segment had $1.77B of Q3 revenue.",
+    "date": "On sale",
+    "src": "Axios",
+    "url": "https://axios.com/2026/10/20/spacex-earnings-ai-elon-musk"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Reflight of a recovered Starship",
+    "kind": "Reusable rocket",
+    "status": "Expected",
+    "what": "SpaceX aims to fly a recovered ship again; Starship flights also move to Florida in 2027.",
+    "date": "Early 2027",
+    "src": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/22/spacexs-starship-flight-16-catches-super-heavy-booster-for-first-time/"
+   },
+   {
+    "name": "Ship-to-ship orbital refuelling test",
+    "kind": "Starship milestone",
+    "status": "Announced",
+    "what": "First transfer of fuel between two ships in orbit, needed for Moon missions.",
+    "date": "2027 (no date set)",
+    "src": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/22/spacexs-starship-flight-16-catches-super-heavy-booster-for-first-time/"
+   },
+   {
+    "name": "NASA Moon landing rehearsal",
+    "kind": "Starship lunar lander",
+    "status": "Expected",
+    "what": "A rehearsal for NASA's next crewed Moon landing using Starship.",
+    "date": "Late 2027",
+    "src": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/22/spacexs-starship-flight-16-catches-super-heavy-booster-for-first-time/"
+   },
+   {
+    "name": "Arizona AI supercomputer campus",
+    "kind": "AI data centre",
+    "status": "Confirmed",
+    "what": "Zoning approved in Cochise County; ground not yet broken.",
+    "date": "No date set",
+    "src": "ROIC.ai",
+    "url": "https://www.roic.ai/news/spacex-super-intelligence-touts-164-billion-community-investment-as-arizona-approves-supercomputer-campus-12-10-2026"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "31 Dec 2026",
+   "Cut-off birth date for children eligible for the Trump Accounts share gift"
+  ],
+  [
+   "25 Feb 2027",
+   "Q4 2026 results; up to 351.9M more shares can unlock after them"
+  ],
+  [
+   "Early 2027",
+   "First reflight of a recovered Starship"
+  ],
+  [
+   "12 Jun 2027",
+   "Elon Musk's own lock-up ends"
+  ]
+ ],
+ "sources": "The Motley Fool, Invezz, FinanceFeeds, Beinsure, Gotrade, Axios, investingLive, StockAnalysis, ROIC.ai",
+ "zh": {
+  "headline": "SpaceX在第16次星舰试飞中首次同时回收助推器和飞船，这是轨道火箭首次被完整回收，但股价随AI和芯片股一起回落。",
+  "tldr": "SpaceX（纳斯达克：SPCX）12月22日收于150.35美元，当日跌0.9%，两天累计约跌1%；此前从12月7日的128美元涨了约20%。第16次试飞于12月21日接住助推器，22日接住飞船，向低成本、可完全重复使用的发射迈出一大步。但美国国会通过新的AI芯片出口限制，科技股下跌，拖累股价。支撑看141美元，阻力看158美元和172美元；第四季度业绩预计2027年2月25日公布。",
+  "short_term_text": "星舰的好消息已经公布，股价现在主要跟着AI股的情绪走。12月禁售期到期和“特朗普账户”赠股带来的额外供应，可能在未来几周压制反弹。",
+  "long_term_text": "上季度收入翻了一倍多，并实现44亿美元利润，主要靠AI业务和星链。可完全重复使用的星舰有望大幅降低发射成本，但AI投入巨大，市值约2万亿美元，股价波动会很大。",
+  "levels_text": "支撑约141美元（下方是135美元的IPO价）；阻力约158美元，其次约172美元。",
+  "news": [
+   {
+    "tag": "产品",
+    "title": "星舰第16次试飞：助推器和飞船都被接住",
+    "text": "第16次试飞于12月21日发射，发射塔接住超重型助推器，24颗新一代星链卫星入轨，飞船于12月22日也被接住。",
+    "detail": "意义：这是轨道火箭首次被完整回收，是让星链和未来轨道数据中心发射成本大幅下降的关键。"
+   },
+   {
+    "tag": "市场",
+    "title": "AI芯片出口法案打压科技股，股价小跌",
+    "text": "12月22日SPCX跌0.94%收于150.35美元，国会通过新的AI芯片出口限制后纳斯达克跌1.08%。同行Rocket Lab和AST SpaceMobile各跌约8%。",
+    "detail": "意义：SpaceX约一半收入来自AI，所以股价会跟着AI和芯片股走，而不只看火箭消息。"
+   },
+   {
+    "tag": "人物",
+    "title": "约28亿美元股票赠予儿童“特朗普账户”",
+    "text": "从12月21日起，SpaceX新发约920万股，马斯克用自己的股份等量配赠，每个有效账户各一股；高盛为此给予禁售豁免。",
+    "detail": "意义：新股只带来约0.07%的稀释，赠股需持有多年，但马斯克提过每年再赠一次。"
+   },
+   {
+    "tag": "分析师",
+    "title": "摩根士丹利维持300美元目标价；Freedom首次覆盖给买入",
+    "text": "摩根士丹利维持增持和300美元目标价，其中AI业务估值每股170美元。Freedom Capital Markets首次覆盖给买入，目标价220美元。",
+    "detail": "意义：看多逻辑主要建立在AI业务而不是火箭上，所以AI消息会推动目标价变化。"
+   },
+   {
+    "tag": "交易",
+    "title": "亚利桑那县批准AI超算园区",
+    "text": "亚利桑那州科奇斯县批准了SpaceX Super Intelligence（原xAI）计划中的超算园区，尚未动工。",
+    "detail": "意义：这是大规模AI数据中心建设的一部分，意味着未来资本开支更多。"
+   }
+  ],
+  "unconfirmed": [
+   "路透社报道SpaceX正与博通合作开发自研AI芯片；马斯克回复“不是真的”，但没说明否认哪一部分。"
+  ],
+  "analyst_note": "据StockAnalysis，42位分析师的共识为买入；未找到各评级人数。摩根士丹利维持300美元，高盛245美元，杰富瑞210美元；富国银行从274美元下调至240美元；Freedom Capital Markets首次覆盖给买入，目标价220美元。",
+  "fundamentals_period": "2026年第三季度（2026年10月20日公布）",
+  "fundamentals_labels": [
+   "收入",
+   "AI业务收入",
+   "连接（星链）收入",
+   "净利润",
+   "每股收益",
+   "资本开支"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "卫星互联网",
+     "what": "向家庭、企业和政府出售宽带服务；第三季度连接业务营业利润23.7亿美元。",
+     "date": "在售"
+    },
+    {
+     "kind": "AI模型和数据中心算力",
+     "what": "原xAI业务；第三季度收入75.6亿美元，超过发射和星链之和。",
+     "date": "在售"
+    },
+    {
+     "kind": "航天发射",
+     "what": "为客户和自家星链网络发射；第三季度航天业务收入17.7亿美元。",
+     "date": "在售"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "可重复使用火箭",
+     "status": "预计",
+     "what": "SpaceX计划让回收的飞船再次飞行；2027年星舰发射也将转到佛罗里达。",
+     "date": "2027年初"
+    },
+    {
+     "kind": "星舰里程碑",
+     "status": "已宣布",
+     "what": "首次在轨道上两艘飞船之间转移燃料，是登月任务所必需。",
+     "date": "2027年（未定日期）"
+    },
+    {
+     "kind": "星舰登月着陆器",
+     "status": "预计",
+     "what": "为NASA下一次载人登月使用星舰进行演练。",
+     "date": "2027年底"
+    },
+    {
+     "kind": "AI数据中心",
+     "status": "已确认",
+     "what": "科奇斯县已批准用地；尚未动工。",
+     "date": "未定日期"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2026年12月31日",
+    "“特朗普账户”赠股的儿童出生日期截止"
+   ],
+   [
+    "2027年2月25日",
+    "2026年第四季度业绩；之后最多3.519亿股可解禁"
+   ],
+   [
+    "2027年初",
+    "回收的星舰首次复飞"
+   ],
+   [
+    "2027年6月12日",
+    "马斯克本人禁售期结束"
+   ]
+  ]
+ }
+}

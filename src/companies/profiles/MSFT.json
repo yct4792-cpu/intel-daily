@@ -1,0 +1,163 @@
+{
+ "ticker": "MSFT",
+ "as_of": "Q1 FY2027 results (28 Oct 2026)",
+ "about": {
+  "founded": "1975",
+  "founders": "Bill Gates, Paul Allen",
+  "hq": "Redmond, Washington, USA",
+  "ceo": "Satya Nadella (CEO since 2014)",
+  "employees": "about 223,000 (30 Jun 2026)",
+  "what": "Microsoft rents out cloud computing and AI (Azure) to businesses and sells software such as Microsoft 365, Windows, Copilot, LinkedIn and Dynamics. It also makes Xbox games and Surface devices for consumers.",
+  "story": "Bill Gates and Paul Allen started Microsoft in 1975, and Windows and Office made it the leading PC software company. Satya Nadella became CEO in 2014 and moved the company toward cloud computing, turning Azure into its main growth engine. It began investing in OpenAI in 2019 and its AI tools, such as Copilot, are built largely on OpenAI's models. It bought Activision Blizzard in 2023, its biggest deal. From fiscal 2027 it reports two segments: Agents and Infra, and Devices and Consumer."
+ },
+ "segments": [
+  {
+   "name": "Agents and Infra",
+   "rev": 76.79,
+   "op": 40.56
+  },
+  {
+   "name": "Devices and Consumer",
+   "rev": 15.48,
+   "op": 5.36
+  }
+ ],
+ "segments_note": "Q1 FY2027 (quarter to 30 Sep 2026), $ billions. Cloud, AI and business software bring in about 83% of revenue and most of the profit.",
+ "balance": {
+  "cash_bn": 64.5,
+  "debt_bn": 35.5,
+  "fcf_ttm_bn": 60.0,
+  "source": "Company Q1 FY2027 report via Zacks (cash includes short-term investments; debt excludes leases); trailing free cash flow from StockAnalysis"
+ },
+ "guidance": [
+  [
+   "Q2 revenue",
+   "$96.0-97.1B (+18-19%)"
+  ],
+  [
+   "Q2 Agents and Infra revenue",
+   "$80.1-80.7B"
+  ],
+  [
+   "Q2 Azure growth",
+   "+49-50%"
+  ],
+  [
+   "Q2 capital spending",
+   "Over $50B"
+  ]
+ ],
+ "checkpoints": [
+  {
+   "name": "Azure keeps growing above 40%",
+   "status": "green",
+   "value": "+48% y/y to $33.2B in Q1, guided +49-50% for Q2",
+   "note": "Growth sped up from 42% the quarter before, so cloud demand is still very strong."
+  },
+  {
+   "name": "AI spending still leaves strong free cash flow",
+   "status": "amber",
+   "value": "Q1 free cash flow $18.6B, down 27% y/y; capex $45.2B",
+   "note": "Cash flow is still large, but heavy data-centre spending is eating into it and capex will top $50B next quarter."
+  },
+  {
+   "name": "Copilot lifts Microsoft 365 growth",
+   "status": "amber",
+   "value": "Microsoft 365 commercial cloud +17%; Copilot users +50% q/q, no paid seat count",
+   "note": "Usage is rising, but the company gives no paid numbers and analysts worry about a December-quarter slowdown."
+  },
+  {
+   "name": "Backlog holds up despite OpenAI worries",
+   "status": "amber",
+   "value": "Commercial backlog $677B, +73% y/y",
+   "note": "The order book is huge, but much of the AI demand is tied to OpenAI, whose revenue growth reportedly stalled in November."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Microsoft",
+   "ticker": "MSFT",
+   "rev": "$92.3B",
+   "growth": 19,
+   "gm": 68,
+   "focus": "Azure $33.2B (+48%)"
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "rev": "$201.9B",
+   "growth": 12,
+   "gm": 53.2,
+   "focus": "AWS $46.0B (+39%)"
+  },
+  {
+   "name": "Alphabet",
+   "ticker": "GOOGL",
+   "rev": "$127.6B",
+   "growth": 25,
+   "gm": 59.7,
+   "focus": "Google Cloud $30.7B (+103%)"
+  },
+  {
+   "name": "Oracle",
+   "ticker": "ORCL",
+   "rev": "$22.1B",
+   "growth": 38,
+   "gm": null,
+   "focus": "Cloud infrastructure $10.0B (+146%)"
+  }
+ ],
+ "peers_takeaway": "Microsoft has the highest gross margin of the big cloud players and Azure is growing faster than AWS. Google Cloud and Oracle are growing faster from smaller bases.",
+ "peers_note": "Microsoft, Amazon and Alphabet: quarter to 30 Sep 2026. Oracle: fiscal Q2 2027, to 30 Nov 2026 (gross margin not published). Amazon's gross margin is worked out from sales and cost of sales.",
+ "zh": {
+  "about": {
+   "founders": "比尔·盖茨、保罗·艾伦",
+   "hq": "美国华盛顿州雷德蒙德",
+   "ceo": "萨提亚·纳德拉（2014年起任CEO）",
+   "employees": "约223,000人（2026年6月30日）",
+   "what": "微软向企业出租云计算和 AI（Azure），并销售 Microsoft 365、Windows、Copilot、领英和 Dynamics 等软件。它也为消费者制作 Xbox 游戏和 Surface 设备。",
+   "story": "盖茨和艾伦于1975年创立微软，Windows 和 Office 让它成为个人电脑软件的龙头。纳德拉2014年出任CEO后，把公司转向云计算，Azure 成为主要增长引擎。微软从2019年开始投资 OpenAI，其 Copilot 等 AI 工具主要建立在 OpenAI 的模型上。2023年收购动视暴雪，是其最大一笔交易。从2027财年起，公司分两个部门报告：智能体与基础设施、设备与消费者。"
+  },
+  "segments": [
+   "智能体与基础设施",
+   "设备与消费者"
+  ],
+  "segments_note": "2027财年第一季度（截至2026年9月30日），单位：十亿美元。云、AI 和企业软件贡献约83%的收入和大部分利润。",
+  "guidance": [
+   "第二季度收入",
+   "第二季度智能体与基础设施收入",
+   "第二季度 Azure 增长",
+   "第二季度资本开支"
+  ],
+  "checkpoints": [
+   {
+    "name": "Azure 保持40%以上增长",
+    "value": "第一季度同比增长48%至332亿美元，第二季度指引增长49-50%",
+    "note": "增速比上一季度的42%还快，说明云需求依然非常强劲。"
+   },
+   {
+    "name": "AI 投入后仍有强劲自由现金流",
+    "value": "第一季度自由现金流186亿美元，同比下降27%；资本开支452亿美元",
+    "note": "现金流仍然很大，但数据中心支出正在侵蚀它，下季度资本开支将超过500亿美元。"
+   },
+   {
+    "name": "Copilot 推动 Microsoft 365 增长",
+    "value": "Microsoft 365 商业云增长17%；Copilot 用户环比增长50%，未公布付费席位",
+    "note": "使用量在增加，但公司没有给出付费数字，分析师担心12月季度放缓。"
+   },
+   {
+    "name": "尽管 OpenAI 有隐忧，订单仍保持强劲",
+    "value": "商业未完成订单6770亿美元，同比增长73%",
+    "note": "订单规模巨大，但大量 AI 需求与 OpenAI 相关，而据报道 OpenAI 的收入增长在11月停滞。"
+   }
+  ],
+  "peers": [
+   "Azure 332亿美元（+48%）",
+   "AWS 460亿美元（+39%）",
+   "谷歌云 307亿美元（+103%）",
+   "云基础设施 100亿美元（+146%）"
+  ],
+  "peers_takeaway": "微软在大型云厂商中毛利率最高，Azure 增速快于 AWS。谷歌云和甲骨文基数较小，增长更快。",
+  "peers_note": "微软、亚马逊和 Alphabet：截至2026年9月30日的季度。甲骨文：2027财年第二季度，截至2026年11月30日（未公布毛利率）。亚马逊毛利率由销售额和销售成本计算。"
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "ticker": "ORCL",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 118.06,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 9.0,
+ "ytd_pct": null,
+ "range_52w": [
+  92.27,
+  250.25
+ ],
+ "market_cap": "$371B",
+ "next_earnings": null,
+ "headline": "Oracle is holding most of its big post-earnings jump. Q2 sales beat by about $1B and cloud infrastructure grew 146%, but cash burn is still very heavy.",
+ "tldr": "ORCL closed at $118.06 on 22 Dec, up about 9% over five trading days and about 20% above its 14 Dec pre-results close of $98.60. The jump came from a revenue beat ($22.1B, +38%), $42B of new cloud deals with Google, Meta and others, and a funding raise that Oracle says covers spending through FY2030. Against that, free cash flow was -$24.4B in the quarter and the backlog slipped from $664B to $638B. The stock is still about half its 52-week high; watch $120 as the near-term ceiling and the $108-112 area as support.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The bounce has stalled around $120 after a 24% five-day run. With no big company event until results in March, the stock may drift with AI news and OpenAI headlines."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "A $638B backlog and fast cloud growth give Oracle a long revenue runway, and it targets $225B revenue by FY2030. The risk is execution and debt: it expects positive free cash flow only around FY2028, and OpenAI is a very large customer."
+ },
+ "levels": {
+  "support": 108,
+  "resistance": 121,
+  "text": "Support near $108-112 (the 15-16 Dec closes); resistance around $120-121, the 18-21 Dec closing highs."
+ },
+ "news": [
+  {
+   "tag": "Earnings",
+   "tone": "up",
+   "title": "Q2 sales beat; cloud infrastructure up 146%",
+   "text": "Revenue rose 38% to $22.1B, nearly $1B above Oracle's own guidance. Cloud infrastructure revenue hit $10.0B and adjusted EPS was $2.04 vs $1.89 expected.",
+   "detail": "Why it matters: it shows the AI data-center build-out is turning into real revenue faster than planned.",
+   "source": "Oracle IR",
+   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion"
+  },
+  {
+   "tag": "Earnings",
+   "tone": "am",
+   "title": "Cash burn and backlog dip remain the worry",
+   "text": "Capex was $30.8B, so free cash flow was -$24.4B, worse than the roughly -$14.4B expected. Backlog (RPO) fell to $638B from $664B in August.",
+   "detail": "Why it matters: investors want proof the spending pays off; Oracle expects about -$5B free cash flow in the second half of FY27.",
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Stock up about 24% in five days",
+   "text": "ORCL closed at $120.46 on 18 Dec, a 20-day closing high, after rising 23.96% over five sessions. AI stocks also got a lift on 17 Dec from chip-export news.",
+   "detail": "Why it matters: the rally recovers some of a roughly 50% fall this year, but the stock is still far below its $250 high.",
+   "source": "Journal Arta",
+   "url": "https://journalarta.com/en/2026/12/21/oracle-orcl-holds-20-day-high-after-23-96-five-day-surge-as-patch-and-pipeline-delays-loom/"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "am",
+   "title": "Analysts stay positive but cut targets",
+   "text": "Most firms kept Buy ratings, but several cut targets: KeyBanc to $165 from $300, Goldman to $184 from $206, Stifel to $160 from $200. RBC holds a Hold with a $100 target.",
+   "detail": "Why it matters: the business story is intact, but analysts are pricing in more risk from debt and spending.",
+   "source": "TipRanks",
+   "url": "https://www.tipranks.com/stocks/ORCL/forecast"
+  },
+  {
+   "tag": "Product",
+   "tone": "neu",
+   "title": "New Universal Credits buying plan",
+   "text": "On 15 Dec Oracle launched Oracle Cloud Universal Credits, one contract covering its cloud infrastructure, AI Database and Fusion apps.",
+   "detail": "Why it matters: simpler buying could help Oracle sell more of its software alongside cloud capacity.",
+   "source": "Finviz (PR Newswire)",
+   "url": "https://finviz.com/news/433480/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "A WSJ report earlier in December said OpenAI's revenue was flat from September; Oracle's large OpenAI contract makes this a risk to watch, though the WSJ said OpenAI has not cut anything with Oracle.",
+   "source": "Gotrade",
+   "url": "https://www.heygotrade.com/en/news/oracle-orcl-stock-news-december-7-2026/"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 207.03,
+  "high": 400.0,
+  "low": 100.0,
+  "ratings": {
+   "Buy": 29,
+   "Hold": 4,
+   "Sell": 0
+  },
+  "note": "After results, KeyBanc ($300 to $165), Goldman Sachs ($206 to $184), Stifel ($200 to $160), DBS ($290 to $180) and Citizens JMP ($285 to $205) cut targets but kept Buy. Citi kept Buy at $270; Morgan Stanley Hold at $180; RBC Hold at $100 (TipRanks, 33 analysts)."
+ },
+ "fundamentals_period": "Q2 FY2027 (reported 14 Dec 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$22.1B (+38% y/y)",
+   "Bullish"
+  ],
+  [
+   "Cloud infrastructure",
+   "$10.0B (+146% y/y)",
+   "Bullish"
+  ],
+  [
+   "Non-GAAP operating margin",
+   "42%",
+   "Neutral"
+  ],
+  [
+   "Non-GAAP EPS",
+   "$2.04 (vs $1.89 est.)",
+   "Bullish"
+  ],
+  [
+   "Free cash flow",
+   "-$24.4B (capex $30.8B)",
+   "Bearish"
+  ],
+  [
+   "Q3 guidance",
+   "Revenue +36-40%, EPS $2.03-2.11",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Oracle Cloud Infrastructure (OCI)",
+    "kind": "AI and cloud computing",
+    "what": "Rents GPU clusters and cloud services; Google and Meta are among new large customers.",
+    "date": "On sale; $10.0B revenue in Q2 FY27",
+    "src": "Oracle IR",
+    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion"
+   },
+   {
+    "name": "Oracle AI Database 26ai",
+    "kind": "Database software",
+    "what": "Oracle's flagship database with AI features such as vector search built in.",
+    "date": "Announced 14 Oct 2025",
+    "src": "Oracle blog",
+    "url": "https://blogs.oracle.com/database/post/oracle-announces-oracle-ai-database-26ai"
+   },
+   {
+    "name": "Oracle Cloud Universal Credits",
+    "kind": "Cloud buying program",
+    "what": "One contract and upfront pricing for OCI, AI Database and Fusion apps.",
+    "date": "Available globally from 15 Dec 2026",
+    "src": "Finviz (PR Newswire)",
+    "url": "https://finviz.com/news/433480/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption"
+   }
+  ],
+  "coming": [
+   {
+    "name": "AMD MI450 AI supercluster",
+    "kind": "AI cloud capacity",
+    "status": "Announced",
+    "what": "Public OCI cluster starting with 50,000 AMD MI450 GPUs, with more systems coming online in 2027.",
+    "date": "Started Q3 2026; expansion 2027",
+    "src": "Oracle",
+    "url": "https://oracle.com/news/announcement/ai-world-oracle-and-amd-expand-partnership-to-help-customers-achieve-next-generation-ai-scale-2025-10-14"
+   },
+   {
+    "name": "New Mexico AI data center (gas supply)",
+    "kind": "Data center",
+    "status": "Expected",
+    "what": "The Green Chile gas pipeline that will power the site is now due later than planned.",
+    "date": "Pipeline in service 17 May 2027 (was 1 Feb 2027)",
+    "src": "Journal Arta",
+    "url": "https://journalarta.com/en/2026/12/21/oracle-orcl-holds-20-day-high-after-23-96-five-day-surge-as-patch-and-pipeline-delays-loom/"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "8 Jan 2027",
+   "Dividend record date ($0.50 per share)"
+  ],
+  [
+   "25 Jan 2027",
+   "Dividend paid"
+  ],
+  [
+   "Mar 2027 (date not announced)",
+   "Q3 FY27 results"
+  ],
+  [
+   "17 May 2027",
+   "New Mexico data center gas pipeline due"
+  ]
+ ],
+ "sources": "Oracle IR, Stock Analysis, TipRanks, Journal Arta, Motley Fool, Gotrade, Finviz",
+ "zh": {
+  "headline": "甲骨文守住了财报后的大部分涨幅。第二季度营收超出预期约10亿美元,云基础设施增长146%,但现金消耗仍然很大。",
+  "tldr": "ORCL在12月22日收于118.06美元,五个交易日上涨约9%,比12月14日财报前的98.60美元高约20%。上涨来自营收超预期(221亿美元,增长38%)、与谷歌、Meta等签下的420亿美元新云合同,以及公司称可覆盖到2030财年支出的融资。不过本季度自由现金流为-244亿美元,未履约合同(RPO)从6640亿美元降至6380亿美元。股价仍只有52周高点的一半左右;短期留意120美元阻力和108-112美元支撑。",
+  "short_term_text": "五天大涨24%后,股价在120美元附近停滞。3月财报前没有大事件,股价可能随AI新闻和OpenAI消息波动。",
+  "long_term_text": "6380亿美元的未履约合同和快速的云增长给了甲骨文很长的收入跑道,目标是2030财年营收2250亿美元。风险在于执行和债务:公司预计要到2028财年左右才转为正自由现金流,而OpenAI是非常大的客户。",
+  "levels_text": "支撑在108-112美元(12月15-16日收盘);阻力在120-121美元,即12月18-21日的收盘高点。",
+  "news": [
+   {
+    "tag": "财报",
+    "title": "第二季度营收超预期;云基础设施增长146%",
+    "text": "营收增长38%至221亿美元,比公司自己的指引高出近10亿美元。云基础设施收入达100亿美元,调整后每股收益2.04美元,预期为1.89美元。",
+    "detail": "意义:说明AI数据中心建设正比计划更快地转化为收入。"
+   },
+   {
+    "tag": "财报",
+    "title": "现金消耗和未履约合同下降仍是隐忧",
+    "text": "资本支出308亿美元,自由现金流为-244亿美元,比预期的约-144亿美元更差。未履约合同从8月的6640亿美元降至6380亿美元。",
+    "detail": "意义:投资者需要看到投入能带来回报;公司预计2027财年下半年自由现金流约为-50亿美元。"
+   },
+   {
+    "tag": "市场",
+    "title": "五天上涨约24%",
+    "text": "ORCL在12月18日收于120.46美元,创20天收盘新高,五个交易日上涨23.96%。12月17日芯片出口消息也带动AI股上涨。",
+    "detail": "意义:这次反弹收复了今年约50%跌幅的一部分,但股价仍远低于250美元的高点。"
+   },
+   {
+    "tag": "分析师",
+    "title": "分析师仍看好但下调目标价",
+    "text": "多数机构维持买入,但多家下调目标价:KeyBanc从300美元降至165美元,高盛从206美元降至184美元,Stifel从200美元降至160美元。RBC维持持有,目标价100美元。",
+    "detail": "意义:业务逻辑没变,但分析师对债务和支出风险给了更多折扣。"
+   },
+   {
+    "tag": "产品",
+    "title": "推出Universal Credits统一采购方案",
+    "text": "12月15日甲骨文推出Oracle Cloud Universal Credits,一份合同即可覆盖云基础设施、AI数据库和Fusion应用。",
+    "detail": "意义:更简单的采购方式可能帮助甲骨文在卖云算力的同时卖出更多软件。"
+   }
+  ],
+  "unconfirmed": [
+   "《华尔街日报》12月初报道称OpenAI的收入较9月基本持平;由于甲骨文与OpenAI有巨额合同,这是需要关注的风险,但报道称OpenAI并未削减与甲骨文的任何合作。"
+  ],
+  "analyst_note": "财报后,KeyBanc(300降至165美元)、高盛(206降至184美元)、Stifel(200降至160美元)、星展(290降至180美元)和Citizens JMP(285降至205美元)下调目标价但维持买入。花旗维持买入,目标270美元;摩根士丹利持有,180美元;RBC持有,100美元(TipRanks,33位分析师)。",
+  "fundamentals_period": "2027财年第二季度(2026年12月14日公布)",
+  "fundamentals_labels": [
+   "营收",
+   "云基础设施",
+   "非GAAP营业利润率",
+   "非GAAP每股收益",
+   "自由现金流",
+   "第三季度指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "AI与云计算",
+     "what": "出租GPU集群和云服务;谷歌和Meta是新的大客户。",
+     "date": "在售;2027财年第二季度收入100亿美元"
+    },
+    {
+     "kind": "数据库软件",
+     "what": "甲骨文旗舰数据库,内置向量搜索等AI功能。",
+     "date": "2025年10月14日发布"
+    },
+    {
+     "kind": "云采购方案",
+     "what": "一份合同、预先定价,覆盖OCI、AI数据库和Fusion应用。",
+     "date": "2026年12月15日起全球可用"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "AI云算力",
+     "status": "已宣布",
+     "what": "公开OCI集群,首批5万颗AMD MI450 GPU,2027年会有更多系统上线。",
+     "date": "2026年第三季度启动;2027年扩展"
+    },
+    {
+     "kind": "数据中心",
+     "status": "预计",
+     "what": "为该园区供电的Green Chile天然气管道比原计划推迟。",
+     "date": "管道2027年5月17日投用(原定2027年2月1日)"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年1月8日",
+    "股息登记日(每股0.50美元)"
+   ],
+   [
+    "2027年1月25日",
+    "股息发放"
+   ],
+   [
+    "2027年3月(日期未公布)",
+    "2027财年第三季度财报"
+   ],
+   [
+    "2027年5月17日",
+    "新墨西哥数据中心天然气管道预计投用"
+   ]
+  ]
+ }
+}

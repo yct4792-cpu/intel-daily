@@ -1,0 +1,262 @@
+{
+ "id": "2026-12-23-am",
+ "date": "2026-12-23",
+ "session": "AM",
+ "short_headline": "Congress passes China chip curbs (House 331–0)",
+ "edition": "Wed 23 Dec 2026 · AM",
+ "price": 56.87,
+ "change_pct": -3.9,
+ "close_line": "Close Tue 22 Dec 2026 · open $57.31 · range $55.44–$57.31 · vol 86M",
+ "range_52w": "$34.95 – $142.35",
+ "headline": "Congress passed sweeping China chip export curbs (House 331–0, after a unanimous Senate vote). The bill goes to Trump to sign. Chip stocks fell, and Intel closed −3.9% at $56.87.",
+ "tldr": "The rebound hit a wall. A new US bill gives Congress more say over chip exports to China and adds curbs on China's AI chipmaking (the MATCH Act). Intel fell to a $55.44 low before closing at $56.87. It's still +11% over one week. Watch $55.4, then $51, and whether Trump signs the bill.",
+ "returns": [
+  [
+   "1 week",
+   11
+  ],
+  [
+   "1 month",
+   11
+  ],
+  [
+   "3 months",
+   -54
+  ],
+  [
+   "1 year",
+   56
+  ]
+ ],
+ "short_term": {
+  "view": "Neutral",
+  "text": "The export-curbs headline knocked the rebound back. Until the bill is signed or vetoed (and China responds), expect choppy trading between $51 and $61.5 in thin Christmas-week volume. If $55.4 holds, buyers are still defending the dip."
+ },
+ "long_term": {
+  "view": "Bearish",
+  "text": "Price is far below the 200-day ($88.70), and the 50-day ($66.60) is below it, a \"death cross\". Tighter China rules add a new headwind. The bull case still rests on 18A and 14A winning outside foundry customers, and Q4 results on 28 Jan are the next proof point."
+ },
+ "levels": {
+  "low": 50,
+  "high": 62,
+  "support": [
+   51,
+   55.4
+  ],
+  "resistance": [
+   59.3,
+   61.5
+  ],
+  "support_text": "Holding $55.4 (Tuesday's low) keeps the rebound alive. Below it, $51 is next.",
+  "resistance_text": "A close back above $59.3 would restart the move toward $61.5."
+ },
+ "candle_note": "Tuesday was a red day that gapped down from Monday's $59.20 close, on higher volume (86M vs 76M). Sellers were in control all day.",
+ "averages": [
+  [
+   "5-day",
+   57.42
+  ],
+  [
+   "20-day",
+   56.86
+  ],
+  [
+   "50-day",
+   66.6
+  ],
+  [
+   "200-day",
+   88.7
+  ]
+ ],
+ "news": [
+  {
+   "tag": "Policy",
+   "tone": "am",
+   "title": "Congress passes China chip export bill (331–0)",
+   "text": "The Export Controls Modernization Act gives Congress a say over chip export licences and includes the MATCH Act to slow China's AI-chip progress. It is not a blanket ban. It awaits Trump's signature; the White House had urged Congress to reject it.",
+   "source": "SCMP"
+  },
+  {
+   "tag": "Sector",
+   "tone": "down",
+   "title": "Chip stocks fall; Intel −3.9%",
+   "text": "Semiconductors sold off after the vote. ASML warned the bill could worsen chip shortages and speed up Chinese alternatives. China, Japan and the EU objected, and China reportedly threatened countermeasures.",
+   "source": "CNBC"
+  },
+  {
+   "tag": "Intel",
+   "tone": "am",
+   "title": "Why it matters for Intel",
+   "text": "The bill limits the President's ability to use chip sales as leverage with Beijing. That adds policy risk for every US chipmaker selling into China, Intel included, just as the Trump–Xi talks had lifted the sector.",
+   "source": "Washington Post"
+  },
+  {
+   "tag": "Dates",
+   "tone": "neu",
+   "title": "Q4 results on 28 Jan; lawsuit deadline 12 Jan",
+   "text": "The earnings test is data-center and AI growth against weak PCs and foundry losses. Law firms keep reminding investors of the class-action lead-plaintiff deadline.",
+   "source": "Yahoo Finance"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "Intel is said to be stepping into Nvidia's China gap with a cheaper AI chip. Single source, and it's unclear how the new bill would affect it.",
+   "source": "Blockonomi"
+  },
+  {
+   "text": "Reported intraday drops vary from −4% to −6%. Yahoo's official close is $56.87 (−3.9%).",
+   "source": "24/7 Wall St"
+  },
+  {
+   "text": "A Form 4 insider filing (20 Dec) was mentioned, but no details were found.",
+   "source": "Investing.com"
+  }
+ ],
+ "targets": [
+  [
+   "Street high",
+   150
+  ],
+  [
+   "Consensus",
+   89
+  ],
+  [
+   "BofA",
+   60
+  ],
+  [
+   "Cantor",
+   60
+  ],
+  [
+   "Wells Fargo",
+   50
+  ]
+ ],
+ "ratings": {
+  "Strong Buy": 1,
+  "Buy": 13,
+  "Hold": 28,
+  "Sell": 1
+ },
+ "analyst_note": "No new rating changes since last week. The consensus still lags the recent cuts, and more trims are likely if the China rules hit outlooks.",
+ "fundamentals_period": "Q3 2026, reported 30 Oct",
+ "fundamentals": [
+  [
+   "Q3 revenue",
+   "$16.5B",
+   "Bullish"
+  ],
+  [
+   "Adjusted EPS (guide $0.38)",
+   "$0.52",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "44.1%",
+   "Neutral"
+  ],
+  [
+   "Q4 revenue guide",
+   "$15–16B",
+   "Neutral"
+  ],
+  [
+   "Foundry operating loss",
+   "−$1.9B",
+   "Bearish"
+  ],
+  [
+   "Outside foundry revenue",
+   "$411M",
+   "Bearish"
+  ],
+  [
+   "18A share of PC chip revenue",
+   "~33%",
+   "Bullish"
+  ]
+ ],
+ "fundamentals_note": "The Q4 guide includes about $300M lost to an incident at Fab 28 in Israel.",
+ "catalysts": [
+  [
+   "Any day now",
+   "Trump signs or vetoes the export bill; watch China's response"
+  ],
+  [
+   "24–25 Dec",
+   "Christmas: half-day on 24th, closed 25th"
+  ],
+  [
+   "12 Jan 2027",
+   "Lawsuit lead-plaintiff deadline"
+  ],
+  [
+   "28 Jan 2027",
+   "Q4 results: data center/AI revenue and foundry loss"
+  ]
+ ],
+ "sources": "Yahoo Finance, SCMP, CNBC, Washington Post, Manufacturing Dive, Benzinga, 24/7 Wall St",
+ "zh": {
+  "support_text": "守住 $55.4（周二低点）反弹就还在；跌破则下看 $51。",
+  "resistance_text": "收盘重回 $59.3 之上，才能重启涨势，目标 $61.5。",
+  "candle_note": "周二是一根跳空低开的阴线：从周一收盘 $59.20 低开，成交量放大（8600万股，前一日7600万）。全天由卖方主导。",
+  "short_term_text": "出口管制的消息打断了反弹。在特朗普签署或否决法案（以及中国回应）之前，圣诞周成交清淡，预计在 $51 至 $61.5 之间震荡。若 $55.4 守住，说明买方仍在逢低承接。",
+  "long_term_text": "股价远低于200日均线（$88.70），50日均线（$66.60）也已跌破200日均线，形成“死亡交叉”。更严格的对华规则带来新的逆风。看涨逻辑仍取决于18A/14A能否赢得外部代工客户，1月28日的第四季财报是下一个验证点。",
+  "close_line": "12月22日（周二）收盘 · 开盘 $57.31 · 区间 $55.44–$57.31 · 成交 8600万股",
+  "short_headline": "国会通过对华芯片管制（众议院331票对0票）",
+  "headline": "国会通过了全面的对华芯片出口管制（众议院331票对0票，参议院此前全票通过）。法案送交特朗普签署。芯片股下跌，英特尔收跌3.9%，报 $56.87。",
+  "tldr": "反弹撞墙。新的美国法案让国会对向中国出口芯片有更多发言权，并加入限制中国AI芯片制造的条款（MATCH法案）。英特尔一度跌至 $55.44，收于 $56.87，一周仍涨11%。关注 $55.4、再看 $51，以及特朗普是否签署。",
+  "news": [
+   {
+    "tag": "政策",
+    "title": "国会通过对华芯片出口法案（331票对0票）",
+    "text": "《2026年出口管制现代化法案》让国会对芯片出口许可有发言权，并包含减缓中国AI芯片进展的MATCH法案。这不是全面禁令。法案等待特朗普签署；白宫此前曾敦促国会否决。"
+   },
+   {
+    "tag": "板块",
+    "title": "芯片股下跌，英特尔跌3.9%",
+    "text": "投票后半导体股遭抛售。阿斯麦警告法案可能加剧芯片短缺并加快中国替代品发展。中国、日本和欧盟表示反对，据报中国威胁采取反制措施。"
+   },
+   {
+    "tag": "英特尔",
+    "title": "这对英特尔意味着什么",
+    "text": "法案限制总统把芯片销售当作与北京谈判筹码的能力。这为所有向中国销售的美国芯片商（包括英特尔）增加了政策风险，而此前特朗普与习近平的会谈刚刚提振了板块。"
+   },
+   {
+    "tag": "日期",
+    "title": "1月28日公布第四季财报；1月12日诉讼截止",
+    "text": "财报的考验是数据中心和AI增长能否抵消PC疲弱和代工亏损。律师事务所持续提醒投资者集体诉讼首席原告的申请截止日。"
+   }
+  ],
+  "unconfirmed": [
+   "据称英特尔推出更便宜的AI芯片填补英伟达在中国的空缺。仅单一来源，也不清楚新法案会如何影响。",
+   "报道的盘中跌幅从−4%到−6%不等。雅虎官方收盘价为 $56.87（−3.9%）。",
+   "有提到一份内部人士交易申报（Form 4，12月20日），但没有找到细节。"
+  ],
+  "analyst_note": "上周以来没有新的评级变化：富国 $50，坎托和美银 $60。共识价约 $89，仍落后于下调；如果对华规则影响展望，预计还会下调。",
+  "catalysts": [
+   [
+    "随时",
+    "特朗普签署或否决出口法案；关注中国的回应"
+   ],
+   [
+    "12月24–25日",
+    "圣诞节：24日半天交易，25日休市"
+   ],
+   [
+    "2027年1月12日",
+    "集体诉讼首席原告申请截止"
+   ],
+   [
+    "2027年1月28日",
+    "第四季财报：数据中心/AI营收与代工亏损"
+   ]
+  ],
+  "fundamentals_period": "2026年第三季，10月30日公布",
+  "fundamentals_note": "第四季指引已计入以色列 Fab 28 工厂事故造成的约3亿美元损失。"
+ }
+}

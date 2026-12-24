@@ -1,0 +1,262 @@
+{
+ "ticker": "SNDK",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 86.25,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 4.9,
+ "ytd_pct": null,
+ "range_52w": [
+  29.41,
+  294.3
+ ],
+ "market_cap": "~$100B",
+ "next_earnings": "Late Jan 2027 (date not set)",
+ "headline": "SanDisk fell about 6% on Tuesday as memory stocks sold off on the China chip export bill, adding to worries after Micron warned about weaker near-term NAND flash demand.",
+ "tldr": "SanDisk closed at $86.25 on 22 Dec (prices are after the 8-for-1 split of 20 Nov). It is about 70% below its June peak but still far up for the year. Micron's NAND caution and falling NAND spot prices hit the stock, and several brokers cut targets. Watch the export bill and late-January results. Key levels: about $82 support and $96.5 resistance.",
+ "short_term": {
+  "view": "Bearish",
+  "text": "Momentum is weak: NAND prices are falling, peers are cautious and targets are being cut. A bounce is possible after big drops, but the trend is down until NAND pricing steadies."
+ },
+ "long_term": {
+  "view": "Neutral",
+  "text": "Data center sales are growing fast and HBF could open a new AI market from 2027. But flash memory is a boom-and-bust business, and the boom may be fading."
+ },
+ "levels": {
+  "support": 82,
+  "resistance": 96.5,
+  "text": "Support near $82 (15 Dec close); resistance near $96.5, the 17 Dec close."
+ },
+ "news": [
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "Down about 6% on the export bill",
+   "text": "SanDisk fell about 6% on 22 Dec, more than Western Digital, Seagate and Micron, after Congress sent China chip curbs to the President.",
+   "detail": "Why it matters: SanDisk is the most volatile of the memory names and drops hardest in selloffs.",
+   "source": "Trefis",
+   "url": "https://trefis.com/stock/sndk/articles/638075/why-is-sandisk-stock-falling/2026-12-23"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "Micron's NAND warning hits SanDisk",
+   "text": "SanDisk dropped about 7.6% on 18 Dec after Micron flagged weaker near-term NAND demand. NAND wafer spot prices are down about half since October.",
+   "detail": "Why it matters: NAND is SanDisk's core business, so pricing drives its profits.",
+   "source": "Motley Fool",
+   "url": "https://fool.com/investing/2026/12/18/why-sandisk-keeps-falling"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "down",
+   "title": "Wave of target cuts",
+   "text": "Wells Fargo cut its target to $100 from $163 (Equal Weight), Cantor to $170 from $200 and Susquehanna to $275 from $340.",
+   "detail": "Why it matters: brokers are lowering expectations as the memory cycle looks to be turning.",
+   "source": "TIKR",
+   "url": "https://www.tikr.com/blog/wells-fargo-just-cut-its-sandisk-target-from-163-to-100"
+  },
+  {
+   "tag": "Earnings",
+   "tone": "up",
+   "title": "Last quarter: revenue up 378%",
+   "text": "Fiscal Q1 revenue was about $11.0B with an 85.1% adjusted gross margin; Q2 guidance is $12.2-12.6B.",
+   "detail": "Why it matters: the business is still very profitable; the question is how long prices hold.",
+   "source": "MarketWatch via Morningstar",
+   "url": "https://www.morningstar.com/news/marketwatch/20261029582/sandisk-sees-revenue-nearly-quintuple-and-a-stock-split-is-on-the-way"
+  }
+ ],
+ "unconfirmed": [],
+ "analysts": {
+  "consensus_target": 241.41,
+  "high": 387.5,
+  "low": 56.25,
+  "ratings": {
+   "Buy": 21,
+   "Hold": 4
+  },
+  "note": "MarketBeat's average target is far above the price, but many targets are stale. Recent cuts: Wells Fargo to $100 (17 Dec), Cantor Fitzgerald to $170 (16 Dec), Susquehanna to $275 (14 Dec), JPMorgan to $281 (8 Dec)."
+ },
+ "fundamentals_period": "Q1 FY2027 (reported 29 Oct 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "~$11.0B (+378% y/y)",
+   "Bullish"
+  ],
+  [
+   "Adjusted gross margin",
+   "85.1%",
+   "Bullish"
+  ],
+  [
+   "EPS (GAAP)",
+   "$52.60 before the 8-for-1 split (adjusted $49.51)",
+   "Bullish"
+  ],
+  [
+   "Data center revenue",
+   "$4.8B (+61% q/q)",
+   "Bullish"
+  ],
+  [
+   "Q2 guidance",
+   "$12.2-12.6B revenue, 84.5-85.5% margin",
+   "Neutral"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "UltraQLC SSDs (up to 256TB)",
+    "kind": "Data center SSD",
+    "what": "Very high-capacity flash drives for AI and cloud storage.",
+    "date": "Slated for 1H 2026 release",
+    "src": "StorageReview",
+    "url": "https://www.storagereview.com/news/sandisk-unveils-256tb-ultraqlc-ssd-for-data-intensive-workloads"
+   },
+   {
+    "name": "Enterprise SSDs for AI inference",
+    "kind": "Data center SSD",
+    "what": "High-endurance drives for AI KV-cache work and high-capacity E3.S designs, shown at FMS 2026.",
+    "date": "Shown Aug 2026",
+    "src": "SanDisk",
+    "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/sandisk-nand-innovation-for-era-of-ai-inference-at-fms-2026"
+   }
+  ],
+  "coming": [
+   {
+    "name": "HBF (High Bandwidth Flash)",
+    "kind": "AI memory",
+    "status": "Announced",
+    "what": "Flash-based memory stack for AI inference with 8-16x HBM's capacity at similar cost (company claim); first die taped out.",
+    "date": "First product samples in 2027",
+    "src": "StorageReview",
+    "url": "https://www.storagereview.com/de/news/sandisk-tapes-out-its-first-hbf-memory-die-targets-2027-for-inference-product-samples"
+   },
+   {
+    "name": "BiCS10 QLC NAND",
+    "kind": "3D NAND",
+    "status": "Announced",
+    "what": "Next-generation NAND for higher density and lower power.",
+    "date": "No date given",
+    "src": "SanDisk",
+    "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/sandisk-nand-innovation-for-era-of-ai-inference-at-fms-2026"
+   },
+   {
+    "name": "PCIe Gen 6 SSDs",
+    "kind": "Data center SSD",
+    "status": "Announced",
+    "what": "Future faster enterprise SSD technology.",
+    "date": "No date given",
+    "src": "SanDisk",
+    "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/sandisk-nand-innovation-for-era-of-ai-inference-at-fms-2026"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "2 Jan 2027",
+   "Likely deadline for Trump to sign or veto the export bill"
+  ],
+  [
+   "Late Jan 2027",
+   "Fiscal Q2 results (watch data center sales)"
+  ],
+  [
+   "2027",
+   "First HBF samples"
+  ]
+ ],
+ "sources": "Trefis, Motley Fool, TIKR, MarketWatch/Morningstar, MarketBeat, FinanceFeeds, StorageReview, SanDisk, SEC 8-K",
+ "zh": {
+  "headline": "受对华芯片出口法案拖累，存储股周二普跌，闪迪下跌约6%；此前美光警告近期NAND闪存需求转弱，市场担忧加剧。",
+  "tldr": "闪迪12月22日收于86.25美元（价格为11月20日1拆8后的价格）。较6月高点下跌约70%，但全年仍大幅上涨。美光对NAND的谨慎表态和NAND现货价格下跌打压股价，多家券商下调目标价。关注出口法案和1月下旬财报。关键价位：支撑约82美元，阻力96.5美元。",
+  "short_term_text": "走势偏弱：NAND价格下跌，同行表态谨慎，目标价被下调。大跌后可能反弹，但在NAND价格企稳前趋势向下。",
+  "long_term_text": "数据中心销售增长很快，HBF有望从2027年起打开新的AI市场。但闪存是典型的周期性行业，这轮景气可能正在消退。",
+  "levels_text": "支撑约82美元（12月15日收盘）；阻力约96.5美元，即12月17日收盘价。",
+  "news": [
+   {
+    "tag": "市场",
+    "title": "出口法案拖累，跌约6%",
+    "text": "国会将对华芯片限制送交总统后，闪迪12月22日下跌约6%，跌幅大于西部数据、希捷和美光。",
+    "detail": "重要性：闪迪是存储股中波动最大的，抛售时跌得最多。"
+   },
+   {
+    "tag": "市场",
+    "title": "美光NAND警告冲击闪迪",
+    "text": "美光提示近期NAND需求转弱后，闪迪12月18日下跌约7.6%。NAND晶圆现货价格自10月以来下跌约一半。",
+    "detail": "重要性：NAND是闪迪的核心业务，价格决定利润。"
+   },
+   {
+    "tag": "分析师",
+    "title": "目标价密集下调",
+    "text": "富国银行将目标价从163美元降至100美元（持平），Cantor从200美元降至170美元，Susquehanna从340美元降至275美元。",
+    "detail": "重要性：存储周期似乎见顶，券商正在下调预期。"
+   },
+   {
+    "tag": "财报",
+    "title": "上季度营收增长378%",
+    "text": "第一财季营收约110亿美元，调整后毛利率85.1%；第二季度营收指引122-126亿美元。",
+    "detail": "重要性：业务仍非常赚钱，关键是价格能维持多久。"
+   }
+  ],
+  "unconfirmed": [],
+  "analyst_note": "MarketBeat平均目标价远高于现价，但不少目标价已过时。近期下调：富国银行降至100美元（12月17日），Cantor降至170美元（12月16日），Susquehanna降至275美元（12月14日），摩根大通降至281美元（12月8日）。",
+  "fundamentals_period": "2027财年第一季度（2026年10月29日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "调整后毛利率",
+   "每股收益（GAAP）",
+   "数据中心营收",
+   "第二季度指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "数据中心固态硬盘",
+     "what": "超大容量闪存硬盘，用于AI和云存储。",
+     "date": "计划2026年上半年发布"
+    },
+    {
+     "kind": "数据中心固态硬盘",
+     "what": "用于AI KV缓存的高耐久硬盘及大容量E3.S设计，在FMS 2026展出。",
+     "date": "2026年8月展出"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "AI内存",
+     "status": "已公布",
+     "what": "基于闪存的AI推理内存堆栈，公司称容量为HBM的8-16倍、成本相近；首颗芯片已流片。",
+     "date": "2027年首批产品送样"
+    },
+    {
+     "kind": "3D NAND",
+     "status": "已公布",
+     "what": "下一代NAND，密度更高、功耗更低。",
+     "date": "未给出日期"
+    },
+    {
+     "kind": "数据中心固态硬盘",
+     "status": "已公布",
+     "what": "未来更快的企业级固态硬盘技术。",
+     "date": "未给出日期"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年1月2日",
+    "特朗普签署或否决出口法案的可能期限"
+   ],
+   [
+    "2027年1月下旬",
+    "第二财季财报（关注数据中心销售）"
+   ],
+   [
+    "2027年",
+    "首批HBF样品"
+   ]
+  ]
+ }
+}

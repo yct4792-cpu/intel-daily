@@ -1,0 +1,62 @@
+{
+ "ticker": "CRWV",
+ "as_of": "Q3 2026 results (10 Nov 2026)",
+ "about": {
+  "founded": "2017",
+  "founders": "Michael Intrator, Brian Venturo, Brannin McBee, Peter Salanki",
+  "hq": "Livingston, New Jersey, USA",
+  "ceo": "Michael Intrator (co-founder)",
+  "employees": "about 2,200 (Dec 2025)",
+  "what": "CoreWeave rents out Nvidia GPU computing power in its own data centers, built for training and running AI models. Its customers are big AI and tech firms such as Microsoft, OpenAI and Meta, usually on multi-year contracts.",
+  "story": "Three former commodities traders started it in 2017 in New Jersey as Atlantic Crypto, mining Ethereum with GPUs. After the 2018 crypto crash it renamed itself CoreWeave and turned its GPUs into a cloud service. Big Nvidia chip purchases in 2022 and loans backed by those chips let it grow fast when AI demand took off. It listed on Nasdaq in March 2025, won large OpenAI and Meta contracts, and in 2026 took on much more debt to build capacity."
+ },
+ "segments": [
+  {"name": "AI cloud (one segment)", "rev": 3.66, "op": 0.21}
+ ],
+ "segments_note": "Q3 2026 (to 30 Sep 2026), $ billions. CoreWeave has one business; operating profit was $0.21B, but net interest cost was $0.85B, giving a net loss of $0.71B.",
+ "balance": {"cash_bn": 4.12, "debt_bn": 46.9, "fcf_ttm_bn": -20.4, "source": "Q3 2026 10-Q via StockAnalysis (debt excludes about $19.3B of leases); free cash flow is the sum of the last 4 quarters"},
+ "guidance": [
+  ["2026 revenue", "$13.0B to $13.3B"],
+  ["2026 adjusted operating profit", "$1.28B to $1.38B"],
+  ["2026 capex", "$37B to $39B"],
+  ["Year-end revenue run rate", "$20B to $21B a year"]
+ ],
+ "big_holder": "Nvidia is an investor and partner; it put in $2B in January 2026 at $87.20 a share",
+ "checkpoints": [
+  {"name": "Revenue keeps growing fast", "status": "green", "value": "$3.66B, +168% y/y in Q3", "note": "Demand for rented AI computing is strong and 2026 revenue guidance was raised."},
+  {"name": "Profit covers interest", "status": "red", "value": "Operating profit $207M vs net interest $846M in Q3", "note": "Interest costs are four times operating profit, so the company still loses money."},
+  {"name": "Funding keeps up with the build-out", "status": "amber", "value": "Debt $46.9B; free cash flow -$20.4B over 12 months", "note": "December's $3B share sale, $4.3B loan and customer prepayments cover the current backlog through 2027, but at the cost of dilution."},
+  {"name": "Less reliance on a few customers", "status": "amber", "value": "Two customers were 54% of Q3 revenue", "note": "Better than Microsoft's 67% share in 2025, but a slowdown at one big buyer would still hurt badly."}
+ ],
+ "peers": [
+  {"name": "CoreWeave", "ticker": "CRWV", "rev": "$3.66B", "growth": 168, "gm": 67.7, "focus": "Backlog $132.5B"},
+  {"name": "Nebius", "ticker": "NBIS", "rev": "$981M", "growth": 571, "gm": 78, "focus": "AI cloud adjusted EBITDA margin 53%"},
+  {"name": "Oracle Cloud Infrastructure", "ticker": "ORCL", "rev": "$10.0B", "growth": 146, "gm": null, "focus": "Backlog $638B (whole Oracle)"},
+  {"name": "Amazon Web Services", "ticker": "AMZN", "rev": "$46.0B", "growth": 39, "gm": null, "focus": "Operating profit $17.8B"}
+ ],
+ "peers_takeaway": "CoreWeave is the largest of the specialist AI clouds and grows much faster than AWS, but Nebius is growing even faster from a smaller base. Oracle and AWS have big profitable businesses behind them, while CoreWeave funds its growth mostly with debt.",
+ "peers_note": "CoreWeave, Nebius and AWS: quarter to 30 Sep 2026; Oracle cloud infrastructure: quarter to 30 Nov 2026. Nebius gross margin is worked out from its reported cost of revenue. Gross margin is not reported for the Oracle and AWS units.",
+ "zh": {
+  "about": {
+   "founders": "迈克尔·因特拉托（Michael Intrator）、布莱恩·文图罗（Brian Venturo）、布兰宁·麦克比（Brannin McBee）、彼得·萨兰基（Peter Salanki）",
+   "hq": "美国新泽西州利文斯顿",
+   "ceo": "迈克尔·因特拉托（联合创始人）",
+   "employees": "约2,200人（2025年12月）",
+   "what": "CoreWeave在自有数据中心出租英伟达GPU算力，专为训练和运行AI模型而建。客户是微软、OpenAI、Meta等大型AI和科技公司，通常签订多年合同。",
+   "story": "2017年，三位前大宗商品交易员在新泽西创立公司，名为Atlantic Crypto，用GPU挖以太坊。2018年加密货币崩盘后，公司更名为CoreWeave，把GPU改作云服务出租。2022年大量采购英伟达芯片，并以这些芯片作抵押借款，使其在AI需求爆发时迅速扩张。公司于2025年3月在纳斯达克上市，赢得OpenAI和Meta大额合同，并在2026年大幅增加借债以扩建产能。"
+  },
+  "segments": ["AI云（单一业务分部）"],
+  "segments_note": "2026年第三季度（截至2026年9月30日），单位十亿美元。CoreWeave只有一个业务；经营利润2.1亿美元，但净利息支出8.5亿美元，导致净亏损7.1亿美元。",
+  "guidance": ["2026年营收", "2026年调整后经营利润", "2026年资本开支", "年底营收年化规模"],
+  "big_holder": "英伟达是投资者和合作伙伴；2026年1月以每股87.20美元投资20亿美元",
+  "checkpoints": [
+   {"name": "营收保持高速增长", "value": "第三季度36.6亿美元，同比增长168%", "note": "AI算力租赁需求强劲，公司上调了2026年营收指引。"},
+   {"name": "利润足以覆盖利息", "value": "第三季度经营利润2.07亿美元，净利息支出8.46亿美元", "note": "利息成本是经营利润的四倍，公司仍在亏损。"},
+   {"name": "融资跟上扩建步伐", "value": "债务469亿美元；过去12个月自由现金流-204亿美元", "note": "12月的30亿美元股票发行、43亿美元贷款和客户预付款足以支撑现有订单至2027年，但代价是股权稀释。"},
+   {"name": "降低对少数客户的依赖", "value": "两大客户占第三季度营收的54%", "note": "比2025年微软占67%有所改善，但任何一个大客户放缓仍会造成重创。"}
+  ],
+  "peers": ["订单储备1325亿美元", "AI云调整后EBITDA利润率53%", "订单储备6380亿美元（甲骨文整体）", "经营利润178亿美元"],
+  "peers_takeaway": "CoreWeave是最大的专业AI云公司，增速远高于AWS，但Nebius基数较小、增长更快。甲骨文和AWS背后有庞大的盈利业务，而CoreWeave主要靠借债推动增长。",
+  "peers_note": "CoreWeave、Nebius和AWS：截至2026年9月30日的季度；甲骨文云基础设施：截至2026年11月30日的季度。Nebius毛利率由其披露的营收成本推算。甲骨文和AWS部门未披露毛利率。"
+ }
+}

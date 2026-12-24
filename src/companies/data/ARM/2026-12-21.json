@@ -1,0 +1,262 @@
+{
+ "ticker": "ARM",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 187.13,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 19.6,
+ "ytd_pct": 71.2,
+ "range_52w": [
+  100.02,
+  452.7
+ ],
+ "market_cap": "$200B",
+ "next_earnings": "3 Feb 2027 (estimated)",
+ "headline": "Arm jumped about 24% last week on a chip rebound and an AI-for-robots standard it is building with Anthropic, then fell 5.1% on Tuesday as the China chip export bill hit chip stocks.",
+ "tldr": "Arm closed at $187.13 on 22 Dec, still about 20% higher than on 15 Dec but more than 50% below its June peak. The rally was helped by the Anthropic hardware standard news and a broad chip rebound; the export bill reversed part of it. Next big test is the early-February report, with the first firm forecast for its own AGI CPU chip. Key levels: about $171 support and $197 resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "After a 20%+ jump, some giveback is normal, and the export bill adds pressure. Holding above $171 would keep the rebound intact."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "Arm is moving from licensing designs to selling its own data center chip, with up to $2B of AGI CPU sales targeted over fiscal 2027-2028 and data center royalties doubling. Risks: a very high valuation, weak phone royalties and SoftBank's pledged stake."
+ },
+ "levels": {
+  "support": 171,
+  "resistance": 197,
+  "text": "Support near $171 (16 Dec close); resistance near $197, the 21 Dec close before Tuesday's drop."
+ },
+ "news": [
+  {
+   "tag": "Product",
+   "tone": "up",
+   "title": "Arm joins Anthropic's AI hardware standard",
+   "text": "Arm is co-developing the Model Hardware Standard, which lets AI agents safely run robots, sensors and factory machines; AWS, NXP, Infineon and others are involved.",
+   "detail": "Why it matters: it is a research preview with no revenue yet, but it ties Arm to the next wave of physical AI.",
+   "source": "IBTimes",
+   "url": "https://www.ibtimes.com.au/arm-shares-anthropic-ai-hardware-standard-1880822"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Up 24% in a week",
+   "text": "Arm rose 9.2% on 16 Dec to $170.79 and kept climbing on 17 Dec in a broad chip rally.",
+   "detail": "Why it matters: the rebound shows how fast sentiment can swing in this stock.",
+   "source": "TIKR",
+   "url": "https://www.tikr.com/blog/arm-soars-24-in-a-week-on-anthropics-robotics-tie-up-and-a-chip-rebound-time-to-buy"
+  },
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Falls 5.1% on the export bill",
+   "text": "Arm closed at $187.13 on 22 Dec, down 5.1%, as Congress sent China chip curbs to Trump.",
+   "detail": "Why it matters: Arm China revenue is already shrinking, and chip stocks trade as a group on policy news.",
+   "source": "MarketBeat",
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/ARM/"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "am",
+   "title": "Barclays sees 70% upside, BofA cautious",
+   "text": "Barclays keeps a $325 target (Overweight) after the stock more than halved in six months; BofA cut to $175 (Neutral) on 14 Dec.",
+   "detail": "Why it matters: analysts disagree sharply on what Arm's own chip business is worth.",
+   "source": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/21/arm-holdings-has-more-than-halved-over-half-a-year-barclays-says-70-returns-within-reach/"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "A short-seller report from Hunterbrook Media accused Arm of shaping its results through its ties with SoftBank; Arm had not responded publicly.",
+   "source": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/07/why-arm-stock-was-falling-today/"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 289.71,
+  "high": 641.0,
+  "low": 160.0,
+  "ratings": {
+   "Buy": 18,
+   "Hold": 6,
+   "Sell": 1
+  },
+  "note": "MarketBeat consensus is Moderate Buy (25 analysts). BofA cut to $175 (Neutral) on 14 Dec; in early November UBS, JPMorgan, RBC, Piper Sandler and Barclays all trimmed targets after mixed results."
+ },
+ "fundamentals_period": "Q2 FY2027 (reported early Nov 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$1.443B (beat estimates)",
+   "Bullish"
+  ],
+  [
+   "Royalty revenue",
+   "$670M (+8% y/y, below guidance)",
+   "Bearish"
+  ],
+  [
+   "Licensing revenue",
+   "$773M (+50% y/y)",
+   "Bullish"
+  ],
+  [
+   "GAAP EPS",
+   "$0.12 (missed estimates)",
+   "Bearish"
+  ],
+  [
+   "Gross margin",
+   "92.5%",
+   "Bullish"
+  ],
+  [
+   "Q3 guidance",
+   "$1.54B +/- $50M revenue",
+   "Neutral"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Neoverse (Armv9) data center CPU designs",
+    "kind": "CPU designs for servers",
+    "what": "Licensed designs used by big cloud firms; Arm's share of top hyperscaler servers passed 50% in 2025, and data center royalties doubled last quarter.",
+    "date": "Shipping",
+    "src": "24/7 Wall St",
+    "url": "https://247wallst.com/investing/2026/12/21/arm-holdings-has-more-than-halved-over-half-a-year-barclays-says-70-returns-within-reach/"
+   },
+   {
+    "name": "Lumex CSS platform",
+    "kind": "Phone and PC chip design",
+    "what": "Arm's flagship mobile platform with C1 CPUs and Mali G1 GPU, built for on-device AI.",
+    "date": "Announced 10 Sep 2025",
+    "src": "Arm",
+    "url": "https://newsroom.arm.com/news/announcing-lumex-css-platform-ai-era"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Arm AGI CPU",
+    "kind": "Arm's own data center chip",
+    "status": "Confirmed",
+    "what": "136-core 3nm server chip with Meta as lead partner and OpenAI, Cloudflare and SAP among buyers; purchase orders run through 2027.",
+    "date": "Deliveries in fiscal Q4 2027 (Jan-Mar 2027)",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/arm-launches-its-first-data-center-cpu"
+   },
+   {
+    "name": "Model Hardware Standard (with Anthropic)",
+    "kind": "AI-to-device standard",
+    "status": "Announced",
+    "what": "Lets AI agents find and control machines through a common interface; Arm contributes Device Connect.",
+    "date": "More details 1H 2027",
+    "src": "IBTimes",
+    "url": "https://www.ibtimes.com.au/arm-shares-anthropic-ai-hardware-standard-1880822"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "2 Jan 2027",
+   "Likely deadline for Trump to sign or veto the export bill"
+  ],
+  [
+   "Jan-Mar 2027",
+   "First AGI CPU deliveries"
+  ],
+  [
+   "3 Feb 2027",
+   "Q3 FY2027 results (estimated), first firm AGI CPU outlook"
+  ]
+ ],
+ "sources": "IBTimes, TIKR, MarketBeat, 24/7 Wall St, Motley Fool, FourWeekMBA, Tom's Hardware, Arm",
+ "zh": {
+  "headline": "受芯片股反弹和与Anthropic共建\"AI控制机器人\"标准的消息推动，Arm上周大涨约24%；周二对华芯片出口法案打压芯片股，Arm下跌5.1%。",
+  "tldr": "Arm 12月22日收于187.13美元，仍比12月15日高约20%，但比6月高点低一半以上。Anthropic硬件标准消息和芯片股普涨推动了反弹，出口法案抹去了部分涨幅。下一个关键考验是2月初财报，届时将首次给出自研AGI CPU芯片的明确预测。关键价位：支撑约171美元，阻力197美元。",
+  "short_term_text": "大涨20%以上后出现回吐很正常，出口法案又增加了压力。守住171美元则反弹格局不变。",
+  "long_term_text": "Arm正从授权设计转向自售数据中心芯片，目标在2027-2028财年实现最多20亿美元AGI CPU销售，数据中心版税翻倍。风险包括估值很高、手机版税疲软以及软银质押股份。",
+  "levels_text": "支撑约171美元（12月16日收盘）；阻力约197美元，即周二下跌前12月21日的收盘价。",
+  "news": [
+   {
+    "tag": "产品",
+    "title": "Arm加入Anthropic的AI硬件标准",
+    "text": "Arm正在共同开发\"模型硬件标准\"，让AI代理安全操控机器人、传感器和工厂设备；AWS、恩智浦、英飞凌等也参与其中。",
+    "detail": "重要性：目前为研究预览、尚无收入，但把Arm与下一波实体AI联系起来。"
+   },
+   {
+    "tag": "市场",
+    "title": "一周上涨24%",
+    "text": "12月16日Arm上涨9.2%至170.79美元，并在12月17日芯片股普涨中继续走高。",
+    "detail": "重要性：这次反弹说明该股情绪变化非常快。"
+   },
+   {
+    "tag": "政策",
+    "title": "出口法案拖累，下跌5.1%",
+    "text": "国会将对华芯片限制送交特朗普，Arm 12月22日收于187.13美元，跌5.1%。",
+    "detail": "重要性：Arm中国收入已在萎缩，芯片股在政策消息下往往同涨同跌。"
+   },
+   {
+    "tag": "分析师",
+    "title": "巴克莱看到70%空间，美银谨慎",
+    "text": "在股价半年内腰斩后，巴克莱维持325美元目标价（增持）；美银12月14日下调至175美元（中性）。",
+    "detail": "重要性：分析师对Arm自研芯片业务的价值分歧很大。"
+   }
+  ],
+  "unconfirmed": [
+   "做空机构Hunterbrook Media的报告指控Arm借与软银的关系影响财务结果；Arm尚未公开回应。"
+  ],
+  "analyst_note": "MarketBeat共识为\"适度买入\"（25位分析师）。美银12月14日下调至175美元（中性）；11月初业绩好坏参半后，瑞银、摩根大通、加拿大皇家银行、Piper Sandler和巴克莱均下调目标价。",
+  "fundamentals_period": "2027财年第二季度（2026年11月初公布）",
+  "fundamentals_labels": [
+   "营收",
+   "版税收入",
+   "授权收入",
+   "GAAP每股收益",
+   "毛利率",
+   "第三季度指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "服务器CPU设计",
+     "what": "大型云厂商采用的授权设计；2025年Arm在顶级超大规模云服务器中的份额超过50%，上季度数据中心版税翻倍。",
+     "date": "出货中"
+    },
+    {
+     "kind": "手机和PC芯片设计",
+     "what": "Arm旗舰移动平台，包含C1 CPU和Mali G1 GPU，专为端侧AI设计。",
+     "date": "2025年9月10日发布"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "Arm自研数据中心芯片",
+     "status": "已确认",
+     "what": "136核3纳米服务器芯片，Meta为首要合作伙伴，OpenAI、Cloudflare、SAP等为客户；订单已排到2027年。",
+     "date": "2027财年第四季度交付（2027年1-3月）"
+    },
+    {
+     "kind": "AI与设备互联标准",
+     "status": "已公布",
+     "what": "让AI代理通过统一接口发现并控制机器；Arm贡献Device Connect技术。",
+     "date": "2027年上半年公布更多细节"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年1月2日",
+    "特朗普签署或否决出口法案的可能期限"
+   ],
+   [
+    "2027年1-3月",
+    "首批AGI CPU交付"
+   ],
+   [
+    "2027年2月3日",
+    "2027财年第三季度财报（预计），首次明确AGI CPU展望"
+   ]
+  ]
+ }
+}

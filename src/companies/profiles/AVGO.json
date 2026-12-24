@@ -1,0 +1,163 @@
+{
+ "ticker": "AVGO",
+ "as_of": "Q4 FY2026 results (10 Dec 2026)",
+ "about": {
+  "founded": "1961 (as HP's chip unit); today's Broadcom formed in 2016",
+  "founders": "Grew out of Hewlett-Packard's chip unit; the Broadcom name comes from Broadcom Corp., founded in 1991 by Henry Samueli and Henry Nicholas",
+  "hq": "Palo Alto, California, USA",
+  "ceo": "Hock Tan (CEO since 2006)",
+  "employees": "about 31,000 (1 Nov 2026)",
+  "what": "Broadcom designs custom AI chips and networking chips for big cloud companies such as Google, Meta and OpenAI, plus chips for phones, storage and broadband. It also sells business software, mainly VMware, which companies use to run their data centres.",
+  "story": "The company began as Hewlett-Packard's chip unit, was spun off with Agilent in 1999, and became Avago Technologies in 2005. Under CEO Hock Tan it grew through big deals, buying Broadcom Corp. in 2016 and taking its name. It then bought CA Technologies (2018), Symantec's business security unit (2019) and VMware (2023) to build a large software arm. Custom AI chips for cloud giants are now its fastest-growing business."
+ },
+ "segments": [
+  {
+   "name": "Semiconductor solutions",
+   "rev": 26.53,
+   "op": null
+  },
+  {
+   "name": "Infrastructure software",
+   "rev": 8.91,
+   "op": null
+  }
+ ],
+ "segments_note": "Q4 FY2026 (quarter to 1 Nov 2026), $ billions; segment profit not given in the release. Chips are three-quarters of revenue, and AI chips alone were $22.3B.",
+ "balance": {
+  "cash_bn": 28.6,
+  "debt_bn": 57.2,
+  "fcf_ttm_bn": 45.3,
+  "source": "Broadcom Q4 FY2026 release (free cash flow is for fiscal 2026)"
+ },
+ "guidance": [
+  [
+   "Q1 revenue",
+   "About $38.7B (+100% y/y)"
+  ],
+  [
+   "Q1 AI chip revenue",
+   "About $26.0B"
+  ],
+  [
+   "Q1 adjusted operating margin",
+   "About 66%"
+  ],
+  [
+   "FY2027 AI revenue",
+   "About $125B (raised from $115B)"
+  ]
+ ],
+ "checkpoints": [
+  {
+   "name": "AI chip sales keep soaring",
+   "status": "green",
+   "value": "AI chip revenue +245% y/y to $22.3B in Q4; $26.0B guided for Q1",
+   "note": "Growth is speeding up and the next-quarter guide is higher again."
+  },
+  {
+   "name": "Not too dependent on a few buyers",
+   "status": "amber",
+   "value": "Top five end customers about 50% of FY2026 revenue, up from about 40%",
+   "note": "A handful of cloud giants and AI labs drive the story, so losing or delaying one would hurt."
+  },
+  {
+   "name": "VMware software keeps growing",
+   "status": "green",
+   "value": "Infrastructure software $8.9B, +28% y/y",
+   "note": "Software adds steady, high-margin income alongside the more cyclical chip business."
+  },
+  {
+   "name": "Balance sheet stays safe while backing customers",
+   "status": "amber",
+   "value": "Debt $57.2B vs cash $28.6B; FY2026 free cash flow $45.3B",
+   "note": "Cash flow covers the debt easily, but a reported plan to guarantee much of OpenAI's chip financing could add a large hidden risk."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Broadcom",
+   "ticker": "AVGO",
+   "rev": "$35.4B",
+   "growth": 97,
+   "gm": 67.7,
+   "focus": "AI chips $22.3B (+245%)"
+  },
+  {
+   "name": "Nvidia",
+   "ticker": "NVDA",
+   "rev": "$115.8B",
+   "growth": 103,
+   "gm": 74.8,
+   "focus": "Data center $107.6B (+110%)"
+  },
+  {
+   "name": "AMD",
+   "ticker": "AMD",
+   "rev": "$13.4B",
+   "growth": 45,
+   "gm": 53.9,
+   "focus": "Data center $8.5B (+97%)"
+  },
+  {
+   "name": "Marvell",
+   "ticker": "MRVL",
+   "rev": "$3.16B",
+   "growth": 52,
+   "gm": 52.8,
+   "focus": "Data center $2.65B (+75%)"
+  }
+ ],
+ "peers_takeaway": "Broadcom is the clear number two in AI chips behind Nvidia, growing almost as fast, and its custom-chip model beats AMD and Marvell on both growth and margin.",
+ "peers_note": "Broadcom: fiscal Q4 2026 to 1 Nov 2026 (gross margin worked out from the release). Nvidia: fiscal Q3 2027 to Oct 2026. AMD: Q3 2026. Marvell: fiscal Q3 2027 to Oct/Nov 2026. All gross margins GAAP.",
+ "zh": {
+  "about": {
+   "founders": "源自惠普的芯片部门；博通之名来自1991年由亨利·萨缪利和亨利·尼古拉斯创立的 Broadcom Corp.",
+   "hq": "美国加州帕洛阿尔托",
+   "ceo": "陈福阳（Hock Tan，2006年起任CEO）",
+   "employees": "约31,000人（2026年11月1日）",
+   "what": "博通为谷歌、Meta、OpenAI 等大型云公司设计定制 AI 芯片和网络芯片，也生产手机、存储和宽带芯片。它还销售企业软件，主要是 VMware，企业用它来运行数据中心。",
+   "story": "公司起源于惠普的芯片部门，1999年随安捷伦分拆，2005年成为安华高科技（Avago）。在CEO陈福阳带领下，公司靠大型并购成长，2016年收购 Broadcom Corp. 并沿用其名称。之后又收购了 CA Technologies（2018）、赛门铁克企业安全业务（2019）和 VMware（2023），建立了庞大的软件部门。为云巨头定制的 AI 芯片如今是其增长最快的业务。"
+  },
+  "segments": [
+   "半导体解决方案",
+   "基础设施软件"
+  ],
+  "segments_note": "2026财年第四季度（截至2026年11月1日），单位：十亿美元；新闻稿未提供部门利润。芯片占收入四分之三，其中 AI 芯片就有223亿美元。",
+  "guidance": [
+   "第一季度收入",
+   "第一季度 AI 芯片收入",
+   "第一季度调整后营业利润率",
+   "2027财年 AI 收入"
+  ],
+  "checkpoints": [
+   {
+    "name": "AI 芯片销售持续飙升",
+    "value": "第四季度 AI 芯片收入同比增长245%至223亿美元；第一季度指引260亿美元",
+    "note": "增长在加速，下季度指引再次上调。"
+   },
+   {
+    "name": "不过度依赖少数买家",
+    "value": "前五大终端客户约占2026财年收入的50%，高于约40%",
+    "note": "少数云巨头和 AI 实验室支撑了整个故事，失去或推迟其中一个都会受伤。"
+   },
+   {
+    "name": "VMware 软件持续增长",
+    "value": "基础设施软件89亿美元，同比增长28%",
+    "note": "软件在周期性较强的芯片业务之外，提供稳定的高利润收入。"
+   },
+   {
+    "name": "支持客户的同时资产负债表保持安全",
+    "value": "债务572亿美元，现金286亿美元；2026财年自由现金流453亿美元",
+    "note": "现金流足以覆盖债务，但据报道它计划为 OpenAI 的大部分芯片融资提供担保，可能带来较大的隐性风险。"
+   }
+  ],
+  "peers": [
+   "AI 芯片 223亿美元（+245%）",
+   "数据中心 1076亿美元（+110%）",
+   "数据中心 85亿美元（+97%）",
+   "数据中心 26.5亿美元（+75%）"
+  ],
+  "peers_takeaway": "博通是仅次于英伟达的 AI 芯片第二名，增速几乎与之相当；其定制芯片模式在增长和利润率上都胜过 AMD 和 Marvell。",
+  "peers_note": "博通：2026财年第四季度，截至2026年11月1日（毛利率由新闻稿计算）。英伟达：2027财年第三季度，截至2026年10月。AMD：2026年第三季度。Marvell：2027财年第三季度，截至2026年10/11月。均为 GAAP 毛利率。"
+ }
+}

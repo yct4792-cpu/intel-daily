@@ -1,0 +1,159 @@
+{
+ "ticker": "ARM",
+ "as_of": "Q2 FY2027 results (4 Nov 2026)",
+ "about": {
+  "founded": "1990",
+  "founders": "Joint venture of Acorn Computers, Apple and VLSI Technology, with 12 Acorn engineers; first CEO Robin Saxby",
+  "hq": "Cambridge, United Kingdom",
+  "ceo": "Rene Haas (CEO since February 2022)",
+  "employees": "about 9,600 (March 2026)",
+  "what": "Arm designs the processor blueprints used in almost every smartphone and in a fast-growing share of cloud servers, PCs and cars. Chip companies pay a licence fee to use its designs and then a royalty on each chip sold. It has now started selling its own data center chip, the Arm AGI CPU.",
+  "story": "Arm was set up in 1990 in a barn near Cambridge as a joint venture of Acorn Computers, Apple and VLSI Technology, to design low-power chips. Its energy-saving designs won the mobile phone market and later the smartphone. SoftBank bought Arm in 2016 for about $32B, and a $40B sale to Nvidia was dropped in 2022 after pushback from regulators. Arm listed again on Nasdaq in September 2023. In 2026 it moved from only licensing designs to also selling its own chips, with Meta as the lead customer."
+ },
+ "segments": [
+  {
+   "name": "Licensing and other",
+   "rev": 0.773,
+   "op": null
+  },
+  {
+   "name": "Royalties",
+   "rev": 0.67,
+   "op": null
+  }
+ ],
+ "segments_note": "Q2 FY2027 (quarter to 30 Sep 2026), $ billions. Total revenue $1.44B, up 27% from a year ago, with adjusted operating profit of $0.64B; Arm does not report profit by revenue type. Licensing grew 50% and royalties 8%.",
+ "balance": {
+  "cash_bn": 3.6,
+  "fcf_ttm_bn": 1.1,
+  "source": "Arm Q2 FY2027 results via StockTitan and ValueAdd (cash includes short-term investments)"
+ },
+ "guidance": [
+  [
+   "Q3 revenue",
+   "$1.54B ± $50M"
+  ],
+  [
+   "Q3 EPS (adj.)",
+   "$0.56 ± $0.04"
+  ],
+  [
+   "Q3 royalty growth",
+   "low single digits"
+  ]
+ ],
+ "big_holder": "SoftBank Group owns about 86% (May 2026)",
+ "checkpoints": [
+  {
+   "name": "Royalty growth picks up",
+   "status": "red",
+   "value": "+8% y/y; low single digits guided for Q3",
+   "note": "Royalties, the long-term earnings engine, grew at the slowest pace in eight quarters and are guided slower still."
+  },
+  {
+   "name": "Data center wins keep coming",
+   "status": "green",
+   "value": "Data center royalties doubled y/y",
+   "note": "More cloud companies use Arm-based server chips, and Arm expects over 60% share at top cloud firms by end of 2026."
+  },
+  {
+   "name": "Licensing demand stays strong",
+   "status": "green",
+   "value": "Licensing $773M, +50% y/y",
+   "note": "New licence deals usually turn into royalties a few years later."
+  },
+  {
+   "name": "Own chip plan pays off",
+   "status": "amber",
+   "value": "Up to $2B AGI CPU sales over FY27-FY28",
+   "note": "Orders run through 2027 and first deliveries are due early 2027, but first-generation chips carry only about 30-40% gross margin."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Arm",
+   "ticker": "ARM",
+   "rev": "$1.44B",
+   "growth": 27,
+   "gm": 97.1,
+   "focus": "Licensing $773M (+50%); royalties +8%"
+  },
+  {
+   "name": "Intel",
+   "ticker": "INTC",
+   "rev": "$16.5B",
+   "growth": 21,
+   "gm": 44.1,
+   "focus": "x86 rival; data center $7.3B"
+  },
+  {
+   "name": "AMD",
+   "ticker": "AMD",
+   "rev": "$13.4B",
+   "growth": 45,
+   "gm": 56,
+   "focus": "x86 rival; data center $8.5B (+97%)"
+  },
+  {
+   "name": "Qualcomm",
+   "ticker": "QCOM",
+   "rev": "$10.44B",
+   "growth": -7,
+   "gm": 50.7,
+   "focus": "Arm licensee that also designs its own cores"
+  }
+ ],
+ "peers_takeaway": "Arm is far smaller than the chipmakers it competes with, but because it sells designs rather than chips it keeps about 97 cents of each sales dollar after direct costs. Its growth is solid, though AMD is growing faster in data centers.",
+ "peers_note": "Arm: quarter to 30 Sep 2026 (GAAP margin). Intel and AMD: Q3 2026 (adjusted margin). Qualcomm: quarter to 27 Sep 2026 (GAAP margin).",
+ "zh": {
+  "about": {
+   "founders": "Acorn电脑、苹果和VLSI Technology合资成立，12名Acorn工程师参与创建；首任CEO为Robin Saxby",
+   "hq": "英国剑桥",
+   "ceo": "Rene Haas（2022年2月起任CEO）",
+   "employees": "约9,600人（2026年3月）",
+   "what": "Arm设计处理器架构蓝图，几乎所有智能手机都在用，在云服务器、电脑和汽车中的份额也快速增长。芯片公司先付授权费使用其设计，再按每颗售出的芯片支付版税。它现在也开始出售自研的数据中心芯片Arm AGI CPU。",
+   "story": "Arm于1990年在剑桥附近的一间谷仓成立，是Acorn电脑、苹果和VLSI Technology的合资公司，专注低功耗芯片设计。省电的设计让它赢下了手机市场，后来又赢下智能手机。软银在2016年以约320亿美元收购Arm，2022年因监管阻力放弃以400亿美元出售给英伟达。Arm于2023年9月重新在纳斯达克上市。2026年它从单纯授权设计转向同时出售自研芯片，Meta是首要客户。"
+  },
+  "segments": [
+   "授权及其他",
+   "版税"
+  ],
+  "segments_note": "2027财年第二季度（截至2026年9月30日），单位：十亿美元。总营收14.4亿美元，同比增长27%，调整后营业利润6.4亿美元；Arm不按收入类型披露利润。授权收入增长50%，版税增长8%。",
+  "guidance": [
+   "第三季度营收",
+   "第三季度每股收益（调整后）",
+   "第三季度版税增速"
+  ],
+  "big_holder": "软银集团持股约86%（2026年5月）",
+  "checkpoints": [
+   {
+    "name": "版税增速回升",
+    "value": "同比+8%；第三季度指引低个位数",
+    "note": "版税是长期盈利引擎，增速为八个季度以来最慢，指引还会更慢。"
+   },
+   {
+    "name": "数据中心持续赢单",
+    "value": "数据中心版税同比翻倍",
+    "note": "越来越多云公司使用Arm架构服务器芯片，Arm预计2026年底在大型云厂商中份额超过60%。"
+   },
+   {
+    "name": "授权需求保持强劲",
+    "value": "授权收入7.73亿美元，同比+50%",
+    "note": "新授权协议通常在几年后转化为版税收入。"
+   },
+   {
+    "name": "自研芯片计划见效",
+    "value": "2027-2028财年AGI CPU销售最多20亿美元",
+    "note": "订单排到2027年，首批交付定于2027年初，但第一代芯片毛利率只有约30-40%。"
+   }
+  ],
+  "peers": [
+   "授权7.73亿美元（+50%）；版税+8%",
+   "x86对手；数据中心73亿美元",
+   "x86对手；数据中心85亿美元（+97%）",
+   "Arm授权客户，同时自研处理器核心"
+  ],
+  "peers_takeaway": "Arm的规模远小于与之竞争的芯片厂商，但由于出售的是设计而非芯片，每1美元销售额扣除直接成本后仍留下约97美分。它的增长稳健，但AMD在数据中心增长更快。",
+  "peers_note": "Arm：截至2026年9月30日的季度（GAAP毛利率）。英特尔和AMD：2026年第三季度（调整后毛利率）。高通：截至2026年9月27日的季度（GAAP毛利率）。"
+ }
+}

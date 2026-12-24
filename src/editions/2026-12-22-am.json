@@ -1,0 +1,262 @@
+{
+ "id": "2026-12-22-am",
+ "date": "2026-12-22",
+ "session": "AM",
+ "short_headline": "Dipped −4% to $56.35, closed +0.7% at $59.20",
+ "edition": "Tue 22 Dec 2026 · AM",
+ "price": 59.2,
+ "change_pct": 0.7,
+ "close_line": "Close Mon 21 Dec 2026 · open $58.17 · range $56.35–$59.31 · vol 75M",
+ "range_52w": "$34.95 – $142.35",
+ "headline": "Monday's session: Intel fell as much as −4% to $56.35 while chip stocks lagged a tech rebound, then recovered to close up 0.7% at $59.20. That's a new closing high for the rebound.",
+ "tldr": "Buyers stepped in again. Intel dipped to $56.35 but closed at $59.20, just under the $61.5 resistance. It's +14% over one week but still −52% over 3 months. Short term the trend is up; long term it stays bearish below the 50-day ($67.49) and 200-day ($88.65) averages.",
+ "returns": [
+  [
+   "1 week",
+   14
+  ],
+  [
+   "1 month",
+   6
+  ],
+  [
+   "3 months",
+   -52
+  ],
+  [
+   "1 year",
+   61
+  ]
+ ],
+ "short_term": {
+  "view": "Neutral",
+  "text": "Neutral, leaning up. The rebound is holding: two higher closes and a strong intraday recovery. Christmas week is usually thin, so expect a $56–64 range. A close above $61.5 would turn the signal clearly bullish."
+ },
+ "long_term": {
+  "view": "Bearish",
+  "text": "Price sits far below the 200-day average ($88.65), and the 50-day crossed under it (a \"death cross\"). The bull case rests on 18A/14A winning outside foundry customers and foundry losses shrinking. Q4 results on 28 January are the next proof point."
+ },
+ "levels": {
+  "low": 50,
+  "high": 65,
+  "support": [
+   51,
+   56.35
+  ],
+  "resistance": [
+   61.5,
+   64
+  ],
+  "support_text": "Support is $56.35 (Monday's low), then $51.",
+  "resistance_text": "A close above $61.5 confirms the rebound and opens $64."
+ },
+ "candle_note": "Monday was a 'hammer': sellers pushed the price down to $56.35 and buyers pushed it back up to close near the high. A sign of demand, but on lighter volume (75M vs 153M on Friday).",
+ "averages": [
+  [
+   "5-day",
+   56.31
+  ],
+  [
+   "20-day",
+   57.0
+  ],
+  [
+   "50-day",
+   67.49
+  ],
+  [
+   "200-day",
+   88.65
+  ]
+ ],
+ "news": [
+  {
+   "tag": "Sector",
+   "tone": "down",
+   "title": "Chip stocks lag Monday's tech rebound",
+   "text": "Seven of nine major GPU/CPU stocks fell. AMD dropped about 1.9% while Broadcom rose about 1.8%. Intel led the sector lower mid-session before recovering into the close.",
+   "source": "Longbridge"
+  },
+  {
+   "tag": "Foundry",
+   "tone": "up",
+   "title": "Bechtel picked to finish Fab 62 in Arizona",
+   "text": "Bechtel will do the mechanical, electrical and piping work at the Chandler Ocotillo campus, next to the 18A Fab 52. Operations are targeted for late 2028.",
+   "source": "Construction Dive"
+  },
+  {
+   "tag": "Dates",
+   "tone": "neu",
+   "title": "Q4 results set for 28 Jan 2027",
+   "text": "The key test is whether data-center and AI growth can offset weak PCs and foundry losses.",
+   "source": "Yahoo Finance"
+  },
+  {
+   "tag": "Legal",
+   "tone": "neu",
+   "title": "Shareholder class-action lawsuits",
+   "text": "The deadline for investors to apply to lead the case is 12 Jan 2027.",
+   "source": "The Optimist"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "Several sites reported Intel closed down 1–4% on Monday; Yahoo's official data shows $59.20 (+0.7%).",
+   "source": "Kalkine"
+  },
+  {
+   "text": "Kalkine says a US chip export bill weighed on the stock; details could not be confirmed.",
+   "source": "Kalkine"
+  },
+  {
+   "text": "Intel's CEO reportedly said one customer has committed to Crescent Island AI accelerator orders. Undated, single source.",
+   "source": "Finviz"
+  }
+ ],
+ "targets": [
+  [
+   "Street high",
+   150
+  ],
+  [
+   "Consensus",
+   89
+  ],
+  [
+   "BofA",
+   60
+  ],
+  [
+   "Cantor",
+   60
+  ],
+  [
+   "Wells Fargo",
+   50
+  ]
+ ],
+ "ratings": {
+  "Strong Buy": 1,
+  "Buy": 13,
+  "Hold": 28,
+  "Sell": 1
+ },
+ "analyst_note": "Wells Fargo trimmed its target to $50; Cantor and BofA are at $60. Mostly \"wait and see\"; the consensus of about $89 still lags the recent cuts.",
+ "fundamentals_period": "Q3 2026, reported 30 Oct",
+ "fundamentals": [
+  [
+   "Q3 revenue",
+   "$16.5B",
+   "Bullish"
+  ],
+  [
+   "Adjusted EPS (guide $0.38)",
+   "$0.52",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "44.1%",
+   "Neutral"
+  ],
+  [
+   "Q4 revenue guide",
+   "$15–16B",
+   "Neutral"
+  ],
+  [
+   "Foundry operating loss",
+   "−$1.9B",
+   "Bearish"
+  ],
+  [
+   "Outside foundry revenue",
+   "$411M",
+   "Bearish"
+  ],
+  [
+   "18A share of PC chip revenue",
+   "~33%",
+   "Bullish"
+  ]
+ ],
+ "fundamentals_note": "The Q4 guide includes about $300M lost to an incident at Fab 28 in Israel.",
+ "catalysts": [
+  [
+   "Tonight, 10:30 PM",
+   "US session: can it close above $61.5?"
+  ],
+  [
+   "24–25 Dec",
+   "Short Christmas trading week (thin volume)"
+  ],
+  [
+   "12 Jan 2027",
+   "Lawsuit lead-plaintiff deadline"
+  ],
+  [
+   "28 Jan 2027",
+   "Q4 results: data center/AI revenue and foundry loss"
+  ]
+ ],
+ "sources": "Yahoo Finance, Longbridge, Kalkine, JKN, Construction Dive, BBNS",
+ "zh": {
+  "close_line": "12月21日（周一）收盘 · 开盘 $58.17 · 区间 $56.35–$59.31 · 成交 7500万股",
+  "short_term_text": "中性偏多。反弹仍在延续：连续两天收高，盘中强势回升。圣诞周成交通常清淡，预计在 $56–64 区间。收盘突破 $61.5 将确认看涨信号。",
+  "long_term_text": "股价远低于200日均线（$88.65），50日均线已跌破200日均线（“死亡交叉”）。看涨逻辑取决于18A/14A赢得外部代工客户、代工亏损收窄。1月28日的第四季财报是下一个验证点。",
+  "support_text": "支撑在 $56.35（周一低点），其次是 $51。",
+  "resistance_text": "收盘突破 $61.5 确认反弹，并打开通往 $64 的空间。",
+  "candle_note": "周一是一根“锤子线”：卖方把股价压到 $56.35，买方又把它推回到接近最高位收盘。这是需求的信号，但成交量较小（7500万股，周五为1.53亿股）。",
+  "short_headline": "盘中跌4%至 $56.35，收涨0.7%至 $59.20",
+  "headline": "周一行情：芯片股落后于科技股反弹，英特尔盘中一度跌4%至 $56.35，随后回升，收涨0.7%报 $59.20，创下这轮反弹的收盘新高。",
+  "tldr": "买方再次进场。英特尔跌至 $56.35 后收于 $59.20，略低于 $61.5 阻力。一周涨14%，但3个月仍跌52%。短期趋势向上；长期在50日（$67.49）和200日（$88.65）均线下方仍偏空。",
+  "news": [
+   {
+    "tag": "板块",
+    "title": "周一芯片股落后于科技股反弹",
+    "text": "九只主要GPU/CPU股中有七只下跌。AMD跌约1.9%，博通涨约1.8%。英特尔盘中领跌板块，收盘前回升。"
+   },
+   {
+    "tag": "代工",
+    "title": "柏克德获选完成亚利桑那州 Fab 62",
+    "text": "柏克德将负责钱德勒 Ocotillo 厂区的机电和管道工程，紧邻生产18A的 Fab 52。目标在2028年底投产。"
+   },
+   {
+    "tag": "日期",
+    "title": "第四季财报定于2027年1月28日",
+    "text": "关键考验是数据中心和AI增长能否抵消PC疲弱和代工亏损。"
+   },
+   {
+    "tag": "法律",
+    "title": "股东集体诉讼",
+    "text": "投资者申请担任首席原告的截止日期是2027年1月12日。"
+   }
+  ],
+  "unconfirmed": [
+   "多家网站报道英特尔周一收跌1–4%；雅虎官方数据为 $59.20（+0.7%）。",
+   "Kalkine 称美国芯片出口法案拖累了股价，但细节无法证实。",
+   "据报英特尔CEO表示，有一位客户已承诺订购 Crescent Island AI 加速器。无日期，单一来源。"
+  ],
+  "analyst_note": "富国把目标价下调至 $50；坎托和美银为 $60。多数分析师“观望”，共识价约 $89，仍落后于近期下调。",
+  "catalysts": [
+   [
+    "今晚10:30",
+    "美股交易：能否收在 $61.5 之上？"
+   ],
+   [
+    "12月24–25日",
+    "圣诞短周（成交清淡）"
+   ],
+   [
+    "2027年1月12日",
+    "集体诉讼首席原告申请截止"
+   ],
+   [
+    "2027年1月28日",
+    "第四季财报：数据中心/AI营收与代工亏损"
+   ]
+  ],
+  "fundamentals_period": "2026年第三季，10月30日公布",
+  "fundamentals_note": "第四季指引已计入以色列 Fab 28 工厂事故造成的约3亿美元损失。"
+ }
+}

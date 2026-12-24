@@ -1,0 +1,322 @@
+{
+ "ticker": "TSLA",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 392.16,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 7.1,
+ "ytd_pct": -12.8,
+ "range_52w": [
+  297.38,
+  491.97
+ ],
+ "market_cap": "$1.55T",
+ "next_earnings": "27 Jan 2027 (expected)",
+ "headline": "Tesla held near $392 this week after a 12.6% jump last week on EU approval of its Full Self-Driving software and a new $8B chip fab plan in Texas. Strong European sales are offset by a cut to Q4 delivery estimates.",
+ "tldr": "Tesla closed at $392.16 on 22 Dec, flat on the day and up about 7% from its 15 Dec close of $366.18. EU countries approved FSD on 15 Dec, and November registrations in Europe rose about 71%, but Piper Sandler lowered its Q4 delivery estimate on China weakness. Watch Q4 deliveries in early January. Key levels: $382.7 support (Tuesday's low) and $400 resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The stock has rebounded from the post-SpaceX-talks drop but is stalling just under $400 on light volume. Q4 deliveries in early January are the next big test; a weak number could send it back toward $350-$365."
+ },
+ "long_term": {
+  "view": "Neutral",
+  "text": "The bull case is robotaxi, FSD and Optimus, with Cybercab rides already paid in Austin. But profits are falling (Q3 operating income -56%), spending is rising, and the stock sits at about 430x trailing earnings, so a lot of future success is already priced in."
+ },
+ "levels": {
+  "support": 382.7,
+  "resistance": 400,
+  "text": "Tuesday's $382.7 low is first support with the $363-$366 mid-December closes below; a close above $400 would open the way back toward the $425 merger-hopes peak."
+ },
+ "news": [
+  {
+   "tag": "Policy",
+   "tone": "up",
+   "title": "EU approves Tesla's FSD",
+   "text": "On 15 Dec EU countries voted to approve Tesla's supervised Full Self-Driving software. Rollout starts by over-the-air update once the European Commission publishes the approval.",
+   "detail": "Why it matters: Europe is a big new market for paid FSD, and Morningstar kept a $475 fair value, saying this fits its forecast.",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tesla-chair-tsla-stake-hits-49-million-with-zero-shares-sold-morningstar-sees-30-upside-after-eu-fsd-win/cNdGPqURaRx"
+  },
+  {
+   "tag": "Product",
+   "tone": "am",
+   "title": "$8B chip fab expansion in Texas",
+   "text": "Texas announced a $40M grant on 18 Dec for a 2-million-sq-ft Gigafactory Texas expansion to design and test chips; Tesla will put in $8B. The stock rose 4.6% that day to $393.33.",
+   "detail": "Why it matters: owning chip supply could help AI and robotaxi plans, but Musk targets volume chips only around Q3 2028, so costs come long before revenue.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/"
+  },
+  {
+   "tag": "Market",
+   "tone": "am",
+   "title": "Europe strong, Q4 estimate trimmed",
+   "text": "November registrations in Europe rose 70.7% to 38,923. Piper Sandler cut its Q4 delivery estimate to 482,500 from 489,000, citing China weakness. The stock closed flat at $392.16 on 22 Dec.",
+   "detail": "Why it matters: Q4 deliveries are the next hard number; Europe helps, China is the soft spot.",
+   "source": "Gotrade",
+   "url": "https://heygotrade.com/en/news/tesla-tsla-stock-news-december-23-2026"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "up",
+   "title": "Targets edge higher",
+   "text": "Seaport Research raised its target to $483 from $475 (Buy) on 18 Dec, and Piper Sandler raised to $490 from $475 (Overweight).",
+   "detail": "Why it matters: bulls are getting louder, but most analysts still rate it Hold and the average target ($407) is close to today's price.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/21/tesla-is-a-granny-shot-says-tom-lee-tsla-is-up-14-in-a-week-as-elon-musk-says-used-tesla-prices-are-rising-fast/"
+  },
+  {
+   "tag": "Deal",
+   "tone": "down",
+   "title": "SpaceX merger talks ended (7 Dec)",
+   "text": "Tesla and SpaceX ended merger talks after special committees could not agree on value. Tesla fell more than 10% that day.",
+   "detail": "Why it matters: it removed a big speculative premium; the rebound since then has been driven by Tesla's own news.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/tesla-stock-falls-spacex-merger-talks-end/"
+  }
+ ],
+ "unconfirmed": [],
+ "analysts": {
+  "consensus_target": 406.91,
+  "high": 600.0,
+  "low": 128.11,
+  "ratings": {
+   "Strong Buy": 15,
+   "Buy": 6,
+   "Hold": 23,
+   "Sell": 2,
+   "Strong Sell": 1
+  },
+  "note": "Split view (47 analysts, S&P Global via StockAnalysis, 16 Dec). Goldman ($360) and HSBC ($359) kept Hold on 16 Dec and Morgan Stanley reiterated $440; Seaport (to $483) and Piper Sandler (to $490) raised targets."
+ },
+ "fundamentals_period": "Q3 2026 (reported 21 Oct 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$28.05B (flat y/y)",
+   "Neutral"
+  ],
+  [
+   "Gross margin",
+   "19.6% (18.0% a year ago)",
+   "Bullish"
+  ],
+  [
+   "Operating margin",
+   "2.6% (op. income -56%)",
+   "Bearish"
+  ],
+  [
+   "EPS",
+   "$0.48 non-GAAP (-4% y/y); GAAP $0.22",
+   "Bearish"
+  ],
+  [
+   "Deliveries",
+   "486,532 (-2.1% y/y)",
+   "Neutral"
+  ],
+  [
+   "Free cash flow",
+   "$1.53B (vs $3.99B a year ago)",
+   "Bearish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Cybercab robotaxi rides",
+    "kind": "Robotaxi service",
+    "what": "Paid Cybercab rides in Austin; the Robotaxi fleet logged nearly 2 million unsupervised miles by end of Q3.",
+    "date": "Paid rides since 3 Sep 2026 (Austin)",
+    "src": "Drive Tesla Canada",
+    "url": "https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/"
+   },
+   {
+    "name": "Megapack (Megafactory Texas)",
+    "kind": "Grid battery storage",
+    "what": "New Texas plant started production with 50 GWh planned capacity; 13.7 GWh deployed in Q3.",
+    "date": "Production started (Q3 2026)",
+    "src": "Drive Tesla Canada",
+    "url": "https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/"
+   },
+   {
+    "name": "Tesla Semi",
+    "kind": "Electric truck",
+    "what": "Tesla says volume production has begun in Nevada, though other reports say high-volume output slips to 2027.",
+    "date": "Production started (Q3 2026)",
+    "src": "Drive Tesla Canada",
+    "url": "https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/"
+   }
+  ],
+  "coming": [
+   {
+    "name": "FSD (Supervised) in Europe",
+    "kind": "Driver-assist software",
+    "status": "Confirmed",
+    "what": "Over-the-air rollout after the European Commission publishes the approval.",
+    "date": "After EC publication (date not set)",
+    "src": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/tesla-chair-tsla-stake-hits-49-million-with-zero-shares-sold-morningstar-sees-30-upside-after-eu-fsd-win/cNdGPqURaRx"
+   },
+   {
+    "name": "Unsupervised FSD",
+    "kind": "Self-driving software",
+    "status": "Expected",
+    "what": "Driverless FSD, first only inside Robotaxi zones.",
+    "date": "Q2 2027 (pushed back)",
+    "src": "Electrek",
+    "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+   },
+   {
+    "name": "Next Gen Roadster",
+    "kind": "Sports car",
+    "status": "Announced",
+    "what": "New Roadster unveiled in October; no delivery date given.",
+    "date": "Unveiled 15 Oct 2026",
+    "src": "Drive Tesla Canada",
+    "url": "https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/"
+   },
+   {
+    "name": "Tesla AI chip (Texas fab)",
+    "kind": "In-house AI chip",
+    "status": "Announced",
+    "what": "Chip design and prototype fab in an $8B Gigafactory Texas expansion.",
+    "date": "Volume target about Q3 2028",
+    "src": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "2 or 4 Jan 2027 (expected)",
+   "Q4 2026 deliveries report"
+  ],
+  [
+   "Early 2027",
+   "Hoped-for UK FSD approval (per Musk)"
+  ],
+  [
+   "27 Jan 2027 (expected)",
+   "Q4 2026 results"
+  ],
+  [
+   "Q2 2027",
+   "Unsupervised FSD target"
+  ]
+ ],
+ "sources": "Gotrade, Stocktwits, 24/7 Wall St., Crypto Briefing, StockAnalysis, Electrek, Drive Tesla Canada, Leverage Shares, FX Leaders",
+ "zh": {
+  "headline": "上周特斯拉因欧盟批准其完全自动驾驶（FSD）软件以及在得州新建80亿美元芯片厂计划而大涨12.6%，本周守在392美元附近。欧洲销量强劲，但第四季度交付预期被下调。",
+  "tldr": "特斯拉12月22日收于392.16美元，当天持平，较12月15日366.18美元的收盘价上涨约7%。欧盟国家12月15日批准FSD，11月欧洲注册量增长约71%，但Piper Sandler因中国市场疲弱下调了第四季度交付预期。关注1月初公布的第四季度交付量。关键价位：支撑382.7美元（周二低点），阻力400美元。",
+  "short_term_text": "股价已从SpaceX合并谈判破裂后的下跌中反弹，但在400美元下方、成交清淡中停滞。1月初的第四季度交付量是下一个大考验；数字疲弱可能令股价回落至350至365美元。",
+  "long_term_text": "看多理由是Robotaxi、FSD和Optimus机器人，Cybercab已在奥斯汀提供付费乘车。但利润在下滑（第三季度营业利润下降56%），支出在增加，股价约为过去12个月盈利的430倍，大量未来成功已反映在股价中。",
+  "levels_text": "周二低点382.7美元是第一支撑，下方是12月中旬363至366美元的收盘价；收盘站上400美元，才有望回到合并预期时的425美元高点。",
+  "news": [
+   {
+    "tag": "政策",
+    "title": "欧盟批准特斯拉FSD",
+    "text": "12月15日欧盟国家投票批准特斯拉的监督版完全自动驾驶软件。欧盟委员会公布批准后，将通过无线更新推送。",
+    "detail": "重要性：欧洲是付费FSD的重要新市场，晨星维持475美元的合理价值，称此事符合其预期。"
+   },
+   {
+    "tag": "产品",
+    "title": "得州80亿美元芯片厂扩建",
+    "text": "得州12月18日宣布拨款4000万美元，支持超级工厂得州扩建200万平方英尺用于设计和测试芯片；特斯拉将投入80亿美元。当天股价上涨4.6%至393.33美元。",
+    "detail": "重要性：自有芯片供应有助AI和Robotaxi计划，但马斯克目标约在2028年第三季度才量产，成本会远早于收入出现。"
+   },
+   {
+    "tag": "市场",
+    "title": "欧洲强劲，第四季度预期下调",
+    "text": "11月欧洲注册量增长70.7%至38,923辆。Piper Sandler以中国疲弱为由，把第四季度交付预期从489,000辆下调至482,500辆。股价12月22日持平收于392.16美元。",
+    "detail": "重要性：第四季度交付量是下一个硬指标；欧洲有帮助，中国是弱点。"
+   },
+   {
+    "tag": "分析师",
+    "title": "目标价小幅上调",
+    "text": "Seaport Research 12月18日把目标价从475美元上调至483美元（买入），Piper Sandler从475美元上调至490美元（增持）。",
+    "detail": "重要性：看多声音增强，但多数分析师仍给予持有评级，平均目标价（407美元）与现价接近。"
+   },
+   {
+    "tag": "交易",
+    "title": "与SpaceX合并谈判终止（12月7日）",
+    "text": "由于特别委员会无法就估值达成一致，特斯拉与SpaceX终止合并谈判。特斯拉当天下跌超过10%。",
+    "detail": "重要性：这消除了一大投机溢价；此后的反弹靠的是特斯拉自身消息。"
+   }
+  ],
+  "unconfirmed": [],
+  "analyst_note": "看法分歧（StockAnalysis/标普全球，47位分析师，12月16日）。高盛（360美元）和汇丰（359美元）12月16日维持持有，摩根士丹利重申440美元；Seaport（上调至483美元）和Piper Sandler（上调至490美元）提高了目标价。",
+  "fundamentals_period": "2026年第三季度（2026年10月21日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "毛利率",
+   "营业利润率",
+   "每股收益",
+   "交付量",
+   "自由现金流"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "Robotaxi服务",
+     "what": "奥斯汀提供Cybercab付费乘车；截至第三季度末，Robotaxi车队累计近200万英里无人监督里程。",
+     "date": "2026年9月3日起付费乘车（奥斯汀）"
+    },
+    {
+     "kind": "电网储能电池",
+     "what": "得州新工厂已投产，规划产能50 GWh；第三季度部署13.7 GWh。",
+     "date": "已投产（2026年第三季度）"
+    },
+    {
+     "kind": "电动卡车",
+     "what": "特斯拉称内华达已开始量产，但也有报道称大规模生产推迟到2027年。",
+     "date": "已投产（2026年第三季度）"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "辅助驾驶软件",
+     "status": "已确认",
+     "what": "欧盟委员会公布批准后通过无线更新推送。",
+     "date": "待欧盟委员会公布（日期未定）"
+    },
+    {
+     "kind": "自动驾驶软件",
+     "status": "预计推出",
+     "what": "无人监督FSD，初期只在Robotaxi区域内使用。",
+     "date": "2027年第二季度（已推迟）"
+    },
+    {
+     "kind": "跑车",
+     "status": "已宣布",
+     "what": "10月发布的新款Roadster，未公布交付日期。",
+     "date": "2026年10月15日发布"
+    },
+    {
+     "kind": "自研AI芯片",
+     "status": "已宣布",
+     "what": "在80亿美元的得州超级工厂扩建中设立芯片设计和原型工厂。",
+     "date": "目标约2028年第三季度量产"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年1月2日或4日（预计）",
+    "2026年第四季度交付报告"
+   ],
+   [
+    "2027年初",
+    "马斯克期望英国批准FSD"
+   ],
+   [
+    "2027年1月27日（预计）",
+    "2026年第四季度业绩"
+   ],
+   [
+    "2027年第二季度",
+    "无人监督FSD目标"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "ticker": "META",
+ "as_of": "Q3 2026 results (21 Oct 2026)",
+ "about": {
+  "founded": "2004",
+  "founders": "Mark Zuckerberg, Eduardo Saverin, Andrew McCollum, Dustin Moskovitz, Chris Hughes",
+  "hq": "Menlo Park, California, USA",
+  "ceo": "Mark Zuckerberg (co-founder, CEO since 2004)",
+  "employees": "66,775 (30 Sep 2026)",
+  "what": "Meta runs Facebook, Instagram, WhatsApp, Messenger and Threads, used by billions of people, and earns almost all its money from ads shown on them. It also builds AI (the Llama models and the Muse personal AI agent) and smart glasses and VR headsets in its Reality Labs unit.",
+  "story": "Mark Zuckerberg and his college roommates started Facebook at Harvard in 2004. It bought Instagram in 2012 and WhatsApp in 2014, and renamed itself Meta in 2021 to chase the metaverse. After a hard 2022, it cut costs in 2023 and then poured money into AI. In 2026 it launched the Muse AI agent and set aside a $9.89B charge for a settlement with US states over teen mental health."
+ },
+ "segments": [
+  {
+   "name": "Family of Apps",
+   "rev": 64.16,
+   "op": 17.12
+  },
+  {
+   "name": "Reality Labs",
+   "rev": 0.44,
+   "op": -4.13
+  }
+ ],
+ "segments_note": "Q3 2026, $ billions. Apps bring in over 99% of revenue; Family of Apps profit is after the $9.89B legal charge.",
+ "balance": {
+  "cash_bn": 82.45,
+  "debt_bn": 80.92,
+  "fcf_ttm_bn": 28.6,
+  "source": "Meta Q3 2026 release (cash includes marketable securities; long-term debt); trailing free cash flow from StockTitan"
+ },
+ "guidance": [
+  [
+   "Q4 revenue",
+   "$73-76B"
+  ],
+  [
+   "2026 capital spending",
+   "$135-145B"
+  ],
+  [
+   "2026 total expenses",
+   "$175-179B"
+  ],
+  [
+   "2027 Reality Labs loss",
+   "About $15B"
+  ]
+ ],
+ "big_holder": "Mark Zuckerberg holds about 13% of shares but about 61% of the votes",
+ "checkpoints": [
+  {
+   "name": "Ad revenue keeps growing above 20%",
+   "status": "green",
+   "value": "Revenue +26% y/y to $64.6B in Q3; Q4 guided $73-76B",
+   "note": "Ads are still growing fast, helped by higher prices per ad from better AI targeting."
+  },
+  {
+   "name": "AI spending stays within what cash flow can fund",
+   "status": "red",
+   "value": "Q3 capex $34.9B; free cash flow -$2.12B; long-term debt $80.9B",
+   "note": "Free cash flow turned negative for the first time since 2012, and spending is still rising."
+  },
+  {
+   "name": "Reality Labs losses shrink",
+   "status": "amber",
+   "value": "Q3 operating loss $4.13B; about $15B loss expected for 2027",
+   "note": "Losses are still large; the plan to narrow them still has to show up in the numbers."
+  },
+  {
+   "name": "Legal and regulatory costs stay contained",
+   "status": "amber",
+   "value": "$9.89B charge in Q3; deal allows payments of up to about $18.59B",
+   "note": "The youth-safety settlement is large, and new probes into WhatsApp's AI rules add risk."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Meta",
+   "ticker": "META",
+   "rev": "$64.6B",
+   "growth": 26,
+   "gm": 79.3,
+   "focus": "Family of Apps $64.2B; profit $17.1B"
+  },
+  {
+   "name": "Alphabet",
+   "ticker": "GOOGL",
+   "rev": "$127.6B",
+   "growth": 25,
+   "gm": 59.7,
+   "focus": "Google ads $82.0B (+10.6%)"
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "rev": "$201.9B",
+   "growth": 12,
+   "gm": 53.2,
+   "focus": "Ads $19.6B (+11%)"
+  },
+  {
+   "name": "Snap",
+   "ticker": "SNAP",
+   "rev": "$1.72B",
+   "growth": 14,
+   "gm": null,
+   "focus": "495M daily users (+4%)"
+  }
+ ],
+ "peers_takeaway": "Meta's ad sales are growing more than twice as fast as Google's and Amazon's ad businesses, and it keeps the highest gross margin of the group.",
+ "peers_note": "All quarters ended 30 Sep 2026. Gross margins for Meta and Amazon are worked out from revenue and cost of revenue; Snap's was not found.",
+ "zh": {
+  "about": {
+   "founders": "马克·扎克伯格、爱德华多·萨维林、安德鲁·麦科勒姆、达斯汀·莫斯科维茨、克里斯·休斯",
+   "hq": "美国加州门洛帕克",
+   "ceo": "马克·扎克伯格（联合创始人，2004年起任CEO）",
+   "employees": "66,775人（2026年9月30日）",
+   "what": "Meta 运营 Facebook、Instagram、WhatsApp、Messenger 和 Threads，用户达数十亿，几乎所有收入都来自这些平台上的广告。它还开发 AI（Llama 模型和 Muse 个人 AI 助手），并在 Reality Labs 部门制造智能眼镜和 VR 头显。",
+   "story": "扎克伯格和大学室友于2004年在哈佛创立 Facebook。公司在2012年收购 Instagram，2014年收购 WhatsApp，并于2021年更名为 Meta 以押注元宇宙。经历艰难的2022年后，2023年大幅削减成本，随后大举投入 AI。2026年推出 Muse AI 助手，并为与美国各州就青少年心理健康达成的和解计提了98.9亿美元费用。"
+  },
+  "segments": [
+   "应用家族",
+   "Reality Labs"
+  ],
+  "segments_note": "2026年第三季度，单位：十亿美元。应用贡献超过99%的收入；应用家族利润已扣除98.9亿美元的法律费用。",
+  "guidance": [
+   "第四季度收入",
+   "2026年资本开支",
+   "2026年总支出",
+   "2027年 Reality Labs 亏损"
+  ],
+  "big_holder": "扎克伯格持有约13%的股份，但掌握约61%的投票权",
+  "checkpoints": [
+   {
+    "name": "广告收入保持20%以上增长",
+    "value": "第三季度收入同比增长26%至646亿美元；第四季度指引730-760亿美元",
+    "note": "广告仍在快速增长，AI 精准投放带动每条广告价格上升。"
+   },
+   {
+    "name": "AI 支出保持在现金流可承受范围内",
+    "value": "第三季度资本开支349亿美元；自由现金流 -21.2亿美元；长期债务809亿美元",
+    "note": "自由现金流自2012年以来首次转负，而支出还在增加。"
+   },
+   {
+    "name": "Reality Labs 亏损收窄",
+    "value": "第三季度营业亏损41.3亿美元；预计2027年亏损约150亿美元",
+    "note": "亏损仍然很大，收窄计划还需要在数字上体现。"
+   },
+   {
+    "name": "法律和监管成本受控",
+    "value": "第三季度计提98.9亿美元；和解协议最多可支付约185.9亿美元",
+    "note": "青少年安全和解金额巨大，针对 WhatsApp AI 规则的新调查又增加了风险。"
+   }
+  ],
+  "peers": [
+   "应用家族 642亿美元；利润171亿美元",
+   "谷歌广告 820亿美元（+10.6%）",
+   "广告 196亿美元（+11%）",
+   "日活用户4.95亿（+4%）"
+  ],
+  "peers_takeaway": "Meta 的广告销售增速是谷歌和亚马逊广告业务的两倍多，并且毛利率在同组中最高。",
+  "peers_note": "均为截至2026年9月30日的季度。Meta 和亚马逊的毛利率由收入和收入成本计算；未找到 Snap 的毛利率。"
+ }
+}

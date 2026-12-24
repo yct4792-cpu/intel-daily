@@ -1,0 +1,321 @@
+{
+ "ticker": "NVDA",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 134.93,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 13.2,
+ "ytd_pct": -27.7,
+ "range_52w": [
+  118.25,
+  243.37
+ ],
+ "market_cap": "$3.25T",
+ "next_earnings": "24 Feb 2027 (expected)",
+ "headline": "Congress sent a tough China chip export bill to President Trump (House vote 331-0 on 21 Dec). Nvidia fell 4.6% to $134.93 on 22 Dec, and S&P cut its credit rating to AA- on governance worries.",
+ "tldr": "Nvidia closed at $134.93 on 22 Dec, still up about 13% from the 15 Dec low close of $119.18 after a sharp rally on 17 Dec. The new bill would ban Blackwell sales to China for at least 18 months, but Nvidia's guidance already assumes no China data center revenue. Watch whether Trump signs, vetoes or lets the bill lapse. Key levels: $133.9 support (Tuesday's low) and $141.4 resistance (Monday's close).",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The bill decision, thin holiday trading and the governance probes keep the stock jumpy. Holding above $133.9 keeps last week's rebound intact; a break could revisit the $118-$123 lows."
+ },
+ "long_term": {
+  "view": "Neutral",
+  "text": "The business is still growing fast (revenue +103% a year ago) and the stock trades near 7x next year's expected earnings. But the SEC accounting check, board probe, export curbs and financing strain at smaller cloud customers keep a lid on trust until they clear."
+ },
+ "levels": {
+  "support": 133.9,
+  "resistance": 141.4,
+  "text": "Tuesday's low of $133.9 is first support, with the $118-$119 December lows below; a close back above $141.4 would reopen the path toward $150."
+ },
+ "news": [
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Congress sends China chip curbs to Trump",
+   "text": "The House passed the export package 331-0 on 21 Dec, a day after the Senate. It bars Blackwell-class sales to China for at least 18 months and adds anti-diversion checks.",
+   "detail": "Why it matters: direct revenue hit looks small because guidance already excludes China data center sales, but tracking and audit rules could add costs and slow sales to other countries.",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/congress-clears-sweeping-ai-chip-curbs-for-china-after-nvidia-scandal/cNdQ8C0RaEZ"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "Stock falls 4.6%; S&P cuts credit rating",
+   "text": "Nvidia closed at $134.93 on 22 Dec. S&P Global cut its rating from AA to AA- with a negative outlook, citing governance and internal controls.",
+   "detail": "Why it matters: a credit downgrade on governance grounds is rare for a cash-rich company and shows the probes are now a real risk, not just headlines.",
+   "source": "Yahoo Finance",
+   "url": "https://sg.finance.yahoo.com/news/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+  },
+  {
+   "tag": "Policy",
+   "tone": "up",
+   "title": "Best day since Huang's return: +11.8%",
+   "text": "On 17 Dec Commerce Secretary Lutnick told senators Huang should not be indicted, and Treasury's Bessent said H200-level sales to China can continue. The stock closed at $137.77.",
+   "detail": "Why it matters: it showed how much of the slump is about legal and political fear; clear news can lift the stock fast.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/nvidia-best-day-since-huang-return/"
+  },
+  {
+   "tag": "Market",
+   "tone": "down",
+   "title": "Lowest close since May 2025",
+   "text": "On 15 Dec Nvidia fell 3.6% to $119.18 after Reuters reported it paused some China chip shipments, 50% below its October record.",
+   "detail": "Why it matters: this is the floor buyers defended last week; it is the key downside marker.",
+   "source": "Wealth Professional",
+   "url": "https://www.wealthprofessional.ca/investments/equity-markets/nvidia-sinks-to-its-lowest-close-since-may-2025-and-pulls-the-dow-into-the-red-for-2026/394265"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "down",
+   "title": "BofA and Evercore cut targets",
+   "text": "BofA cut its target to $180 from $280 (still Buy) and Evercore ISI to $151 from $184, citing funding strain at smaller cloud customers and closer scrutiny of management.",
+   "detail": "Why it matters: most analysts still say Buy, but they are trimming earnings estimates, which is what has shrunk the share price.",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-price-targets-cut-by-evercore-bof-a-amid-neocloud-funding-concerns-rising-scrutiny/cN5vv6nR96I"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "Bloomberg reported that Anthropic is in talks to borrow about $17 billion to buy Nvidia chips.",
+   "source": "FinanceFeeds (citing Bloomberg)",
+   "url": "https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/"
+  },
+  {
+   "text": "Bloomberg reported Nvidia is proposing revenue-sharing deals with cloud providers outside the US, keeping ownership of the servers.",
+   "source": "StockAnalysis (citing Bloomberg)",
+   "url": "https://stockanalysis.com/news/nvidia-best-day-since-huang-return/"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 231.21,
+  "high": 350.0,
+  "low": 135.0,
+  "ratings": {
+   "Strong Buy": 40,
+   "Buy": 11,
+   "Hold": 12,
+   "Sell": 0,
+   "Strong Sell": 2
+  },
+  "note": "Targets keep falling but ratings hold: Wells Fargo cut to $200 from $250 (17 Dec), BofA to $180 from $280 and Melius to $210 from $220 (15 Dec); UBS ($170) and Barclays ($210) kept Buy on 21 Dec. Data from S&P Global via StockAnalysis, 65 analysts."
+ },
+ "fundamentals_period": "Q3 FY2027 (reported 17 Nov 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$115.8B (+103% y/y)",
+   "Bullish"
+  ],
+  [
+   "Data center revenue",
+   "$107.6B (+110% y/y)",
+   "Bullish"
+  ],
+  [
+   "Gross margin (GAAP)",
+   "74.8%",
+   "Bullish"
+  ],
+  [
+   "EPS (GAAP, diluted)",
+   "$2.70",
+   "Bullish"
+  ],
+  [
+   "Q4 guidance",
+   "$130B ±3%, margin 71-72%, no China data center",
+   "Neutral"
+  ],
+  [
+   "Trailing P/E",
+   "12.8x (15 Dec)",
+   "Bullish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Vera Rubin NVL72",
+    "kind": "Data center AI rack",
+    "what": "Rack of 72 Rubin GPUs with Vera CPUs; Nvidia calls it its fastest ramp ever, running at Google Cloud and Microsoft Azure.",
+    "date": "Shipping since Q3 FY2027 (Aug-Oct 2026)",
+    "src": "Nvidia IR",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+   },
+   {
+    "name": "RTX Spark laptops",
+    "kind": "AI PC laptops",
+    "what": "Laptops built on Nvidia's RTX Spark chips, sold by several PC makers.",
+    "date": "Shipping (Q3 FY2027)",
+    "src": "Nvidia IR",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+   },
+   {
+    "name": "DGX Spark 64GB",
+    "kind": "Desktop AI computer",
+    "what": "New lower-memory model of the small desktop AI supercomputer for running models locally.",
+    "date": "Launched Q3 FY2027",
+    "src": "Nvidia IR",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Rubin Ultra + Kyber NVL144",
+    "kind": "Data center AI GPU and rack",
+    "status": "Announced",
+    "what": "Four-chiplet GPU with 1 TB of HBM4E in a 144-GPU rack; Nvidia claims at least 4x the NVL72 rack.",
+    "date": "2027",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-updates-data-center-roadmap-with-rosa-cpu-and-stacked-feynman-gpus-optical-nvlink-groq-lpus-with-nvfp4-and-nvlink-also-on-deck"
+   },
+   {
+    "name": "Groq LP35 LPU",
+    "kind": "AI inference chip",
+    "status": "Announced",
+    "what": "Next Groq-design inference chip with NVFP4 support.",
+    "date": "2027",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-updates-data-center-roadmap-with-rosa-cpu-and-stacked-feynman-gpus-optical-nvlink-groq-lpus-with-nvfp4-and-nvlink-also-on-deck"
+   },
+   {
+    "name": "Feynman GPU + Rosa CPU",
+    "kind": "Next-generation data center platform",
+    "status": "Announced",
+    "what": "Stacked-die GPU with custom HBM, a new CPU, and optical NVLink switches.",
+    "date": "2028",
+    "src": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-updates-data-center-roadmap-with-rosa-cpu-and-stacked-feynman-gpus-optical-nvlink-groq-lpus-with-nvfp4-and-nvlink-also-on-deck"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "23 Dec 2026",
+   "US PCE inflation and Q3 GDP"
+  ],
+  [
+   "By early Jan 2027",
+   "Trump signs, vetoes or lets the chip export bill lapse"
+  ],
+  [
+   "5-9 Jan 2027",
+   "CES in Las Vegas"
+  ],
+  [
+   "24 Feb 2027 (expected)",
+   "Q4 FY2027 results"
+  ]
+ ],
+ "sources": "Stocktwits, Yahoo Finance, StockAnalysis, FinanceFeeds, Wealth Professional, IBTimes, SCMP, Nvidia IR, Tom's Hardware",
+ "zh": {
+  "headline": "国会把严厉的对华芯片出口法案送到特朗普桌上（众议院12月21日以331比0通过）。英伟达12月22日下跌4.6%至134.93美元，标普也因公司治理担忧把其信用评级下调至AA-。",
+  "tldr": "英伟达12月22日收于134.93美元，较12月15日119.18美元的收盘低点仍高约13%，主要得益于12月17日的大涨。新法案将禁止至少18个月向中国出售Blackwell芯片，但英伟达的业绩指引本来就没有计入中国数据中心收入。关注特朗普是签署、否决还是让法案自动失效。关键价位：支撑133.9美元（周二低点），阻力141.4美元（周一收盘）。",
+  "short_term_text": "法案结果、假期清淡交易和治理调查会让股价继续波动。守住133.9美元，上周的反弹就还在；跌破则可能回探118至123美元的低点。",
+  "long_term_text": "业务仍在高速增长（营收同比增长103%），股价只相当于明年预期盈利的约7倍。但美国证监会对会计的审查、董事会调查、出口管制以及小型云客户的融资压力，在问题解决前会压制市场信心。",
+  "levels_text": "周二低点133.9美元是第一支撑，下方是12月118至119美元的低点；收盘重新站上141.4美元，才会打开上探150美元的空间。",
+  "news": [
+   {
+    "tag": "政策",
+    "title": "国会把对华芯片管制送交特朗普",
+    "text": "众议院12月21日以331比0通过出口管制法案包，参议院前一天已通过。法案禁止至少18个月向中国出售Blackwell级芯片，并增加防转运检查。",
+    "detail": "重要性：直接收入影响看来不大，因为指引已不含中国数据中心销售；但追踪和审计规定可能增加成本，并拖慢对其他国家的销售。"
+   },
+   {
+    "tag": "市场",
+    "title": "股价跌4.6%，标普下调信用评级",
+    "text": "英伟达12月22日收于134.93美元。标普全球以公司治理和内控为由，把评级从AA下调至AA-，展望负面。",
+    "detail": "重要性：现金充裕的公司因治理问题被降级很少见，说明调查已成为真实风险，而不只是新闻标题。"
+   },
+   {
+    "tag": "政策",
+    "title": "黄仁勋回归以来最佳单日表现：+11.8%",
+    "text": "12月17日商务部长卢特尼克对参议员表示不应起诉黄仁勋，财长贝森特称H200级别芯片仍可卖给中国。股价收于137.77美元。",
+    "detail": "重要性：这说明股价下跌很大程度来自法律和政治担忧；一旦消息明朗，股价可以迅速反弹。"
+   },
+   {
+    "tag": "市场",
+    "title": "创2025年5月以来最低收盘",
+    "text": "12月15日路透社报道英伟达暂停部分对华芯片发货，股价跌3.6%至119.18美元，较10月纪录高点低50%。",
+    "detail": "重要性：这是上周买盘守住的底部，是关键的下行参考位。"
+   },
+   {
+    "tag": "分析师",
+    "title": "美银和Evercore下调目标价",
+    "text": "美银把目标价从280美元下调至180美元（维持买入），Evercore ISI从184美元下调至151美元，理由是小型云客户融资吃紧以及对管理层的审查加强。",
+    "detail": "重要性：多数分析师仍建议买入，但都在下调盈利预测，这正是股价缩水的原因。"
+   }
+  ],
+  "unconfirmed": [
+   "彭博报道称Anthropic正洽谈借款约170亿美元用于购买英伟达芯片。",
+   "彭博报道称英伟达正向美国以外的云服务商提出收入分成方案，由英伟达保留服务器所有权。"
+  ],
+  "analyst_note": "目标价持续下调但评级不变：富国银行12月17日从250美元降至200美元，美银12月15日从280美元降至180美元，Melius从220美元降至210美元；瑞银（170美元）和巴克莱（210美元）12月21日维持买入。数据来自StockAnalysis（标普全球），共65位分析师。",
+  "fundamentals_period": "2027财年第三季度（2026年11月17日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "数据中心营收",
+   "毛利率（GAAP）",
+   "每股收益（GAAP，摊薄）",
+   "第四季度指引",
+   "市盈率（过去12个月）"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "数据中心AI机柜",
+     "what": "搭载72颗Rubin GPU和Vera CPU的机柜；英伟达称这是其史上最快的产能爬坡，已在谷歌云和微软Azure运行。",
+     "date": "2027财年第三季度（2026年8至10月）起出货"
+    },
+    {
+     "kind": "AI个人电脑笔记本",
+     "what": "采用英伟达RTX Spark芯片的笔记本电脑，多家电脑厂商在售。",
+     "date": "已出货（2027财年第三季度）"
+    },
+    {
+     "kind": "桌面AI电脑",
+     "what": "小型桌面AI超级电脑的新款低内存型号，可在本地运行模型。",
+     "date": "2027财年第三季度推出"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "数据中心AI GPU及机柜",
+     "status": "已宣布",
+     "what": "四芯粒GPU配1TB HBM4E内存，装入144颗GPU的机柜；英伟达称性能至少是NVL72的4倍。",
+     "date": "2027年"
+    },
+    {
+     "kind": "AI推理芯片",
+     "status": "已宣布",
+     "what": "下一代Groq设计的推理芯片，支持NVFP4格式。",
+     "date": "2027年"
+    },
+    {
+     "kind": "下一代数据中心平台",
+     "status": "已宣布",
+     "what": "堆叠芯片GPU配定制HBM，加上新CPU和光学NVLink交换机。",
+     "date": "2028年"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2026年12月23日",
+    "美国PCE通胀和第三季度GDP数据"
+   ],
+   [
+    "2027年1月初前",
+    "特朗普签署、否决或让芯片出口法案自动失效"
+   ],
+   [
+    "2027年1月5至9日",
+    "拉斯维加斯CES展"
+   ],
+   [
+    "2027年2月24日（预计）",
+    "2027财年第四季度业绩"
+   ]
+  ]
+ }
+}

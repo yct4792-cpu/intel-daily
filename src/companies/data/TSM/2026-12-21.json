@@ -1,0 +1,307 @@
+{
+ "ticker": "TSM",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 347.09,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": null,
+ "ytd_pct": 14.2,
+ "range_52w": [
+  292.2,
+  487.47
+ ],
+ "market_cap": "$1.60T",
+ "next_earnings": "~14 Jan 2027 (estimated)",
+ "headline": "TSMC's US shares fell about 3% on 22 Dec after the House passed a bill to tighten chip export controls, a day after closing at $358. Earlier, TSMC confirmed a $22.6B chip campus in Texas.",
+ "tldr": "TSM closed at $347.09 on 22 Dec, down 3.1%, but still up about 7% from the 14 Dec close of $323.20 and about 14% for the year. It remains near 29% below its October peak as AI chip stocks cooled. November sales rose 63.5% from a year ago, so demand is not the problem; politics and AI spending doubts are. Watch $323 as support and $358 as resistance.",
+ "short_term": {
+  "view": "Neutral",
+  "text": "The export-control bill must pass the Senate and be signed before 3 Jan 2027 or it dies, so headlines may swing the stock. December sales (around 10 Jan) and Q4 results (around 14 Jan) are the next tests."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "TSMC makes most of the world's advanced AI chips, sales are growing over 40% a year and margins are near 66%. Risks are Taiwan geopolitics, US trade policy and heavy spending on new fabs."
+ },
+ "levels": {
+  "support": 323.0,
+  "resistance": 358.0,
+  "text": "Support near the 14 Dec close of about $323; resistance at the 21 Dec close of $358."
+ },
+ "news": [
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Export-control bill hits chip stocks",
+   "text": "On 22 Dec the ADR fell 3.05% to $347.12 from $358.04 and Taiwan shares fell 2.3%, after the House passed S.6088, which would cap chip shipments to China. The bill dies if not signed by 3 Jan 2027.",
+   "detail": "Why it matters: China-based customers were about 9% of TSMC's 2025 revenue, so the direct hit is limited but sentiment suffers.",
+   "source": "VLSI.kr",
+   "url": "https://www.vlsi.kr/en/why-tsmc-stock-falling-adr-export-controls-en/"
+  },
+  {
+   "tag": "Deal",
+   "tone": "neu",
+   "title": "$22.6B chip campus in Texas",
+   "text": "TSMC picked Brazos County, Texas, for its second US advanced-chip hub, using 2nm or better and due online in 2031. Its total US commitment stays at $265B.",
+   "detail": "Why it matters: it supports US customer demand and politics, but adds to already heavy capital spending.",
+   "source": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/16/news-tsmc-accelerates-u-s-buildout-with-22-6-billion-texas-campus-for-2nm-or-beyond-eyes-2031-launch/"
+  },
+  {
+   "tag": "Earnings",
+   "tone": "up",
+   "title": "November sales up 63.5%",
+   "text": "November revenue was NT$561.9B, up 63.5% from a year ago but 4.3% below October's record. January-November sales rose 45.3%.",
+   "detail": "Why it matters: AI chip demand remains very strong even as the stock has pulled back.",
+   "source": "TSMC",
+   "url": "https://pr.tsmc.com/english/news/3361"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "up",
+   "title": "Goldman raises ADR target to $700",
+   "text": "Goldman Sachs kept Buy and raised its TSM target to $700 from $660 (Taiwan shares to NT$3,500). It sees average wafer prices growing about 20% a year to 2029.",
+   "detail": "Why it matters: a big bank calls the recent drop a buying chance; the stock trades near 10.8x its 2028 earnings estimate.",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "TSMC is reportedly considering a 10% price rise for mature-node chips.",
+   "source": "Stocktwits (citing reports)",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq"
+  },
+  {
+   "text": "Apple may be the first customer for TSMC's A14 (1.4nm) process, skipping A16.",
+   "source": "TrendForce (citing Economic Daily News)",
+   "url": "https://trendforce.com/news/2026/11/30/news-tsmcs-latest-roadmap-signals-most-customers-may-stay-on-2nm-until-a14-with-a16-mainly-for-ai-chips"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 592.09,
+  "high": 1000.0,
+  "low": 440.0,
+  "ratings": {
+   "Strong Buy": 14,
+   "Buy": 6,
+   "Hold": 1,
+   "Sell": 0
+  },
+  "note": "Goldman Sachs raised to $700 (16 Dec); Bank of America kept Buy (7 Dec); Susquehanna holds $600. No downgrades seen. Counts from Stock Analysis (21 analysts; targets last updated 19 Nov)."
+ },
+ "fundamentals_period": "Q3 2026 (reported 15 Oct 2026); Nov 2026 sales",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$46.72B (+41.2% y/y)",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "66.4%",
+   "Bullish"
+  ],
+  [
+   "Operating margin",
+   "58.7%",
+   "Bullish"
+  ],
+  [
+   "November sales",
+   "NT$561.9B (+63.5% y/y, -4.3% m/m)",
+   "Bullish"
+  ],
+  [
+   "Q4 2026 guide",
+   "$52.3B-$54.3B; gross margin 65%-67%",
+   "Bullish"
+  ],
+  [
+   "2026 capex",
+   "$60B-$64B",
+   "Neutral"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "N3 (3nm)",
+    "kind": "Chip process",
+    "what": "Main node for today's AI and phone chips; 33% of Q3 wafer revenue.",
+    "date": "In volume production",
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/tsmc-stock/"
+   },
+   {
+    "name": "N2 (2nm)",
+    "kind": "Chip process",
+    "what": "First nanosheet (GAA) node, now ramping; 8% of Q3 wafer revenue and slightly dilutive to margins.",
+    "date": "Ramping in 2026",
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/tsmc-stock/"
+   }
+  ],
+  "coming": [
+   {
+    "name": "A16 (1.6nm)",
+    "kind": "Chip process",
+    "status": "Confirmed",
+    "what": "Adds backside power delivery; about 10% faster or 20% less power, aimed mainly at AI chips.",
+    "date": "Volume production 2027",
+    "src": "TrendForce",
+    "url": "https://trendforce.com/news/2026/11/30/news-tsmcs-latest-roadmap-signals-most-customers-may-stay-on-2nm-until-a14-with-a16-mainly-for-ai-chips"
+   },
+   {
+    "name": "A14 (1.4nm)",
+    "kind": "Chip process",
+    "status": "Announced",
+    "what": "Second-generation nanosheet node, up to 14% faster or 23% less power than N2P.",
+    "date": "Mass production 2H 2028",
+    "src": "TrendForce",
+    "url": "https://trendforce.com/news/2026/11/30/news-tsmcs-latest-roadmap-signals-most-customers-may-stay-on-2nm-until-a14-with-a16-mainly-for-ai-chips"
+   },
+   {
+    "name": "Arizona fab 2 (3nm)",
+    "kind": "US factory",
+    "status": "Expected",
+    "what": "Second Phoenix fab could start 3nm mass production early.",
+    "date": "Possibly Q3 2027",
+    "src": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/12/16/news-tsmc-accelerates-u-s-buildout-with-22-6-billion-texas-campus-for-2nm-or-beyond-eyes-2031-launch/"
+   },
+   {
+    "name": "Texas campus (Brazos County)",
+    "kind": "US factory",
+    "status": "Announced",
+    "what": "$22.6B site for 2nm-or-better chips for AI, HPC and mobile.",
+    "date": "Online 2031",
+    "src": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/12/16/news-tsmc-accelerates-u-s-buildout-with-22-6-billion-texas-campus-for-2nm-or-beyond-eyes-2031-launch/"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "3 Jan 2027",
+   "Deadline for export-control bill S.6088"
+  ],
+  [
+   "7 Jan 2027",
+   "Q2 dividend paid (NT$7.0 per share)"
+  ],
+  [
+   "~10 Jan 2027",
+   "December sales report"
+  ],
+  [
+   "~14 Jan 2027",
+   "Q4 2026 results (estimated)"
+  ]
+ ],
+ "sources": "TSMC, VLSI.kr, TrendForce, Stocktwits, Stock Analysis, FourWeekMBA, Mcgoo Magazine",
+ "zh": {
+  "headline": "美国众议院通过收紧芯片出口管制的法案后，台积电美股12月22日下跌约3%，前一天收于358美元。此前台积电确认在德州建设226亿美元的芯片园区。",
+  "tldr": "TSM 12月22日收于347.09美元，下跌3.1%，但仍较12月14日收盘价323.20美元上涨约7%，年内上涨约14%。随着 AI 芯片股降温，股价仍较10月高点低约29%。11月营收同比增长63.5%，需求不是问题，问题在于政治和对 AI 支出的疑虑。关注323美元支撑和358美元阻力。",
+  "short_term_text": "出口管制法案须在2027年1月3日前经参议院通过并签署，否则作废，相关消息可能引发股价波动。12月营收（约1月10日）和第四季度财报（约1月14日）是接下来的考验。",
+  "long_term_text": "台积电制造全球大部分先进 AI 芯片，营收年增超40%，毛利率接近66%。风险在于台海地缘政治、美国贸易政策以及新厂的巨额投入。",
+  "levels_text": "支撑在12月14日收盘价约323美元附近；阻力在12月21日收盘价358美元。",
+  "news": [
+   {
+    "tag": "政策",
+    "title": "出口管制法案拖累芯片股",
+    "text": "12月22日，ADR 从358.04美元下跌3.05%至347.12美元，台股下跌2.3%。此前众议院通过 S.6088 法案，将限制对华芯片出货。若未在2027年1月3日前签署，法案将作废。",
+    "detail": "重要性：中国总部客户约占台积电2025年营收的9%，直接影响有限，但打击市场情绪。"
+   },
+   {
+    "tag": "合作",
+    "title": "德州226亿美元芯片园区",
+    "text": "台积电选定德州布拉索斯县作为第二个美国先进芯片基地，采用2纳米或更先进制程，预计2031年投产。其在美投资承诺总额维持2650亿美元。",
+    "detail": "重要性：满足美国客户需求并顺应政治要求，但进一步增加已经很高的资本开支。"
+   },
+   {
+    "tag": "财报",
+    "title": "11月营收增长63.5%",
+    "text": "11月营收为5619亿新台币，同比增长63.5%，但比10月的纪录低4.3%。1-11月营收增长45.3%。",
+    "detail": "重要性：尽管股价回调，AI 芯片需求依然非常强劲。"
+   },
+   {
+    "tag": "分析师",
+    "title": "高盛将 ADR 目标价上调至700美元",
+    "text": "高盛维持买入评级，将 TSM 目标价从660美元上调至700美元（台股上调至3500新台币）。预计到2029年晶圆均价年增约20%。",
+    "detail": "重要性：大行认为近期下跌是买入机会；股价约为2028年预估盈利的10.8倍。"
+   }
+  ],
+  "unconfirmed": [
+   "据报道台积电正考虑将成熟制程价格上调10%。",
+   "苹果可能跳过 A16，成为台积电 A14（1.4纳米）制程的首个客户。"
+  ],
+  "analyst_note": "高盛上调至700美元（12月16日）；美国银行维持买入（12月7日）；Susquehanna 维持600美元。未见下调评级。评级数量来自 Stock Analysis（21位分析师；目标价最后更新于11月19日）。",
+  "fundamentals_period": "2026年第三季度（2026年10月15日公布）；2026年11月营收",
+  "fundamentals_labels": [
+   "营收",
+   "毛利率",
+   "营业利润率",
+   "11月营收",
+   "2026年第四季度指引",
+   "2026年资本开支"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "芯片制程",
+     "what": "当前 AI 和手机芯片的主力节点；占第三季度晶圆收入33%。",
+     "date": "量产中"
+    },
+    {
+     "kind": "芯片制程",
+     "what": "首个纳米片（GAA）节点，正在爬坡；占第三季度晶圆收入8%，对毛利率略有稀释。",
+     "date": "2026年爬坡中"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "芯片制程",
+     "status": "已确认",
+     "what": "加入背面供电；性能提升约10%或功耗降低20%，主要面向 AI 芯片。",
+     "date": "2027年量产"
+    },
+    {
+     "kind": "芯片制程",
+     "status": "已宣布",
+     "what": "第二代纳米片节点，比 N2P 性能最高提升14%或功耗降低23%。",
+     "date": "2028年下半年量产"
+    },
+    {
+     "kind": "美国工厂",
+     "status": "预期",
+     "what": "凤凰城第二座晶圆厂可能提前开始3纳米量产。",
+     "date": "可能2027年第三季度"
+    },
+    {
+     "kind": "美国工厂",
+     "status": "已宣布",
+     "what": "226亿美元园区，生产2纳米或更先进的 AI、高性能计算和手机芯片。",
+     "date": "2031年投产"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2027年1月3日",
+    "出口管制法案 S.6088 截止期限"
+   ],
+   [
+    "2027年1月7日",
+    "发放第二季度股息（每股7.0新台币）"
+   ],
+   [
+    "约2027年1月10日",
+    "12月营收报告"
+   ],
+   [
+    "约2027年1月14日",
+    "2026年第四季度财报（预估）"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "ticker": "ASML",
+ "as_of": "Q3 2026 results (Oct 2026)",
+ "about": {
+  "founded": "1984",
+  "founders": "Joint venture of Philips and ASM International (Arthur del Prado's company)",
+  "hq": "Veldhoven, Netherlands",
+  "ceo": "Christophe Fouquet (CEO since April 2024)",
+  "employees": "more than 45,500 full-time equivalent (Oct 2026)",
+  "what": "ASML makes the lithography machines that print chip patterns onto silicon wafers. It is the only company that sells EUV machines, which are needed for the most advanced chips. Its customers are chipmakers such as TSMC, Samsung, Intel, SK hynix and Micron, and it also earns steady money servicing and upgrading machines already installed.",
+  "story": "ASML started in 1984 in a shed next to a Philips office in Eindhoven, as a joint venture of Philips and ASM International. It listed its shares in 1995 and grew past rivals Nikon and Canon in the 2000s. Over about 20 years, and with customer funding from Intel, TSMC and Samsung, it developed EUV lithography, which reached mass production around 2019. It now also sells High-NA EUV machines, and US and Dutch export rules limit what it can sell to China."
+ },
+ "segments": [
+  {
+   "name": "New and used systems",
+   "rev": 8.373,
+   "op": null
+  },
+  {
+   "name": "Installed base (service and upgrades)",
+   "rev": 3.289,
+   "op": null
+  }
+ ],
+ "segments_note": "Q3 2026, EUR billions (ASML reports in euros). Total sales EUR 11.7B, up 55% from a year ago; ASML does not report profit by segment. China was 23% of system sales, up from 14% in Q2.",
+ "balance": {
+  "cash_bn": 12.7,
+  "fcf_ttm_bn": 21.0,
+  "source": "ASML Q3 2026 release and results presentation (EUR; cash includes short-term investments; free cash flow is the sum of Q4 2025 to Q3 2026)"
+ },
+ "guidance": [
+  [
+   "Q4 2026 sales",
+   "EUR 14.2-15.2B"
+  ],
+  [
+   "Q4 2026 gross margin",
+   "about 57%"
+  ],
+  [
+   "Full-year 2026 sales",
+   "EUR 44-45B"
+  ],
+  [
+   "Full-year 2026 gross margin",
+   "about 56%"
+  ]
+ ],
+ "checkpoints": [
+  {
+   "name": "Demand stays ahead of supply",
+   "status": "green",
+   "value": "Sales +55% y/y; 2027-28 supply short of demand",
+   "note": "ASML says planned output for 2027 and 2028 will not fully meet demand and some customers want to order for 2029-2030."
+  },
+  {
+   "name": "Gross margin holds at 56% or more",
+   "status": "green",
+   "value": "57.5% in Q3; about 57% guided for Q4",
+   "note": "Margin beat guidance and the Q4 guide keeps it in the high 50s."
+  },
+  {
+   "name": "China risk stays manageable",
+   "status": "amber",
+   "value": "China 23% of system sales in Q3 (14% in Q2)",
+   "note": "China's share jumped as memory makers stocked up on DUV tools, and a new US bill pushes the Netherlands to tighten export rules."
+  },
+  {
+   "name": "Service business keeps growing",
+   "status": "green",
+   "value": "Installed base sales EUR 3.3B",
+   "note": "Service and upgrade sales beat guidance on demand for productivity upgrades, giving a steadier income stream."
+  }
+ ],
+ "peers": [
+  {
+   "name": "ASML",
+   "ticker": "ASML",
+   "rev": "EUR 11.7B",
+   "growth": 55,
+   "gm": 57.5,
+   "focus": "Only EUV supplier; Q4 guide EUR 14.2-15.2B"
+  },
+  {
+   "name": "Applied Materials",
+   "ticker": "AMAT",
+   "rev": "$10.4B",
+   "growth": 53,
+   "gm": 50.6,
+   "focus": "Chip equipment $8.0B; Q1 guide $11.1B"
+  },
+  {
+   "name": "Lam Research",
+   "ticker": "LRCX",
+   "rev": "$8.22B",
+   "growth": 54,
+   "gm": 52.4,
+   "focus": "Record quarter; next quarter guide $8.6B"
+  },
+  {
+   "name": "KLA",
+   "ticker": "KLAC",
+   "rev": "$4.14B",
+   "growth": 29,
+   "gm": 62.7,
+   "focus": "Inspection and measurement tools; guide $4.7B"
+  }
+ ],
+ "peers_takeaway": "All big chip-tool makers are growing fast on AI chip spending. ASML grew the most and has a higher margin than Applied and Lam, but only KLA earns a higher margin.",
+ "peers_note": "ASML: Q3 2026 (July-September). Applied: quarter to 25 Oct 2026. Lam: quarter to 27 Sep 2026. KLA: quarter to 30 Sep 2026 (margin worked out from its reported figures). Margins are adjusted where the company gives one.",
+ "zh": {
+  "about": {
+   "founders": "飞利浦与ASM国际（Arthur del Prado的公司）合资成立",
+   "hq": "荷兰费尔德霍芬",
+   "ceo": "Christophe Fouquet（2024年4月起任CEO）",
+   "employees": "超过45,500名全职员工（2026年10月）",
+   "what": "ASML制造光刻机，把芯片图案印到硅晶圆上。它是全球唯一出售EUV光刻机的公司，而最先进的芯片离不开EUV。客户包括台积电、三星、英特尔、SK海力士和美光；它还通过维护和升级已安装的设备获得稳定收入。",
+   "story": "ASML于1984年在埃因霍温飞利浦办公楼旁的一间棚屋里起步，是飞利浦与ASM国际的合资公司。1995年上市，2000年代超越尼康和佳能。它花了约20年、并得到英特尔、台积电和三星的资金支持，开发出EUV光刻技术，约在2019年进入量产。如今它也出售High-NA EUV设备，而美国和荷兰的出口规定限制了它对中国的销售。"
+  },
+  "segments": [
+   "新旧光刻系统",
+   "装机服务（维护与升级）"
+  ],
+  "segments_note": "2026年第三季度，单位：十亿欧元（ASML以欧元报告）。总销售额117亿欧元，同比增长55%；ASML不按业务分部披露利润。中国占系统销售的23%，第二季度为14%。",
+  "guidance": [
+   "2026年第四季度销售额",
+   "2026年第四季度毛利率",
+   "2026全年销售额",
+   "2026全年毛利率"
+  ],
+  "checkpoints": [
+   {
+    "name": "需求持续超过供应",
+    "value": "销售额同比+55%；2027-28年供不应求",
+    "note": "ASML表示2027和2028年的计划产能无法完全满足需求，部分客户希望预订2029-2030年的设备。"
+   },
+   {
+    "name": "毛利率保持在56%以上",
+    "value": "第三季度57.5%；第四季度指引约57%",
+    "note": "毛利率高于指引，第四季度指引仍维持在57%左右。"
+   },
+   {
+    "name": "中国风险可控",
+    "value": "第三季度中国占系统销售23%（第二季度14%）",
+    "note": "中国存储芯片厂商大量囤积DUV设备，占比跃升；美国新法案要求荷兰收紧出口管制。"
+   },
+   {
+    "name": "服务业务持续增长",
+    "value": "装机服务销售额33亿欧元",
+    "note": "受生产率升级需求带动，服务与升级销售高于指引，带来更稳定的收入。"
+   }
+  ],
+  "peers": [
+   "唯一EUV供应商；第四季度指引142-152亿欧元",
+   "芯片设备80亿美元；第一季度指引111亿美元",
+   "创纪录季度；下季指引86亿美元",
+   "检测与量测设备；指引47亿美元"
+  ],
+  "peers_takeaway": "各大芯片设备商都受益于AI芯片投资而快速增长。ASML增速最快，毛利率高于应用材料和泛林，只有科磊毛利率更高。",
+  "peers_note": "ASML：2026年第三季度（7-9月）。应用材料：截至2026年10月25日的季度。泛林：截至2026年9月27日的季度。科磊：截至2026年9月30日的季度（毛利率根据其公布数据计算）。有调整后毛利率的使用调整后数据。"
+ }
+}

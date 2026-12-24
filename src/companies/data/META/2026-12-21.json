@@ -1,0 +1,329 @@
+{
+ "ticker": "META",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 732.04,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 11.3,
+ "ytd_pct": null,
+ "range_52w": [
+  520.26,
+  779.82
+ ],
+ "market_cap": "$1.85T",
+ "next_earnings": "Late Jan 2027 (date not announced)",
+ "headline": "Meta rose for a fifth straight day to $732, shrugging off the chip sell-off, helped by its Muse AI agent roll-out and analyst top-pick calls.",
+ "tldr": "Meta closed at $732.04 on 22 Dec, up 1.3% while the Nasdaq fell 1.1%, and up about 11% from $657.72 on 15 Dec. Muse, its personal AI agent, launched in the EU and India, and RBC named Meta a best idea for 2027. Regulators in the UK and India are looking at its block on rival AI assistants in WhatsApp. Watch $706 as support and the $778-780 yearly high as resistance; Q4 results come in late January.",
+ "short_term": {
+  "view": "Bullish",
+  "text": "The trend is up and the stock held firm on a weak day for tech. After an 11% run in a week, a pause near the $736-780 zone would not be a surprise."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "Ad revenue grew 26% last quarter with higher prices per ad, and Muse gives Meta a new way to earn from AI. The big risks are very heavy AI spending ($135-145B in 2026, with negative free cash flow last quarter), more debt, and legal costs from youth-safety cases."
+ },
+ "levels": {
+  "support": 706,
+  "resistance": 780,
+  "text": "Support near $706 (the 18 Dec low), then $658; resistance at the $778-780 September high."
+ },
+ "news": [
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Fifth straight gain while chip stocks fall",
+   "text": "Meta closed up 1.32% at $732.04 on 22 Dec, its fifth gain in a row, while the Nasdaq fell 1.1% on new AI chip export limits.",
+   "detail": "Why it matters: investors see Meta as a buyer of AI chips that profits from AI, not a seller hurt by export rules.",
+   "source": "Kalkine Media",
+   "url": "https://kalkine.com/news/technology/what-drove-meta-platforms-nasdaqmeta-higher-for-a-fifth-straight-day-while-chip-stocks-tumbled"
+  },
+  {
+   "tag": "Product",
+   "tone": "up",
+   "title": "Muse AI agent reaches India and the EU",
+   "text": "Meta launched Muse in the EU on 7 Dec and in India on 16 Dec, on iOS and inside WhatsApp, with about 20 local brand partners. It is free for now; an Android app is coming.",
+   "detail": "Why it matters: Muse already had over 10 million users in the US and Canada, and paid tiers could become a new revenue stream.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/meta-muse-ai-agent-india-launch/"
+  },
+  {
+   "tag": "Legal",
+   "tone": "down",
+   "title": "Regulators probe WhatsApp block on rival AI assistants",
+   "text": "Since 14 Dec Meta has barred general-purpose AI assistants from the WhatsApp Business API in most markets. The UK CMA opened an investigation on 9 Dec, and India's IT ministry said on 18 Dec it will summon Meta.",
+   "detail": "Why it matters: India is Muse's biggest new market, so a forced rollback could slow the AI plan there.",
+   "source": "FinanceFeeds",
+   "url": "https://financefeeds.com/meta-stock-722-tuesday-highest-close-since-october-whatsapp-ai-probe-bull-778-bear-658/"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "up",
+   "title": "RBC names Meta a best idea for 2027",
+   "text": "RBC picked Meta as a best idea for 2027, after Citi named it a top pick on 8 Dec with a $905 target. KeyBanc cut its target to $880 from $905 over rising Muse costs but stayed Overweight.",
+   "detail": "Why it matters: big brokers are backing the stock again after the autumn sell-off.",
+   "source": "Kalkine Media",
+   "url": "https://kalkine.com/news/technology/what-drove-meta-platforms-nasdaqmeta-higher-for-a-fifth-straight-day-while-chip-stocks-tumbled"
+  },
+  {
+   "tag": "Product",
+   "tone": "neu",
+   "title": "Data centre compute targets met early",
+   "text": "Meta said it met its yearly data centre compute targets ahead of schedule; the stock rose 4.2% on 17 Dec.",
+   "detail": "Why it matters: it eases worries that Meta cannot build fast enough to run services like Muse.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/news/market-movers/262353238-market-movers-meta-20261217"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "The Information reported, from an internal memo, that Meta plans a Muse for Enterprise version in the first half of 2027, sold with Accenture, Deloitte and IBM.",
+   "source": "Stocktwits (citing The Information)",
+   "url": "https://stocktwits.com/news-articles/markets/equity/meta-plans-to-float-enterprise-version-of-muse-ai-in-first-half-of-2027/cNdctgORa2D"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 840.88,
+  "high": 1050.0,
+  "low": 685.0,
+  "ratings": {
+   "Strong Buy": 10,
+   "Buy": 46,
+   "Hold": 6,
+   "Sell": 1
+  },
+  "note": "Targets from MarketScreener (63 analysts); rating counts as of 1 Dec (24/7 Wall St.). Most recent moves were target cuts: KeyBanc $880 (from $905), Wells Fargo $900 (from $995), JPMorgan $775 (from $940), Morgan Stanley $720 (from $820); Scotiabank upgraded to Sector Outperform ($750)."
+ },
+ "fundamentals_period": "Q3 2026 (reported late Oct 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$64.60B (+26% y/y)",
+   "Bullish"
+  ],
+  [
+   "EPS",
+   "$3.83 GAAP; $7.40 before a $9.89B legal charge",
+   "Neutral"
+  ],
+  [
+   "Operating margin",
+   "20% (from 40%, legal charge)",
+   "Bearish"
+  ],
+  [
+   "Free cash flow",
+   "-$2.12B",
+   "Bearish"
+  ],
+  [
+   "Q4 revenue guidance",
+   "$73-76B",
+   "Bullish"
+  ],
+  [
+   "2026 capex guidance",
+   "$135-145B",
+   "Neutral"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Facebook, Instagram, WhatsApp, Messenger",
+    "kind": "Social apps and ads",
+    "what": "Apps used by 3.64 billion people a day; ads are almost all of revenue, with price per ad up 14% last quarter.",
+    "date": "On sale",
+    "src": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/01/meta-has-shed-4-year-to-date-multiple-analysts-predict-50-gains-within-12-months/"
+   },
+   {
+    "name": "Muse",
+    "kind": "Personal AI agent",
+    "what": "AI agent that shops, books travel and sends email, on iOS, Mac and in WhatsApp; free tier for now.",
+    "date": "US Sep 2026; EU 7 Dec; India 16 Dec",
+    "src": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/meta-muse-ai-agent-india-launch/"
+   },
+   {
+    "name": "Meta Ray-Ban Display",
+    "kind": "AI glasses with display",
+    "what": "Smart glasses with a built-in display; on sale in the US, Canada and UK, with pre-orders in France, Italy and Germany.",
+    "date": "On sale",
+    "src": "Meta",
+    "url": "https://about.fb.com/ja/news/2026/09/meta-connect-2026-everything-we-announced/"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Meta VR Glasses",
+    "kind": "Mixed-reality headset",
+    "status": "Announced",
+    "what": "About 100 g headset with micro-OLED 5K display and a separate battery pack, priced at $1,299.99.",
+    "date": "Spring 2027",
+    "src": "Meta",
+    "url": "https://about.fb.com/ja/news/2026/09/meta-connect-2026-everything-we-announced/"
+   },
+   {
+    "name": "Muse Charm",
+    "kind": "Pocket AI device",
+    "status": "Announced",
+    "what": "A small pocket device for the Muse agent; price not yet given.",
+    "date": "Details due later in 2026",
+    "src": "Meta",
+    "url": "https://about.fb.com/ja/news/2026/09/meta-connect-2026-everything-we-announced/"
+   },
+   {
+    "name": "Muse for Android",
+    "kind": "Personal AI agent app",
+    "status": "Announced",
+    "what": "Android version of the Muse app.",
+    "date": "Coming soon (no date)",
+    "src": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/meta-muse-ai-agent-india-launch/"
+   },
+   {
+    "name": "Muse for Enterprise",
+    "kind": "Business AI agent",
+    "status": "Rumoured",
+    "what": "A business version of Muse, reported from an internal memo.",
+    "date": "1H 2027",
+    "src": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/meta-plans-to-float-enterprise-version-of-muse-ai-in-first-half-of-2027/cNdctgORa2D"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "23 Dec 2026",
+   "US November PCE inflation and Q3 GDP"
+  ],
+  [
+   "15 Jan 2027",
+   "Deadline for next teen-safety settlement payment to states"
+  ],
+  [
+   "Late Jan 2027",
+   "Q4 results and 2027 capex plan"
+  ],
+  [
+   "Spring 2027",
+   "Meta VR Glasses launch"
+  ]
+ ],
+ "sources": "Kalkine Media, FinanceFeeds, StockAnalysis, TradingKey, MarketScreener, 24/7 Wall St., Stocktwits, Meta",
+ "zh": {
+  "headline": "Meta连续第五天上涨至732美元，无视芯片股抛售，主要受Muse AI助手推广和分析师首选股评级推动。",
+  "tldr": "Meta 12月22日收于732.04美元，当日涨1.3%（纳斯达克跌1.1%），比12月15日的657.72美元高约11%。个人AI助手Muse已在欧盟和印度上线，加拿大皇家银行（RBC）将Meta列为2027年最佳投资想法。英国和印度监管机构正在调查其在WhatsApp封锁竞争对手AI助手的做法。支撑看706美元，阻力看778-780美元的年内高点；第四季度业绩1月下旬公布。",
+  "short_term_text": "趋势向上，在科技股疲弱的一天依然坚挺。一周涨了11%后，在736-780美元区间停顿一下也不奇怪。",
+  "long_term_text": "上季度广告收入增长26%，单条广告价格上升；Muse为Meta提供了新的AI变现途径。主要风险是AI投入非常大（2026年1350-1450亿美元，上季度自由现金流为负）、债务增加，以及青少年安全案件带来的法律成本。",
+  "levels_text": "支撑约706美元（12月18日低点），其次658美元；阻力在9月高点778-780美元。",
+  "news": [
+   {
+    "tag": "市场",
+    "title": "芯片股下跌时连涨第五天",
+    "text": "12月22日Meta涨1.32%收于732.04美元，连续第五天上涨；同日纳斯达克因新的AI芯片出口限制跌1.1%。",
+    "detail": "意义：投资者把Meta看作从AI中获益的芯片买家，而不是受出口规定打击的卖家。"
+   },
+   {
+    "tag": "产品",
+    "title": "Muse AI助手登陆印度和欧盟",
+    "text": "Meta于12月7日在欧盟、12月16日在印度推出Muse，可在iOS和WhatsApp中使用，约有20个本地品牌合作伙伴。目前免费，安卓版即将推出。",
+    "detail": "意义：Muse在美加已有超过1000万用户，未来付费版本可能成为新的收入来源。"
+   },
+   {
+    "tag": "法律",
+    "title": "监管机构调查WhatsApp封锁竞争AI助手",
+    "text": "自12月14日起，Meta在大多数市场禁止通用AI助手使用WhatsApp Business API。英国竞争和市场管理局12月9日启动调查，印度IT部12月18日表示将传唤Meta。",
+    "detail": "意义：印度是Muse最大的新市场，如果被迫撤回，可能拖慢当地AI计划。"
+   },
+   {
+    "tag": "分析师",
+    "title": "RBC将Meta列为2027年最佳投资想法",
+    "text": "RBC将Meta列为2027年最佳投资想法；此前花旗12月8日将其列为首选股，目标价905美元。KeyBanc因Muse成本上升把目标价从905美元下调到880美元，但维持增持。",
+    "detail": "意义：秋季下跌后，大型券商重新支持这只股票。"
+   },
+   {
+    "tag": "产品",
+    "title": "提前完成数据中心算力目标",
+    "text": "Meta表示已提前完成全年数据中心算力目标；12月17日股价上涨4.2%。",
+    "detail": "意义：这缓解了外界对Meta建设速度跟不上Muse等服务需求的担忧。"
+   }
+  ],
+  "unconfirmed": [
+   "据The Information根据内部备忘录报道，Meta计划在2027年上半年推出企业版Muse，并与埃森哲、德勤和IBM合作销售。"
+  ],
+  "analyst_note": "目标价来自MarketScreener（63位分析师）；评级人数为12月1日数据（24/7 Wall St.）。近期多数为下调目标价：KeyBanc 880美元（原905），富国银行900美元（原995），摩根大通775美元（原940），摩根士丹利720美元（原820）；丰业银行上调至跑赢行业（750美元）。",
+  "fundamentals_period": "2026年第三季度（2026年10月下旬公布）",
+  "fundamentals_labels": [
+   "收入",
+   "每股收益",
+   "营业利润率",
+   "自由现金流",
+   "第四季度收入指引",
+   "2026年资本开支指引"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "社交应用和广告",
+     "what": "每天有36.4亿人使用；广告几乎是全部收入，上季度单条广告价格上涨14%。",
+     "date": "在售"
+    },
+    {
+     "kind": "个人AI助手",
+     "what": "可以购物、订行程和发邮件的AI助手，支持iOS、Mac和WhatsApp；目前有免费版。",
+     "date": "美国2026年9月；欧盟12月7日；印度12月16日"
+    },
+    {
+     "kind": "带显示屏的AI眼镜",
+     "what": "内置显示屏的智能眼镜；已在美国、加拿大和英国销售，法国、意大利和德国可预订。",
+     "date": "在售"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "混合现实头显",
+     "status": "已宣布",
+     "what": "约100克，采用5K微型OLED显示屏和独立电池组，售价1299.99美元。",
+     "date": "2027年春季"
+    },
+    {
+     "kind": "口袋AI设备",
+     "status": "已宣布",
+     "what": "用于Muse助手的小型口袋设备；尚未公布价格。",
+     "date": "2026年稍后公布详情"
+    },
+    {
+     "kind": "个人AI助手应用",
+     "status": "已宣布",
+     "what": "Muse应用的安卓版本。",
+     "date": "即将推出（未定日期）"
+    },
+    {
+     "kind": "企业AI助手",
+     "status": "传闻",
+     "what": "据内部备忘录报道的Muse企业版。",
+     "date": "2027年上半年"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2026年12月23日",
+    "美国11月PCE通胀和第三季度GDP"
+   ],
+   [
+    "2027年1月15日",
+    "下一笔青少年安全和解款支付期限"
+   ],
+   [
+    "2027年1月下旬",
+    "第四季度业绩及2027年资本开支计划"
+   ],
+   [
+    "2027年春季",
+    "Meta VR眼镜上市"
+   ]
+  ]
+ }
+}

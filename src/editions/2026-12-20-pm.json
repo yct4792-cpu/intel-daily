@@ -1,0 +1,254 @@
+{
+ "id": "2026-12-20-pm",
+ "date": "2026-12-20",
+ "session": "PM",
+ "short_headline": "Bounced +15% in 3 days off $51",
+ "edition": "Sun 20 Dec 2026 · PM",
+ "price": 58.8,
+ "change_pct": 0.4,
+ "close_line": "Close Fri 18 Dec 2026 · open $57.20 · range $55.80–$58.88 · vol 153M",
+ "range_52w": "$34.95 – $142.35",
+ "headline": "Weekend edition with the new phone-first layout and three charts: daily candles, the 1-year trend and analyst targets. US markets reopen Monday night, Malaysia time.",
+ "tldr": "Intel has bounced +15% in 3 days off the $51 support. It is still −52% over 3 months after the AI chip selloff, but +62% over 1 year. Analysts keep cutting targets (to $50–60), and the 50-day average has fallen below the 200-day, a long-term warning sign. Next big test: $61–64 resistance.",
+ "returns": [
+  [
+   "1 week",
+   8
+  ],
+  [
+   "1 month",
+   8
+  ],
+  [
+   "3 months",
+   -52
+  ],
+  [
+   "1 year",
+   62
+  ]
+ ],
+ "short_term": {
+  "view": "Neutral",
+  "text": "Neutral, leaning up. The bounce is real but young. Expect a $51–64 range into year-end, when holiday trading is thin. Chip-sector and AI sentiment (Nvidia, OpenAI news, US–China trade) will drive most day-to-day moves."
+ },
+ "long_term": {
+  "view": "Bearish",
+  "text": "Price sits far below the 200-day average ($88.57), and the 50-day crossed under it (a \"death cross\"). The bull case rests on 18A/14A winning outside foundry customers and foundry losses shrinking. Q4 results in late January are the next proof point."
+ },
+ "levels": {
+  "low": 49,
+  "high": 65,
+  "support": [
+   51
+  ],
+  "resistance": [
+   61.5,
+   64
+  ],
+  "support_text": "A close below $51 (the double bottom of 25 Nov and 15 Dec) would cancel the rebound.",
+  "resistance_text": "A close above $61.5 confirms the rebound and opens $64."
+ },
+ "candle_note": "A double bottom at $51 (25 Nov and 15 Dec), followed by two strong green days on heavy volume. That's buyers stepping in. The price is above the 5-day and 20-day averages, so short-term momentum has turned up.",
+ "averages": [
+  [
+   "5-day",
+   54.84
+  ],
+  [
+   "20-day",
+   56.61
+  ],
+  [
+   "50-day",
+   68.4
+  ],
+  [
+   "200-day",
+   88.57
+  ]
+ ],
+ "news": [
+  {
+   "tag": "Packaging",
+   "tone": "up",
+   "title": "Toray to build custom bonding machines for Intel",
+   "text": "A Nikkei report says Toray is building custom machines to ease Intel's AI chip packaging bottleneck. The stock jumped 6–9% on 17 Dec.",
+   "source": "24/7 Wall St"
+  },
+  {
+   "tag": "Sector",
+   "tone": "up",
+   "title": "Chip stocks rally after Trump–Xi talks",
+   "text": "The 15 Dec meeting eased trade fears across semiconductors. Intel rose with the sector, finishing a little ahead of the median chip stock.",
+   "source": "GuruFocus"
+  },
+  {
+   "tag": "Price",
+   "tone": "down",
+   "title": "Why the stock fell 44% in three months",
+   "text": "A sector-wide AI chip selloff (OpenAI warned its revenue growth is slowing), price-target cuts and shareholder lawsuits all weighed on the stock.",
+   "source": "Zacks"
+  },
+  {
+   "tag": "Legal",
+   "tone": "neu",
+   "title": "Shareholder class-action lawsuits",
+   "text": "Several law firms have filed notices. The deadline to apply to lead the case is 12 Jan 2027.",
+   "source": "The Optimist"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "GF Securities reportedly cut its target on weak PC demand, and one site says Intel fell 4.3% on 18 Dec; Yahoo shows a +0.4% close.",
+   "source": "Perplexity Finance"
+  },
+  {
+   "text": "An early-December report said Intel and Tesla were in talks about AI chips. Neither company has confirmed it.",
+   "source": "HeyGoTrade"
+  }
+ ],
+ "targets": [
+  [
+   "Street high",
+   150
+  ],
+  [
+   "Consensus",
+   89
+  ],
+  [
+   "BofA",
+   60
+  ],
+  [
+   "Cantor",
+   60
+  ],
+  [
+   "Wells Fargo",
+   50
+  ]
+ ],
+ "ratings": {
+  "Buy": 14,
+  "Hold": 34
+ },
+ "analyst_note": "This week: Cantor cut its target from $90 to $60 (Neutral), Wells Fargo from $80 to $50 (Equal Weight), and BofA moved to $60. The consensus of about $89 lags these cuts.",
+ "fundamentals_period": "Q3 2026, reported 30 Oct",
+ "fundamentals": [
+  [
+   "Q3 revenue",
+   "$16.5B",
+   "Bullish"
+  ],
+  [
+   "Adjusted EPS (guide $0.38)",
+   "$0.52",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "44.1%",
+   "Neutral"
+  ],
+  [
+   "Q4 revenue guide",
+   "$15–16B",
+   "Neutral"
+  ],
+  [
+   "Foundry operating loss",
+   "−$1.9B",
+   "Bearish"
+  ],
+  [
+   "Outside foundry revenue",
+   "$411M",
+   "Bearish"
+  ],
+  [
+   "18A share of PC chip revenue",
+   "~33%",
+   "Bullish"
+  ]
+ ],
+ "fundamentals_note": "The Q4 guide includes about $300M lost to an incident at Fab 28 in Israel.",
+ "catalysts": [
+  [
+   "Mon 21 Dec, night",
+   "US market reopens: will $59 break?"
+  ],
+  [
+   "24–25 Dec",
+   "Short Christmas trading week"
+  ],
+  [
+   "12 Jan 2027",
+   "Lawsuit lead-plaintiff deadline"
+  ],
+  [
+   "Late Jan 2027",
+   "Q4 results: data center/AI revenue and foundry loss"
+  ]
+ ],
+ "sources": "Yahoo Finance, Zacks, 24/7 Wall St, Trefis, Motley Fool, SEC 10-Q",
+ "zh": {
+  "close_line": "12月18日（周五）收盘 · 开盘 $57.20 · 区间 $55.80–$58.88 · 成交 1.53亿股",
+  "short_term_text": "中性偏多。反弹是真的，但还很年轻。年底假期交易清淡，预计在 $51–64 区间。芯片板块和AI情绪（英伟达、OpenAI 新闻、中美贸易）将主导日常波动。",
+  "long_term_text": "股价远低于200日均线（$88.57），50日均线已跌破200日均线（“死亡交叉”）。看涨逻辑取决于18A/14A赢得外部代工客户、代工亏损收窄。1月下旬的第四季财报是下一个验证点。",
+  "support_text": "收盘跌破 $51（11月25日和12月15日的双底）将使反弹失效。",
+  "resistance_text": "收盘突破 $61.5 确认反弹，并打开通往 $64 的空间。",
+  "candle_note": "在 $51 形成双底（11月25日和12月15日），随后两天放量大涨，说明买方进场。股价站上5日和20日均线，短期动能已经转强。",
+  "analyst_note": "本周：坎托把目标价从 $90 下调至 $60（中性），富国从 $80 下调至 $50（持平），美银调至 $60。共识价约 $89，落后于这些下调。",
+  "short_headline": "从 $51 起3天反弹15%",
+  "headline": "周末版，采用新的手机优先排版和三张图表：日K线、一年走势和分析师目标价。美股将于马来西亚时间周一晚上重新开盘。",
+  "tldr": "英特尔从 $51 支撑3天反弹15%。经历AI芯片抛售后，3个月仍跌52%，但一年涨62%。分析师持续下调目标价（至 $50–60），50日均线已跌破200日均线，这是长期警示信号。下一个大考：$61–64 阻力。",
+  "news": [
+   {
+    "tag": "封装",
+    "title": "东丽为英特尔打造定制键合设备",
+    "text": "日经报道，东丽正在打造定制设备，以缓解英特尔AI芯片封装的瓶颈。股价在12月17日上涨6–9%。"
+   },
+   {
+    "tag": "板块",
+    "title": "特朗普与习近平会谈后芯片股上涨",
+    "text": "12月15日的会谈缓解了半导体的贸易担忧。英特尔随板块上涨，表现略好于芯片股中位数。"
+   },
+   {
+    "tag": "股价",
+    "title": "为何三个月下跌44%",
+    "text": "全行业的AI芯片抛售（OpenAI 警告营收增长放缓）、目标价下调和股东诉讼共同拖累了股价。"
+   },
+   {
+    "tag": "法律",
+    "title": "股东集体诉讼",
+    "text": "多家律师事务所已发出通知。申请担任首席原告的截止日期是2027年1月12日。"
+   }
+  ],
+  "unconfirmed": [
+   "据报广发证券以PC需求疲弱为由下调目标价，有网站称英特尔12月18日下跌4.3%；雅虎显示当天收涨0.4%。",
+   "12月初有报道称英特尔与特斯拉在洽谈AI芯片合作。两家公司均未证实。"
+  ],
+  "catalysts": [
+   [
+    "12月21日（周一）晚",
+    "美股重新开盘：$59 能否突破？"
+   ],
+   [
+    "12月24–25日",
+    "圣诞短周"
+   ],
+   [
+    "2027年1月12日",
+    "集体诉讼首席原告申请截止"
+   ],
+   [
+    "2027年1月下旬",
+    "第四季财报：数据中心/AI营收与代工亏损"
+   ]
+  ],
+  "fundamentals_period": "2026年第三季，10月30日公布",
+  "fundamentals_note": "第四季指引已计入以色列 Fab 28 工厂事故造成的约3亿美元损失。"
+ }
+}

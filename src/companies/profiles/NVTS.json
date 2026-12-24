@@ -1,0 +1,152 @@
+{
+ "ticker": "NVTS",
+ "as_of": "Q3 2026 results (3 Nov 2026)",
+ "about": {
+  "founded": "2014",
+  "founders": "Gene Sheridan, Dan Kinzer (co-founders named in company filings)",
+  "hq": "Torrance, California, USA",
+  "ceo": "Chris Allexandre (CEO since Sep 2025)",
+  "employees": "about 190 (Dec 2025)",
+  "what": "Navitas designs power chips made from gallium nitride (GaN) and silicon carbide (SiC), which waste less energy than ordinary silicon. It now targets high-power uses such as AI data-center power systems, grid equipment and industry, and is moving away from phone chargers.",
+  "story": "Navitas was founded in 2014 by power-chip engineers and became known for small, fast GaN phone chargers. It listed in October 2021 by merging with a blank-check company, and in 2022 bought GeneSiC to add silicon-carbide chips. In late 2025 it launched a plan called Navitas 2.0 to focus on high-power markets, including 800-volt power for Nvidia's AI racks. In 2026 it raised money by selling shares, bought Claros and committed up to $100M for US silicon-carbide capacity at X-FAB in Texas."
+ },
+ "segments": [
+  {
+   "name": "Power chips (GaN and SiC, one segment)",
+   "rev": 0.014,
+   "op": -0.034
+  }
+ ],
+ "segments_note": "Q3 2026 (to 30 Sep 2026), $ billions: revenue $14.0M and GAAP operating loss $34.4M. Navitas does not split sales between GaN and SiC.",
+ "balance": {
+  "cash_bn": 0.53,
+  "debt_bn": 0.0,
+  "fcf_ttm_bn": -0.08,
+  "source": "Q3 2026 results and 10-Q (no borrowings; about $0.5M finance leases). Free cash flow is about -$76M: Q4 2025 from StockAnalysis plus nine months of 2026 from the 10-Q"
+ },
+ "guidance": [
+  [
+   "Q4 revenue",
+   "$16.0M ±$0.5M"
+  ],
+  [
+   "Q4 gross margin (non-GAAP)",
+   "40.5% ±1 point"
+  ],
+  [
+   "Q4 operating costs (non-GAAP)",
+   "$25.0M ±$1.0M"
+  ]
+ ],
+ "checkpoints": [
+  {
+   "name": "High-power sales ramp up",
+   "status": "green",
+   "value": "Q3 revenue $14.0M, +38% y/y and +33% q/q; Q4 guided to $16.0M",
+   "note": "Growth is speeding up as AI data-center and industrial sales replace phone chargers, though from a very small base."
+  },
+  {
+   "name": "Path to profit",
+   "status": "red",
+   "value": "Non-GAAP operating loss $10.9M; GAAP loss $34.4M in Q3",
+   "note": "Costs are still much bigger than gross profit, and no profit date has been given."
+  },
+  {
+   "name": "Cash lasts without more share sales",
+   "status": "green",
+   "value": "Cash $531.5M, no debt; about -$76M free cash flow over 12 months",
+   "note": "Several years of runway even after the up to $100M X-FAB prepayment spread through 2028."
+  },
+  {
+   "name": "Customer and dilution risk",
+   "status": "amber",
+   "value": "One distributor was 55% of Q3 sales; $380.7M of shares sold in Q2",
+   "note": "Sales depend heavily on one channel, and further share sales remain possible under its $500M program."
+  }
+ ],
+ "peers": [
+  {
+   "name": "Navitas",
+   "ticker": "NVTS",
+   "rev": "$14.0M",
+   "growth": 38,
+   "gm": 40.0,
+   "focus": "GaN and SiC for 800V AI power"
+  },
+  {
+   "name": "Infineon",
+   "ticker": "IFX",
+   "rev": "€4.71B",
+   "growth": 19,
+   "gm": 41.8,
+   "focus": "Segment result margin 23.8%; data-center power a key 2027 driver"
+  },
+  {
+   "name": "onsemi",
+   "ticker": "ON",
+   "rev": "$1.72B",
+   "growth": 11,
+   "gm": 41.2,
+   "focus": "AI data-center revenue +175% y/y"
+  },
+  {
+   "name": "Power Integrations",
+   "ticker": "POWI",
+   "rev": "$125.5M",
+   "growth": 6,
+   "gm": 55.2,
+   "focus": "Growth led by its PowiGaN chips"
+  }
+ ],
+ "peers_takeaway": "Navitas is tiny next to Infineon and onsemi, which also sell GaN and SiC chips for AI power and make solid profits. Its gross margin is level with them, but it still loses money and must win big AI design slots to scale.",
+ "peers_note": "Navitas, onsemi and Power Integrations: quarter to 30 Sep 2026; Infineon: fiscal Q4 to 30 Sep 2026, in euros (growth worked out from €3.94B a year earlier). Gross margin is non-GAAP for Navitas, onsemi and Power Integrations.",
+ "zh": {
+  "about": {
+   "founders": "吉恩·谢里丹（Gene Sheridan）、丹·金泽（Dan Kinzer）（公司文件中列明的联合创始人）",
+   "hq": "美国加利福尼亚州托伦斯",
+   "ceo": "克里斯·阿列克桑德（Chris Allexandre），2025年9月起任CEO",
+   "employees": "约190人（2025年12月）",
+   "what": "纳微半导体设计用氮化镓（GaN）和碳化硅（SiC）制造的功率芯片，比普通硅芯片能耗更低。公司现在瞄准AI数据中心电源、电网设备和工业等大功率用途，并逐步退出手机充电器市场。",
+   "story": "纳微于2014年由功率芯片工程师创立，以小巧快速的氮化镓手机充电器闻名。2021年10月通过与空白支票公司合并上市，2022年收购GeneSiC，增加碳化硅芯片。2025年底推出\"纳微2.0\"计划，专注大功率市场，包括为英伟达AI机架提供800伏电源。2026年公司通过出售股票融资，收购Claros，并承诺出资最多1亿美元在得州X-FAB锁定美国碳化硅产能。"
+  },
+  "segments": [
+   "功率芯片（氮化镓和碳化硅，单一分部）"
+  ],
+  "segments_note": "2026年第三季度（截至2026年9月30日），单位十亿美元：营收1400万美元，GAAP经营亏损3440万美元。公司未拆分氮化镓和碳化硅的销售额。",
+  "guidance": [
+   "第四季度营收",
+   "第四季度毛利率（非GAAP）",
+   "第四季度运营费用（非GAAP）"
+  ],
+  "checkpoints": [
+   {
+    "name": "大功率产品销售放量",
+    "value": "第三季度营收1400万美元，同比增长38%，环比增长33%；第四季度指引1600万美元",
+    "note": "随着AI数据中心和工业销售取代手机充电器，增长在加速，但基数非常小。"
+   },
+   {
+    "name": "盈利路径",
+    "value": "第三季度非GAAP经营亏损1090万美元；GAAP亏损3440万美元",
+    "note": "成本仍远高于毛利，公司未给出盈利时间。"
+   },
+   {
+    "name": "不再卖股也有足够现金",
+    "value": "现金5.315亿美元，无借款；过去12个月自由现金流约-7600万美元",
+    "note": "即使扣除到2028年分期支付的最多1亿美元X-FAB预付款，仍有数年的资金余量。"
+   },
+   {
+    "name": "客户集中与稀释风险",
+    "value": "一家分销商占第三季度销售的55%；第二季度卖出3.807亿美元股票",
+    "note": "销售高度依赖单一渠道，且在5亿美元的发售计划下仍可能继续卖股。"
+   }
+  ],
+  "peers": [
+   "用于800伏AI电源的氮化镓和碳化硅",
+   "分部业绩利润率23.8%；数据中心电源是2027年的重要增长来源",
+   "AI数据中心营收同比增长175%",
+   "增长主要来自PowiGaN芯片"
+  ],
+  "peers_takeaway": "与同样销售AI电源用氮化镓和碳化硅芯片、且利润稳健的英飞凌和安森美相比，纳微规模极小。其毛利率与它们相当，但仍在亏损，必须赢得大型AI设计订单才能做大。",
+  "peers_note": "纳微、安森美和Power Integrations：截至2026年9月30日的季度；英飞凌：截至2026年9月30日的财年第四季度，以欧元计（增长率按上年同期39.4亿欧元推算）。纳微、安森美和Power Integrations的毛利率为非GAAP。"
+ }
+}

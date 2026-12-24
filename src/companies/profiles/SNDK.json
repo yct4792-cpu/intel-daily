@@ -1,0 +1,166 @@
+{
+ "ticker": "SNDK",
+ "as_of": "Q1 FY2027 results (29 Oct 2026)",
+ "about": {
+  "founded": "1988",
+  "founders": "Eli Harari, Sanjay Mehrotra, Jack Yuan",
+  "hq": "Milpitas, California, USA",
+  "ceo": "David Goeckeler (chairman and CEO since the 2025 spin-off)",
+  "employees": "about 11,100 (July 2026)",
+  "what": "SanDisk makes NAND flash memory and the products built on it: SSDs for data centers and PCs, storage chips for phones and cars, and memory cards and USB drives for shoppers. Most chips come from factories in Japan it runs jointly with Kioxia.",
+  "story": "SanDisk was founded in 1988 as SunDisk by Eli Harari and two partners, and helped invent flash storage that keeps data without power. It renamed itself SanDisk in 1995 and listed on Nasdaq. In 2000 it set up a flash factory venture with Toshiba, whose memory arm later became Kioxia. Western Digital bought SanDisk in 2016 for about $16B and spun it off again as a separate listed company in February 2025. The AI storage boom then lifted revenue nearly fivefold in a year."
+ },
+ "segments": [
+  {
+   "name": "Data center",
+   "rev": 4.802,
+   "op": null
+  },
+  {
+   "name": "Edge (PCs, phones, cars)",
+   "rev": 5.832,
+   "op": null
+  },
+  {
+   "name": "Consumer (cards, USB, drives)",
+   "rev": 0.397,
+   "op": null
+  }
+ ],
+ "segments_note": "Q1 FY2027 (quarter to 2 Oct 2026), $ billions. Total revenue $11.0B, up 378% from a year ago, with operating profit of $8.8B; SanDisk reports one segment, so there is no profit split. Data center grew 61% from last quarter while consumer fell 29%.",
+ "balance": {
+  "cash_bn": 5.1,
+  "debt_bn": 0,
+  "fcf_ttm_bn": 17.4,
+  "source": "SanDisk Q1 FY2027 release and 10-Q (term loan fully repaid March 2026); free cash flow is the sum of the last four quarters"
+ },
+ "guidance": [
+  [
+   "Q2 revenue",
+   "$12.2-12.6B"
+  ],
+  [
+   "Q2 gross margin (adj.)",
+   "84.5-85.5%"
+  ],
+  [
+   "Q2 EPS (adj., before 8-for-1 split)",
+   "$55.00-57.00"
+  ]
+ ],
+ "big_holder": "Western Digital had sold or swapped all of its 19.9% stake by July 2026",
+ "checkpoints": [
+  {
+   "name": "Data center keeps growing",
+   "status": "green",
+   "value": "$4.8B, +61% q/q (44% of sales)",
+   "note": "AI storage demand made data center the fastest-growing part of the business."
+  },
+  {
+   "name": "NAND prices hold",
+   "status": "amber",
+   "value": "Q2 guide +12% q/q at the midpoint",
+   "note": "The company still guides higher, but Micron warned of weaker near-term NAND demand and analysts have cut targets."
+  },
+  {
+   "name": "Margins stay near record",
+   "status": "green",
+   "value": "85.1% adj. gross margin; 84.5-85.5% guided",
+   "note": "Margins rose from last quarter and the guide keeps them at that level."
+  },
+  {
+   "name": "Cash builds with no debt",
+   "status": "green",
+   "value": "$6.3B free cash flow in Q1; no debt",
+   "note": "The term loan is paid off and the company spent $5.0B buying back shares in the quarter."
+  }
+ ],
+ "peers": [
+  {
+   "name": "SanDisk",
+   "ticker": "SNDK",
+   "rev": "$11.0B",
+   "growth": 378,
+   "gm": 85.1,
+   "focus": "Data center $4.8B (+61% q/q)"
+  },
+  {
+   "name": "Micron",
+   "ticker": "MU",
+   "rev": "$63.6B",
+   "growth": 366,
+   "gm": 87.0,
+   "focus": "NAND $16.6B (+505% y/y)"
+  },
+  {
+   "name": "Kioxia",
+   "ticker": "285A.T",
+   "rev": "JPY 2.48T",
+   "growth": null,
+   "gm": null,
+   "focus": "Operating margin about 80%; next quarter guided flat"
+  },
+  {
+   "name": "SK hynix",
+   "ticker": "000660.KS",
+   "rev": "KRW 104.6T",
+   "growth": 328,
+   "gm": null,
+   "focus": "Operating margin 80%; 321-layer NAND ramping"
+  }
+ ],
+ "peers_takeaway": "SanDisk is a pure flash company and its growth and margins match the big memory makers. It is much smaller than Micron and SK hynix, which also sell DRAM and HBM, so it swings more with NAND prices.",
+ "peers_note": "SanDisk: quarter to 2 Oct 2026. Micron: quarter to 3 Dec 2026. Kioxia and SK hynix: July-September 2026 (no gross margin given; Kioxia gave no quarterly growth figure). Margins adjusted where given.",
+ "zh": {
+  "about": {
+   "founders": "Eli Harari、Sanjay Mehrotra、Jack Yuan",
+   "hq": "美国加利福尼亚州米尔皮塔斯",
+   "ceo": "David Goeckeler（2025年分拆以来任董事长兼CEO）",
+   "employees": "约11,100人（2026年7月）",
+   "what": "闪迪生产NAND闪存及相关产品：数据中心和电脑用的固态硬盘、手机和汽车用的存储芯片，以及面向消费者的存储卡和U盘。大部分芯片来自它与铠侠在日本合营的工厂。",
+   "story": "闪迪于1988年由Eli Harari和两位合伙人以SunDisk之名创立，参与发明了断电也能保存数据的闪存。1995年更名为SanDisk并在纳斯达克上市。2000年它与东芝合资建立闪存工厂，东芝的存储业务后来成为铠侠。西部数据在2016年以约160亿美元收购闪迪，并于2025年2月将其重新分拆为独立上市公司。随后AI存储热潮让其营收在一年内增长近五倍。"
+  },
+  "segments": [
+   "数据中心",
+   "边缘（电脑、手机、汽车）",
+   "消费类（存储卡、U盘、移动硬盘）"
+  ],
+  "segments_note": "2027财年第一季度（截至2026年10月2日），单位：十亿美元。总营收110亿美元，同比增长378%，营业利润88亿美元；闪迪只报告一个分部，没有利润拆分。数据中心环比增长61%，消费类环比下降29%。",
+  "guidance": [
+   "第二季度营收",
+   "第二季度毛利率（调整后）",
+   "第二季度每股收益（调整后，拆股前）"
+  ],
+  "big_holder": "西部数据已于2026年7月前出售或置换其全部19.9%股份",
+  "checkpoints": [
+   {
+    "name": "数据中心持续增长",
+    "value": "48亿美元，环比+61%（占营收44%）",
+    "note": "AI存储需求使数据中心成为增长最快的业务。"
+   },
+   {
+    "name": "NAND价格稳住",
+    "value": "第二季度指引中值环比+12%",
+    "note": "公司仍给出更高指引，但美光警告近期NAND需求转弱，分析师纷纷下调目标价。"
+   },
+   {
+    "name": "利润率维持在纪录附近",
+    "value": "调整后毛利率85.1%；指引84.5-85.5%",
+    "note": "毛利率较上季度提升，指引维持在同一水平。"
+   },
+   {
+    "name": "零负债持续积累现金",
+    "value": "第一季度自由现金流63亿美元；无负债",
+    "note": "定期贷款已还清，公司本季度花50亿美元回购股票。"
+   }
+  ],
+  "peers": [
+   "数据中心48亿美元（环比+61%）",
+   "NAND 166亿美元（同比+505%）",
+   "营业利润率约80%；下季指引持平",
+   "营业利润率80%；321层NAND爬坡"
+  ],
+  "peers_takeaway": "闪迪是纯闪存公司，增速和利润率与大型存储厂商相当。它的规模远小于同时销售DRAM和HBM的美光和SK海力士，因此受NAND价格波动的影响更大。",
+  "peers_note": "闪迪：截至2026年10月2日的季度。美光：截至2026年12月3日的季度。铠侠和SK海力士：2026年7-9月（未公布毛利率；铠侠未给出季度增速）。有调整后毛利率的使用调整后数据。"
+ }
+}

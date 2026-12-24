@@ -1,0 +1,276 @@
+{
+ "ticker": "GOOGL",
+ "week_of": "2026-12-21",
+ "written": "2026-12-23",
+ "price": 289.92,
+ "price_date": "22 Dec 2026",
+ "week_change_pct": 10.4,
+ "ytd_pct": -7.1,
+ "range_52w": [
+  259.0,
+  408.61
+ ],
+ "market_cap": "about $3.5T",
+ "next_earnings": "3 Feb 2027",
+ "headline": "Alphabet bounced about 10% off its 2026 low as its new Gemini Helium model, launched 18 Dec, drew praise for cutting AI costs. The stock held near $290 on 22 Dec while chip stocks sold off.",
+ "tldr": "Alphabet closed at $289.92 on 22 Dec after four straight gains from the 15 Dec low close of $262.57. Gemini Helium is priced about 25% below rival models, and Google Cloud revenue more than doubled last quarter. The worry is spending: capex of $51.4B in Q3 pushed free cash flow negative. Key levels: $262.6 support (2026 low close) and $300 resistance.",
+ "short_term": {
+  "view": "Bullish",
+  "text": "Momentum turned up on the Gemini Helium launch and the stock is not caught in the chip export fight. A close above $300 would confirm the turn; failure there could mean a pause in the $280s."
+ },
+ "long_term": {
+  "view": "Bullish",
+  "text": "Cloud is growing over 100% and profitable, Search queries grew at the fastest pace in five years, and the stock trades near 15x earnings. The main risk is very heavy AI spending ($195B-$205B capex in 2026, more in 2027) keeping free cash flow negative."
+ },
+ "levels": {
+  "support": 262.6,
+  "resistance": 300,
+  "text": "The 15 Dec close of $262.57 is the line that matters; above it the rebound holds, and $300 is the round-number ceiling the stock lost in October."
+ },
+ "news": [
+  {
+   "tag": "Product",
+   "tone": "up",
+   "title": "Gemini Helium launches",
+   "text": "Google released Gemini Helium on 18 Dec, built for fast, high-volume work. Google says it fixes code about twice as fast as Hydrogen and costs about 25% less than comparable OpenAI and Anthropic models.",
+   "detail": "Why it matters: cheaper, faster models help Google win paying developers and cloud customers, which is where the AI spending has to pay back.",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/21/why-alphabet-stock-rallied-on-monday/"
+  },
+  {
+   "tag": "Market",
+   "tone": "up",
+   "title": "Up 10.5% in four days",
+   "text": "GOOGL rose from its 2026 low close of $262.57 on 15 Dec to $290.16 on 21 Dec. It is still about 28% below its May record of $402.62.",
+   "detail": "Why it matters: buyers stepped in at about 15x earnings, near the cheapest level in years, which suggests a floor is forming.",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-piling-alphabet-stock-140716787.html"
+  },
+  {
+   "tag": "Deal",
+   "tone": "up",
+   "title": "New US Army cloud award",
+   "text": "Google Public Sector won a further $395.9 million US Army cloud contract, taking its Army awards to about $442.7 million through December 2028.",
+   "detail": "Why it matters: small next to Cloud's $30.7B quarter, but it adds steady government work.",
+   "source": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2026/12/21/alphabet-stock-goog-extends-higher-with-400-wall-street-target-huge-army-contracts-and-gemini-launch/"
+  },
+  {
+   "tag": "Analyst",
+   "tone": "am",
+   "title": "Capex worry and a target cut",
+   "text": "Monness Crespi Hardt rates the stock Neutral, calling the capex pace unsustainable. Canaccord cut its target to $400 from $450 on 11 Dec.",
+   "detail": "Why it matters: most analysts still say Buy, but negative free cash flow is the main bear argument to watch at Q4 results.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/quote/GOOGL.US/weekly-review"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "The Financial Times reported that co-founder Sergey Brin is deciding which Google AI projects continue.",
+   "source": "Longbridge (citing FT)",
+   "url": "https://longbridge.com/quote/GOOGL.US/weekly-review"
+  }
+ ],
+ "analysts": {
+  "consensus_target": 391.76,
+  "high": 500.0,
+  "low": 300.0,
+  "ratings": {
+   "Strong Buy": 43,
+   "Buy": 11,
+   "Hold": 7,
+   "Sell": 0
+  },
+  "note": "61 analysts, none at Sell. Canaccord cut to $400 from $450 (11 Dec); Jefferies stays at $400, JPMorgan $375 (Overweight), Stifel $300 (Hold); Monness Crespi Hardt is Neutral."
+ },
+ "fundamentals_period": "Q3 2026 (reported 28 Oct 2026)",
+ "fundamentals": [
+  [
+   "Revenue",
+   "$127.6B (+25% y/y)",
+   "Bullish"
+  ],
+  [
+   "Google Cloud revenue",
+   "$30.7B (+103% y/y), profit $11.1B",
+   "Bullish"
+  ],
+  [
+   "Operating margin",
+   "31.8% (op. income +30%)",
+   "Bullish"
+  ],
+  [
+   "EPS (diluted)",
+   "$2.12 (-26% y/y, hit by $8.7B investment loss)",
+   "Neutral"
+  ],
+  [
+   "Capex",
+   "$51.4B (vs $24.0B a year ago)",
+   "Bearish"
+  ],
+  [
+   "Free cash flow",
+   "-$9.1B for the quarter",
+   "Bearish"
+  ]
+ ],
+ "products": {
+  "on_sale": [
+   {
+    "name": "Gemini Helium",
+    "kind": "AI model (API)",
+    "what": "Fast, low-cost Gemini model at $1.50 per million input tokens and $7.50 per million output tokens.",
+    "date": "Launched 18 Dec 2026",
+    "src": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/21/why-alphabet-stock-rallied-on-monday/"
+   },
+   {
+    "name": "Gemini 4 Argon and Carbon / Gemini app",
+    "kind": "Frontier AI models and assistant",
+    "what": "Google's top models; the Gemini app passed one billion users.",
+    "date": "Available (as of Q3 2026)",
+    "src": "Alphabet (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm"
+   },
+   {
+    "name": "TPU 8t and TPU 8i",
+    "kind": "AI chips (Google Cloud)",
+    "what": "Eighth-gen TPUs: 8t for training, 8i for inference; TPU system sales were a meaningful part of Cloud growth in Q3.",
+    "date": "Announced Apr 2026",
+    "src": "TechRadar",
+    "url": "https://www.techradar.com/pro/google-cloud-unveils-eighth-generation-tpus-built-to-support-an-agentic-era"
+   }
+  ],
+  "coming": [
+   {
+    "name": "Android XR display glasses",
+    "kind": "Smart glasses",
+    "status": "Expected",
+    "what": "Glasses with in-lens displays from Google's eyewear partners; audio-only versions were due first, in fall 2026.",
+    "date": "2027",
+    "src": "Android Authority",
+    "url": "https://www.androidauthority.com/android-xr-display-glasses-3668830/"
+   },
+   {
+    "name": "Pixel 11a",
+    "kind": "Smartphone",
+    "status": "Rumoured",
+    "what": "Specs for the next budget Pixel have leaked; Google has not announced it.",
+    "date": "Not announced",
+    "src": "Longbridge",
+    "url": "https://longbridge.com/quote/GOOGL.US/weekly-review"
+   }
+  ]
+ },
+ "catalysts": [
+  [
+   "23 Dec 2026",
+   "US PCE inflation and Q3 GDP"
+  ],
+  [
+   "3 Feb 2027",
+   "Q4 2026 results (watch capex plan for 2027)"
+  ],
+  [
+   "2027",
+   "Android XR display glasses expected"
+  ]
+ ],
+ "sources": "The Motley Fool, Yahoo Finance (24/7 Wall St.), FX Leaders, Longbridge, Parameter, Alphabet SEC filing, TechRadar, Android Authority",
+ "zh": {
+  "headline": "谷歌新模型Gemini Helium于12月18日推出，因大幅降低AI成本受到好评，Alphabet股价从年内低点反弹约10%。12月22日芯片股下跌时，该股仍守在290美元附近。",
+  "tldr": "Alphabet 12月22日收于289.92美元，此前从12月15日262.57美元的收盘低点连涨四天。Gemini Helium定价比同类模型低约25%，上季度谷歌云营收翻倍以上。担忧在于支出：第三季度资本开支514亿美元，使自由现金流转为负数。关键价位：支撑262.6美元（年内最低收盘），阻力300美元。",
+  "short_term_text": "Gemini Helium推出后动能转强，而且该股不受芯片出口之争影响。收盘站上300美元才确认转势；若在此受阻，可能在280多美元区间盘整。",
+  "long_term_text": "云业务增长超过100%且盈利，搜索查询量增速为五年来最快，股价约为盈利的15倍。主要风险是AI支出极高（2026年资本开支1950亿至2050亿美元，2027年还会更多），令自由现金流持续为负。",
+  "levels_text": "12月15日的262.57美元收盘价是关键；守住则反弹延续，300美元是10月失守的整数关口。",
+  "news": [
+   {
+    "tag": "产品",
+    "title": "Gemini Helium发布",
+    "text": "谷歌12月18日发布Gemini Helium，专为快速、大量的工作而设计。谷歌称其修复代码速度约为Hydrogen的两倍，价格比OpenAI和Anthropic同类模型低约25%。",
+    "detail": "重要性：更便宜、更快的模型有助谷歌争取付费开发者和云客户，AI投入正需要从这里收回。"
+   },
+   {
+    "tag": "市场",
+    "title": "四天上涨10.5%",
+    "text": "GOOGL从12月15日262.57美元的年内最低收盘价涨到12月21日的290.16美元，但仍比5月402.62美元的纪录低约28%。",
+    "detail": "重要性：买盘在约15倍市盈率、接近多年最低估值时进场，显示底部可能正在形成。"
+   },
+   {
+    "tag": "合作",
+    "title": "新获美国陆军云合同",
+    "text": "谷歌公共部门再获3.959亿美元美国陆军云计算合同，陆军合同总额约4.427亿美元，期限至2028年12月。",
+    "detail": "重要性：相比云业务单季307亿美元的规模不大，但增加了稳定的政府业务。"
+   },
+   {
+    "tag": "分析师",
+    "title": "资本开支担忧与目标价下调",
+    "text": "Monness Crespi Hardt给予中性评级，认为资本开支速度不可持续。Canaccord于12月11日把目标价从450美元降至400美元。",
+    "detail": "重要性：多数分析师仍建议买入，但自由现金流为负是主要看空理由，第四季度财报时要留意。"
+   }
+  ],
+  "unconfirmed": [
+   "据《金融时报》报道，联合创始人谢尔盖·布林正在决定谷歌哪些AI项目继续推进。"
+  ],
+  "analyst_note": "共61位分析师，无人给出卖出评级。Canaccord 12月11日从450美元降至400美元；Jefferies维持400美元，摩根大通375美元（增持），Stifel 300美元（持有）；Monness Crespi Hardt为中性。",
+  "fundamentals_period": "2026年第三季度（2026年10月28日公布）",
+  "fundamentals_labels": [
+   "营收",
+   "谷歌云营收",
+   "营业利润率",
+   "每股收益（摊薄）",
+   "资本开支",
+   "自由现金流"
+  ],
+  "products": {
+   "on_sale": [
+    {
+     "kind": "AI模型（API）",
+     "what": "快速、低成本的Gemini模型，每百万输入token 1.50美元，每百万输出token 7.50美元。",
+     "date": "2026年12月18日发布"
+    },
+    {
+     "kind": "前沿AI模型和助手",
+     "what": "谷歌最强的模型；Gemini应用用户已超过10亿。",
+     "date": "已推出（截至2026年第三季度）"
+    },
+    {
+     "kind": "AI芯片（谷歌云）",
+     "what": "第八代TPU：8t用于训练，8i用于推理；第三季度TPU系统销售是云业务增长的重要来源。",
+     "date": "2026年4月发布"
+    }
+   ],
+   "coming": [
+    {
+     "kind": "智能眼镜",
+     "status": "预计推出",
+     "what": "谷歌眼镜合作伙伴推出的镜片内显示款眼镜；纯音频版本原定2026年秋季先推出。",
+     "date": "2027年"
+    },
+    {
+     "kind": "智能手机",
+     "status": "传闻",
+     "what": "下一款平价Pixel手机的规格已泄露，谷歌尚未宣布。",
+     "date": "未公布"
+    }
+   ]
+  },
+  "catalysts": [
+   [
+    "2026年12月23日",
+    "美国PCE通胀和第三季度GDP数据"
+   ],
+   [
+    "2027年2月3日",
+    "2026年第四季度业绩（关注2027年资本开支计划）"
+   ],
+   [
+    "2027年",
+    "预计推出Android XR显示眼镜"
+   ]
+  ]
+ }
+}
