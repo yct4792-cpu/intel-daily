@@ -22,11 +22,12 @@ Links: only the article's own https URL as the search result listed it (no googl
  "short_term": {"view": "Bullish|Neutral|Bearish", "text": "1-3 sentences, weeks ahead"},
  "long_term":  {"view": "Bullish|Neutral|Bearish", "text": "1-3 sentences, 1-3 years"},
  "levels": {"support": 110, "resistance": 130, "text": "One sentence on the key levels."},
- "news": [                            // 3 to 5 items, most important first
-   {"tag": "Earnings|Product|Deal|Policy|Legal|Market|People|Analyst",
+ "news": [                            // 6 to 10 items, most important first; cover CEO, Customers, Rivals and Hot news where there is any
+   {"tag": "Earnings|Product|Deal|Policy|Legal|Market|CEO|Customers|Rivals|Hot|Analyst",
     "tone": "up|down|am|neu",          // up = good for the stock, down = bad, am = mixed/watch, neu = neutral
     "title": "Short title", "text": "1-2 sentences", "detail": "Why it matters: 1-2 sentences",
-    "source": "Reuters", "url": "https://..."}
+    "source": "Reuters", "url": "https://...",
+    "points": ["2-5 short lines in your own words: key facts, numbers, who/when, what is confirmed"]}
  ],
  "unconfirmed": [ {"text": "Single-source rumour, 1 sentence", "source": "Site", "url": "https://..."} ],  // 0 to 3
  "analysts": {"consensus_target": 250.0, "high": 350.0, "low": 150.0,
@@ -42,7 +43,7 @@ Links: only the article's own https URL as the search result listed it (no googl
  "sources": "Reuters, CNBC, Company IR",
  "zh": {                               // Simplified Chinese, same order and count as the English lists
    "headline": "", "tldr": "", "short_term_text": "", "long_term_text": "", "levels_text": "",
-   "news": [ {"tag": "", "title": "", "text": "", "detail": ""} ],
+   "news": [ {"tag": "", "title": "", "text": "", "detail": "", "points": [""]} ],
    "unconfirmed": [ "" ],
    "analyst_note": "", "fundamentals_period": "", "fundamentals_labels": [ "" ],
    "products": {"on_sale": [ {"kind": "", "what": "", "date": ""} ], "coming": [ {"kind": "", "status": "", "what": "", "date": ""} ]},

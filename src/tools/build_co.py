@@ -14,7 +14,7 @@ sys.path.insert(0, str(TOOLS))
 import build as B  # noqa: E402  (shared helpers: T, e, money, pct, tone, view_pill, link_btn, safe_url, products_block, cosel)
 
 T, e, money, pct, tone, view_pill = B.T, B.e, B.money, B.pct, B.tone, B.view_pill
-B.DICT.update({"Deal": "交易", "Market": "市场", "People": "人事", "Analyst": "分析师", "Consensus": "共识均价",
+B.DICT.update({"Customers": "客户", "Rivals": "竞争对手", "Hot": "热点", "CEO": "CEO", "Deal": "交易", "Market": "市场", "People": "人事", "Analyst": "分析师", "Consensus": "共识均价",
                "Street high": "最高目标价", "Street low": "最低目标价"})
 STYLES = "\n".join(re.findall(r"<style>.*?</style>", B.TEMPLATE, re.S))
 COS = {c["t"]: c for c in json.loads((TOOLS.parent / "companies" / "companies.json").read_text(encoding="utf-8"))}
@@ -129,7 +129,7 @@ def page(d, weeks, cur_week):
     for i, n in enumerate(d["news"]):
         nz = zn[i] if i < len(zn) else {}
         tag, title, text = T(n["tag"], nz.get("tag")), T(n["title"], nz.get("title")), T(n["text"], nz.get("text"))
-        det = f'<div class="mb" style="margin-top:10px">{T(n["detail"], nz.get("detail"))}</div>' if n.get("detail") else ""
+        det = (f'<div class="mb" style="margin-top:10px">{T(n["detail"], nz.get("detail"))}</div>' if n.get("detail") else "") + B.points_html(n, nz)
         news += (f'<a class="card ncard" href="#news-{i}"><span class="pill p-{e(n.get("tone","neu"))}">{tag}</span>'
                  f'<div class="nt">{title}</div><div class="body ntext">{text}</div><div class="more">{T("Read more ›","查看详情 ›")}</div></a>')
         modals += (f'<div class="modal" id="news-{i}" role="dialog" aria-modal="true"><div class="sheet"><a class="x" href="#_" aria-label="Close">×</a>'

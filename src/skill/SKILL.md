@@ -49,6 +49,7 @@ The brief emails themselves are written and sent by a separate scheduled session
 | close_line | `Close Tue 22 Dec 2026 · open $57.31 · range $55.44–$57.31 · vol 86M` |
 | range_52w | `$34.95 – $142.35` |
 | headline | the brief's top boxed story, 2–4 sentences |
+| news[].points / zh.news[].points | 2–5 own-words key points per news item, shown in the pop-up (added 24 Dec); news may have 4–10 items incl. wider CEO / Customers / Rivals / Hot news from a web search |
 | tldr | the TL;DR box |
 | returns | `[["1 week", 11], ["1 month", 11], ["3 months", -54], ["1 year", 56]]` |
 | short_term / long_term | `{"view": "Neutral"|"Bullish"|"Bearish", "text": ...}` from the Outlook section |

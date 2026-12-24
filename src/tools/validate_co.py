@@ -23,12 +23,15 @@ def check(path):
     if not isinstance(d.get("price"), (int, float)): errs.append("price must be a number")
     for k in ("short_term", "long_term"):
         if d[k].get("view") not in VIEWS: errs.append(f"{k}.view must be Bullish/Neutral/Bearish")
-    if not 1 <= len(d["news"]) <= 6: errs.append("news needs 1-6 items")
+    if not 3 <= len(d["news"]) <= 10: errs.append("news needs 3-10 items")
     for i, n in enumerate(d["news"]):
         for k in ("tag", "tone", "title", "text", "source"):
             if not n.get(k): errs.append(f"news[{i}] missing {k}")
         if n.get("tone") not in TONES: errs.append(f"news[{i}].tone bad")
         if "url" in n and not ok_url(n["url"]): errs.append(f"news[{i}].url not a plain https article link")
+        if n.get("points") is not None and not (isinstance(n["points"], list) and 2 <= len(n["points"]) <= 6): errs.append(f"news[{i}].points needs 2-6 short lines")
+        zn = (d.get("zh") or {}).get("news") or []
+        if n.get("points") and i < len(zn) and len(zn[i].get("points") or []) != len(n["points"]): errs.append(f"zh.news[{i}].points count differs")
     for i, u in enumerate(d.get("unconfirmed", [])):
         if "url" in u and not ok_url(u["url"]): errs.append(f"unconfirmed[{i}].url bad")
     for grp in ("on_sale", "coming"):

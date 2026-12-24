@@ -29,7 +29,7 @@ DICT = {
     "Gross margin": "毛利率", "Q4 revenue guide": "第四季营收指引", "Foundry operating loss": "代工业务经营亏损",
     "Outside foundry revenue": "外部代工营收", "18A share of PC chip revenue": "18A 占 PC 芯片营收比例",
     "Policy": "政策", "Sector": "板块", "Intel": "英特尔", "Dates": "日期", "Legal": "法律", "Foundry": "代工",
-    "Packaging": "封装", "Price": "股价", "Ownership": "股权", "Earnings": "财报", "Product": "产品",
+    "Packaging": "封装", "Customers": "客户", "CEO": "CEO", "Rivals": "竞争对手", "Hot": "热点", "Foundry & customers": "代工与客户", "Price": "股价", "Ownership": "股权", "Earnings": "财报", "Product": "产品",
 }
 WD = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
 
@@ -100,6 +100,17 @@ def cosel(P, cur="INTC"):
     o = "".join(f'<option value="{e(u)}"{" selected" if t == cur else ""}>{e(n)} ({t})' + ("" if n == z else f" · {e(z)}") + "</option>"
                 for t, n, z, u in opts)
     return f'<select class="cosel" aria-label="Company" onchange="location.href=this.value">{o}</select>'
+
+
+
+def points_html(n, nz):
+    """Key points list for a news pop-up (own-words summary), both languages."""
+    en = n.get("points") or []
+    if not en: return ""
+    zh = (nz or {}).get("points") or []
+    li = "".join(f'<li>{T(p, zh[i] if i < len(zh) else None)}</li>' for i, p in enumerate(en))
+    return (f'<div class="label" style="margin-top:12px">{T("Key points","要点")}</div>'
+            f'<ul class="kp">{li}</ul>')
 
 
 def T(en, zh=None):
@@ -259,7 +270,7 @@ def render(d, rows, current_id, has_charts, built, ctx=None, P=""):
         news += (f'<a class="card ncard" href="#news-{i}"><span class="pill p-{e(n.get("tone","neu"))}">{tag}</span>'
                  f'<div class="nt">{title}</div><div class="body ntext">{text}</div>'
                  f'<div class="more">{T("Read more ›","查看详情 ›")}</div></a>')
-        extra = f'<div class="mb" style="margin-top:10px">{T(detail, nz.get("detail"))}</div>' if detail else ""
+        extra = (f'<div class="mb" style="margin-top:10px">{T(detail, nz.get("detail"))}</div>' if detail else "") + points_html(n, nz)
         modals += (f'<div class="modal" id="news-{i}" role="dialog" aria-modal="true"><div class="sheet">'
                    f'<a class="x" href="#_" aria-label="Close">×</a><span class="pill p-{e(n.get("tone","neu"))}">{tag}</span>'
                    f'<div class="mt">{title}</div><div class="mb">{text}</div>{extra}'
