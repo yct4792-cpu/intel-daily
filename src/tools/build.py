@@ -113,6 +113,36 @@ def points_html(n, nz):
             f'<ul class="kp">{li}</ul>')
 
 
+def call_modal(mid, c, cz, price, P=""):
+    """Pop-up for one analyst call: who, when, rating, target, reasons, link. c = call dict, cz = its zh dict."""
+    cz = cz or {}
+    tgt = c.get("target")
+    up = f' · {pct(round((tgt/price-1)*100))} {T("vs the price","较股价")}' if isinstance(tgt, (int, float)) and price else ""
+    rows = [(T("Firm","机构"), T(c.get("firm",""), cz.get("firm"))), (T("Analyst","分析师"), T(c.get("analyst",""), cz.get("analyst"))),
+            (T("Rating","评级"), T(c.get("rating",""), cz.get("rating"))), (T("Target","目标价"), (f"${tgt:,.0f}" if isinstance(tgt,(int,float)) else "") + up),
+            (T("Change","变化"), T(c.get("change",""), cz.get("change"))), (T("Date","日期"), T(c.get("date",""), cz.get("date")))]
+    rows = "".join(f'<div class="row"><span>{k}</span><b style="text-align:right">{v}</b></div>' for k, v in rows if v)
+    why = c.get("why") or []; zw = cz.get("why") or []
+    wl = ("<div class=\"label\" style=\"margin-top:12px\">" + T("Why they say it","理由") + "</div><ul class=\"kp\">" +
+          "".join(f'<li>{T(w, zw[i] if i < len(zw) else None)}</li>' for i, w in enumerate(why)) + "</ul>") if why else ""
+    note = f'<div class="mb" style="margin-top:10px">{T(c["note"], cz.get("note"))}</div>' if c.get("note") else ""
+    return (f'<div class="modal" id="{mid}" role="dialog" aria-modal="true"><div class="sheet"><a class="x" href="#_" aria-label="Close">×</a>'
+            f'<span class="pill p-neu">🏦 {T("Analyst call","分析师观点")}</span><div class="mt">{T(c.get("label") or c.get("firm",""), cz.get("label") or cz.get("firm"))}</div>'
+            f'{rows}{note}{wl}<div class="meta small">{T("Source","来源")}: {e(c.get("source",""))}<br>{T("Check the source before acting on it.","采取行动前请先核对原始来源。")}</div>'
+            f'<div class="mbtns">{link_btn(c.get("url"))}<a href="#_" class="sbtn">{T("Close","关闭")}</a></div></div></div>')
+
+
+def my_view_card(v, vz):
+    """Claude's own read on the analyst targets (labelled as such)."""
+    if not v: return ""
+    vz = vz or {}
+    pts = v.get("points") or []; zp = vz.get("points") or []
+    li = "".join(f'<li>{T(p, zp[i] if i < len(zp) else None)}</li>' for i, p in enumerate(pts))
+    return (f'<div class="card" style="border-left:5px solid var(--blue)"><h2>🧠 {T("My view on the targets","我对目标价的看法")}</h2>'
+            f'<div class="body">{T(v.get("text",""), vz.get("text"))}</div>' + (f'<ul class="kp">{li}</ul>' if li else "") +
+            f'<div class="small" style="margin-top:8px">{T("This is Claude\'s own read of the analyst calls, not advice.","这是 Claude 对分析师观点的个人解读，不构成投资建议。")}</div></div>')
+
+
 def T(en, zh=None):
     """Both languages; CSS shows one. Falls back to the fixed dictionary, then to English."""
     en = "" if en is None else str(en)
@@ -290,9 +320,18 @@ def render(d, rows, current_id, has_charts, built, ctx=None, P=""):
                    f'<div class="mbtns">{link_btn(u.get("url"))}<a href="#_" class="sbtn">{T("Close","关闭")}</a></div></div></div>')
     unconf = unconf or f'<div class="small" style="margin-top:8px">{T("Nothing unconfirmed in this edition.","本期没有未经证实的消息。")}</div>'
     tmax = max(max(v for _, v in d["targets"]), price) * 1.07
-    targets = "".join(
-        f'<div class="tg"><span>{T(k)}</span><div class="track"><div class="fill" style="width:{v/tmax*100:.1f}%;background:var(--{tone(v-price)})"></div><i class="pm" style="left:{price/tmax*100:.1f}%"></i></div><b class="{tone(v-price)}">${v:g} · {pct(round((v/price-1)*100))}</b></div>'
-        for k, v in d["targets"])
+    tnotes = d.get("target_notes") or []; ztn = z.get("target_notes") or []
+    targets = ""
+    for i, (k, v) in enumerate(d["targets"]):
+        row = (f'<span>{T(k)}</span><div class="track"><div class="fill" style="width:{v/tmax*100:.1f}%;background:var(--{tone(v-price)})"></div><i class="pm" style="left:{price/tmax*100:.1f}%"></i></div><b class="{tone(v-price)}">${v:g} · {pct(round((v/price-1)*100))}{" ›" if i < len(tnotes) and tnotes[i] else ""}</b>')
+        if i < len(tnotes) and tnotes[i]:
+            c = dict(tnotes[i]); c.setdefault("target", v); c.setdefault("label", k)
+            targets += f'<a class="tg tga" href="#tgt-{i}">{row}</a>'
+            modals += call_modal(f"tgt-{i}", c, ztn[i] if i < len(ztn) else {}, price)
+        else:
+            targets += f'<div class="tg">{row}</div>'
+    if tnotes:
+        targets += f'<div class="small" style="margin-top:6px;color:var(--blue)">{T("Tap a row to see who set the target and why.","点击任意一行，查看目标价出自谁、理由是什么。")}</div>'
     rt = d["ratings"]; rtot = sum(rt.values()) or 1
     rcol = {"Strong Buy": "#0a7a33", "Buy": "var(--up)", "Hold": "#8a94a6", "Sell": "var(--down)", "Strong Sell": "#a01818"}
     rbar = "".join(f'<div style="width:{n/rtot*100:.1f}%;background:{rcol.get(k,"#8a94a6")}">{n if n/rtot>0.08 else ""}</div>' for k, n in rt.items() if n)
@@ -328,7 +367,7 @@ def render(d, rows, current_id, has_charts, built, ctx=None, P=""):
         "SUP_TEXT": T(lv["support_text"], z.get("support_text")), "RES_TEXT": T(lv["resistance_text"], z.get("resistance_text")),
         "CANDLE": T(d["candle_note"], z.get("candle_note")), "AVGS": avgs,
         "NEWS": news, "MODALS": modals, "UNCONF": unconf, "TARGETS": targets, "RBAR": rbar, "RPILLS": rpills, "RTOT": str(rtot),
-        "ANOTE": T(d["analyst_note"], z.get("analyst_note")), "FPERIOD": T(d["fundamentals_period"], z.get("fundamentals_period")),
+        "ANOTE": T(d["analyst_note"], z.get("analyst_note")), "MYVIEW": my_view_card(d.get("my_view"), z.get("my_view")), "FPERIOD": T(d["fundamentals_period"], z.get("fundamentals_period")),
         "FUNDS": funds, "FNOTE": T(d["fundamentals_note"], z.get("fundamentals_note")),
         "CATS": cats, "HIST": hist, "ARCHIVE": archive, "COUNT": str(len(rows)), "SOURCES": e(d["sources"]), "BUILT": built,
         "BANNER": banner, "CUR_ID": e(current_id), "P": P, "COSEL": cosel(P), "ABOUT": intel_about(),

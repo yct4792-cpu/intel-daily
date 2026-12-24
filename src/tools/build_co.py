@@ -151,8 +151,19 @@ def page(d, weeks, cur_week):
     rows = [(k, a.get(f)) for k, f in (("Street high", "high"), ("Consensus", "consensus_target"), ("Street low", "low")) if isinstance(a.get(f), (int, float))]
     tg = ""
     if rows and price:
-        tmax = max([v for _, v in rows] + [price]) * 1.07
+        tmax = max([v for _, v in rows] + [price] + [x.get("target") for x in (a.get("calls") or []) if isinstance(x.get("target"), (int, float))]) * 1.07
         tg = "".join(f'<div class="tg"><span>{T(k)}</span><div class="track"><div class="fill" style="width:{v/tmax*100:.1f}%;background:var(--{tone(v-price)})"></div><i class="pm" style="left:{price/tmax*100:.1f}%"></i></div><b class="{tone(v-price)}">${v:,.0f} · {pct(round((v/price-1)*100))}</b></div>' for k, v in rows)
+    calls = a.get("calls") or []; zcalls = z.get("analyst_calls") or []
+    callrows = ""
+    for i, x in enumerate(calls):
+        v = x.get("target")
+        if not isinstance(v, (int, float)) or not price: continue
+        tmax = tmax if rows else max(v, price) * 1.07
+        callrows += (f'<a class="tg tga" href="#call-{i}"><span>{e(x.get("firm",""))}</span><div class="track"><div class="fill" style="width:{min(v/tmax,1)*100:.1f}%;background:var(--{tone(v-price)})"></div><i class="pm" style="left:{price/tmax*100:.1f}%"></i></div><b class="{tone(v-price)}">${v:,.0f} · {pct(round((v/price-1)*100))} ›</b></a>')
+        modals += B.call_modal(f"call-{i}", x, zcalls[i] if i < len(zcalls) else {}, price)
+    if callrows:
+        tg += (f'<div class="label" style="margin-top:12px">{T("Recent calls","近期分析师观点")}</div>{callrows}'
+               f'<div class="small" style="margin-top:6px;color:var(--blue)">{T("Tap a firm to see who set the target and why.","点击机构，查看目标价出自谁、理由是什么。")}</div>')
     rt = {k: v for k, v in (a.get("ratings") or {}).items() if isinstance(v, int) and v > 0}; rtot = sum(rt.values())
     rcol = {"Strong Buy": "#0a7a33", "Buy": "var(--up)", "Hold": "#8a94a6", "Sell": "var(--down)", "Strong Sell": "#a01818"}
     rbar = "".join(f'<div style="width:{n/rtot*100:.1f}%;background:{rcol.get(k,"#8a94a6")}">{n if n/rtot>0.08 else ""}</div>' for k, n in rt.items()) if rtot else ""
@@ -224,6 +235,7 @@ def page(d, weeks, cur_week):
 {f'<div class="card"><h2>🏦 {T("Targets vs the brief price","目标价对比周报股价")}</h2>{tg}<div class="small" style="margin-top:8px">{T("Black line = the brief price.","黑线＝周报股价。")}</div></div>' if tg else ""}
 {ratings}
 <div class="card"><div class="body">{T(a.get("note",""), z.get("analyst_note"))}</div></div>
+{B.my_view_card(a.get("my_view"), z.get("my_view"))}
 </section>
 <section class="panel" id="p5">
 {PB["ABOUT"]}

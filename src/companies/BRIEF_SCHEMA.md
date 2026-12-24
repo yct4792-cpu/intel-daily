@@ -32,7 +32,14 @@ Links: only the article's own https URL as the search result listed it (no googl
  "unconfirmed": [ {"text": "Single-source rumour, 1 sentence", "source": "Site", "url": "https://..."} ],  // 0 to 3
  "analysts": {"consensus_target": 250.0, "high": 350.0, "low": 150.0,
               "ratings": {"Strong Buy": 0, "Buy": 50, "Hold": 5, "Sell": 1},   // counts, any keys of Strong Buy/Buy/Hold/Sell/Strong Sell
-              "note": "1-2 sentences on recent rating/target changes, with firm names."},
+              "note": "1-2 sentences on recent rating/target changes, with firm names.",
+              "calls": [                // 3-6 named analyst calls, newest first; each opens a pop-up in the app
+                {"firm": "Wells Fargo", "analyst": "Name or null", "rating": "Overweight", "target": 250.0,
+                 "change": "Raised to $250 from $220", "date": "18 Dec 2026",
+                 "why": ["2-4 short own-words reasons the firm gave"], "source": "Site", "url": "https://..."}
+              ],
+              "my_view": {"text": "2-3 sentences: Claude's own read of what the targets and recent calls say (labelled in the app as Claude's view, not advice)",
+                          "points": ["what could push targets up", "what could push them down", "what to expect meanwhile"]}},
  "fundamentals_period": "Q3 FY2027 (reported 19 Nov 2026)",
  "fundamentals": [ ["Revenue", "$57.0B (+62% y/y)", "Bullish"], ["Gross margin", "73.6%", "Neutral"] ],  // 4 to 6 rows
  "products": {
@@ -45,7 +52,9 @@ Links: only the article's own https URL as the search result listed it (no googl
    "headline": "", "tldr": "", "short_term_text": "", "long_term_text": "", "levels_text": "",
    "news": [ {"tag": "", "title": "", "text": "", "detail": "", "points": [""]} ],
    "unconfirmed": [ "" ],
-   "analyst_note": "", "fundamentals_period": "", "fundamentals_labels": [ "" ],
+   "analyst_note": "", "analyst_calls": [ {"firm": "", "rating": "", "change": "", "date": "", "why": [""], "note": ""} ],
+   "my_view": {"text": "", "points": [""]},
+   "fundamentals_period": "", "fundamentals_labels": [ "" ],
    "products": {"on_sale": [ {"kind": "", "what": "", "date": ""} ], "coming": [ {"kind": "", "status": "", "what": "", "date": ""} ]},
    "catalysts": [ ["", ""] ]
  }

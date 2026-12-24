@@ -44,16 +44,16 @@ def main():
     def ok_url(u):
         return (isinstance(u, str) and re.fullmatch(r"https://[A-Za-z0-9.-]+\.[A-Za-z]{2,}(/[^\s\"<>']*)?", u)
                 and not re.search(r"(^|\.)(google\.com|bit\.ly|t\.co|lnkd\.in)$", u.split("/")[2]))
-    for key in ("news", "unconfirmed"):
+    for key in ("news", "unconfirmed", "target_notes"):
         for it in d.get(key, []):
             if "url" in it and not ok_url(it["url"]):
                 sys.exit(f"bad url in {key}: use the article's own https link (no Google redirect)")
     rest = json.loads(json.dumps(d))
-    for key in ("news", "unconfirmed"):
+    for key in ("news", "unconfirmed", "target_notes"):
         for it in rest.get(key, []):
             it.pop("url", None)
     if re.search(r"https?://", json.dumps(rest)):
-        sys.exit("edition.json holds a web link outside news/unconfirmed url fields")
+        sys.exit("edition.json holds a web link outside news/unconfirmed/target_notes url fields")
     has = 0
     if charts:
         dest = app / "img" / d["id"]; dest.mkdir(parents=True, exist_ok=True)

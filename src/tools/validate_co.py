@@ -39,6 +39,13 @@ def check(path):
             for k in ("name", "kind", "what", "date", "src"):
                 if not p.get(k): errs.append(f"products.{grp}[{i}] missing {k}")
             if "url" in p and not ok_url(p["url"]): errs.append(f"products.{grp}[{i}].url bad")
+    calls = (d.get("analysts") or {}).get("calls") or []
+    for i, c in enumerate(calls):
+        for k in ("firm", "target", "date", "why", "source"):
+            if not c.get(k): errs.append(f"analysts.calls[{i}] missing {k}")
+        if "url" in c and not ok_url(c["url"]): errs.append(f"analysts.calls[{i}].url bad")
+    if calls and len((d.get("zh") or {}).get("analyst_calls") or []) != len(calls): errs.append("zh.analyst_calls count differs")
+    if not (d.get("analysts") or {}).get("my_view"): errs.append("analysts.my_view missing (Claude's own read of the targets)")
     for r in d["fundamentals"]:
         if len(r) != 3 or r[2] not in VIEWS: errs.append(f"fundamentals row bad: {r}")
     # links only in url fields

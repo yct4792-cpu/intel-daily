@@ -451,6 +451,157 @@
     "2027年1月28日",
     "第四季财报"
    ]
+  ],
+  "target_notes": [
+   {
+    "firm": "Cantor Fitzgerald（6月观点）",
+    "rating": "中性",
+    "change": "2026年6月29日从90美元上调至150美元；12月16日下调至60美元",
+    "date": "2026年6月29日",
+    "note": "这个150美元的“最高目标价”似乎已经过时：给出它的 Cantor 已在12月16日把目标价降到60美元。没有找到其他150美元的目标价，所以目前真正的最高价可能更低。",
+    "why": [
+     "6月时：AI支出看起来是长期多年的芯片周期。",
+     "Muse 认为英特尔在AI算力和以CPU为主的AI推理上占优。",
+     "晶圆供应紧张和美国回流补贴被视为利好英特尔。"
+    ]
+   },
+   {
+    "firm": "共识价（分析师平均）",
+    "analyst": "约43位分析师",
+    "rating": "大多为持有（43位中28位）",
+    "change": "随着旧的较高目标价被下调而下降",
+    "date": "最新简报",
+    "note": "简报采用约89美元。12月23日的一个跟踪网站显示已降至约85美元。平均值变化慢，所以落后于近期下调。",
+    "why": [
+     "许多目标价是在2026年年中英特尔股价高得多时设定的。",
+     "近期下调（美银、Cantor、富国）正在拉低平均值。",
+     "43位分析师中只有14位给出买入或强力买入。"
+    ]
+   },
+   {
+    "firm": "美国银行",
+    "analyst": "报道未提及姓名",
+    "rating": "中性",
+    "change": "从80美元下调至60美元",
+    "date": "2026年12月14日",
+    "why": [
+     "是近期跟踪到的目标价中降幅最大的。",
+     "报道称美银是在重设预期，而不是追随股价下跌。",
+     "没有公布详细理由。"
+    ]
+   },
+   {
+    "firm": "Cantor Fitzgerald",
+    "rating": "中性",
+    "change": "从90美元下调至60美元",
+    "date": "2026年12月16日",
+    "why": [
+     "预计2027年初芯片股震荡，从2027年第二季开始强劲反弹。",
+     "认为2026年的下跌是周期中段的调整。",
+     "仍相信AI基础设施支出会持续到2028-2029年。"
+    ]
+   },
+   {
+    "firm": "富国银行",
+    "rating": "同等权重",
+    "change": "从80美元下调至50美元",
+    "date": "2026年12月17日",
+    "why": [
+     "是其2027年展望中对10家芯片公司目标价下调的一部分。",
+     "认为芯片股可能继续反弹，但对2028年的能见度很低。",
+     "没有给出针对英特尔的具体理由。"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "真正有用的信号是最新的观点，而不是平均值。12月的三个目标价（50–60美元）都接近今天的58美元，且都是中性评级，说明最近研究过英特尔的分析师认为它在证明代工和AI芯片计划之前，估值大致合理。89美元的平均价和150美元的最高价已经过时，可能会继续下移。",
+   "points": [
+    "可能推高目标价：公布14A代工客户、中国AI芯片订单在出口法案下得以保留、1月28日第四季财报好于担忧。",
+    "可能拉低目标价：法案被签署、代工亏损扩大，或毛利率低于第四季38%的指引。",
+    "在这些事情发生之前，预计股价会围绕50–60美元的目标价波动。"
+   ]
+  }
+ },
+ "target_notes": [
+  {
+   "firm": "Cantor Fitzgerald (June call)",
+   "analyst": "C.J. Muse",
+   "rating": "Neutral",
+   "change": "Raised to $150 from $90 on 29 Jun 2026; cut to $60 on 16 Dec",
+   "date": "29 Jun 2026",
+   "note": "This $150 'Street high' looks out of date: the firm behind it, Cantor, cut its target to $60 on 16 Dec. No other $150 target was found, so the real current high is probably lower.",
+   "why": [
+    "June: AI spending looked like a long multi-year chip cycle.",
+    "Muse saw Intel gaining in AI compute and CPU-led AI inference.",
+    "Tight wafer supply and US reshoring money were seen as helping Intel."
+   ],
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/06/29/wall-street-just-supersized-its-price-target-on-intel-is-the-stock-still-too-cheap-2/"
+  },
+  {
+   "firm": "Consensus (average of analysts)",
+   "analyst": "About 43 analysts",
+   "rating": "Mostly Hold (28 of 43)",
+   "change": "Falling as old, higher targets are cut",
+   "date": "Latest brief",
+   "note": "The brief uses about $89. A tracker on 23 Dec showed it dropping to about $85. Averages move slowly, so they lag the recent cuts.",
+   "why": [
+    "Many targets were set in mid-2026 when Intel traded far higher.",
+    "Recent cuts (BofA, Cantor, Wells Fargo) are pulling the average down.",
+    "Only 14 of 43 analysts rate it Buy or Strong Buy."
+   ],
+   "source": "Tradingpedia",
+   "url": "https://www.tradingpedia.com/2026/12/23/intc-hovers-near-57-consensus-target-drops-to-85/"
+  },
+  {
+   "firm": "Bank of America",
+   "analyst": "Not named in the reports",
+   "rating": "Neutral",
+   "change": "Cut to $60 from $80",
+   "date": "14 Dec 2026",
+   "why": [
+    "The biggest recent cut among the targets tracked.",
+    "Reports say BofA is resetting expectations rather than chasing the falling price.",
+    "No detailed reasons were published."
+   ],
+   "source": "Tradingpedia",
+   "url": "https://www.tradingpedia.com/2026/12/15/intel-slides-as-target-cut-hits-fragile-technical-setup/"
+  },
+  {
+   "firm": "Cantor Fitzgerald",
+   "analyst": "C.J. Muse",
+   "rating": "Neutral",
+   "change": "Cut to $60 from $90",
+   "date": "16 Dec 2026",
+   "why": [
+    "Expects a choppy start to 2027 for chip stocks, then a strong recovery from Q2 2027.",
+    "Sees the 2026 sell-off as a mid-cycle correction.",
+    "Still believes AI infrastructure spending runs through 2028-2029."
+   ],
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/16/intel-climbs-3-despite-cantor-fitzgerald-cutting-its-price-target-to-60-from-90-as-chip-stocks-rally-on-trumps-china-talks/"
+  },
+  {
+   "firm": "Wells Fargo",
+   "analyst": "Joseph Quatrochi",
+   "rating": "Equal Weight",
+   "change": "Cut to $50 from $80",
+   "date": "17 Dec 2026",
+   "why": [
+    "Part of target cuts across 10 chip companies in its 2027 outlook.",
+    "Says chip stocks may keep bouncing, but it can see little into 2028.",
+    "No Intel-specific reason was given."
+   ],
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/17/intel-climbs-6-on-a-nikkei-report-of-a-toray-chip-packaging-deal-despite-wells-fargo-cutting-its-price-target-to-50/"
+  }
+ ],
+ "my_view": {
+  "text": "The useful signal is the newest calls, not the average. All three December targets ($50–60) sit close to today's $58 and all carry neutral ratings, so the analysts who looked most recently see Intel as roughly fairly priced until it proves its foundry and AI-chip plans. The $89 average and the $150 high are stale and will likely keep drifting down.",
+  "points": [
+   "Could push targets up: named 14A foundry customers, China AI-chip orders surviving the export bill, a better-than-feared Q4 on 28 Jan.",
+   "Could push them down: the bill being signed, a bigger foundry loss, or weaker margins than the 38% Q4 guide.",
+   "Until one of those happens, expect the stock to trade around these $50–60 targets."
   ]
  }
 }
