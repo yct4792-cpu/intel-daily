@@ -1,0 +1,553 @@
+{
+ "id": "2027-01-01-am",
+ "date": "2027-01-01",
+ "session": "AM",
+ "short_headline": "2026 ends at $55.52, worst quarter since 1980",
+ "edition": "Fri 1 Jan 2027 · AM",
+ "price": 55.52,
+ "change_pct": -1.9,
+ "close_line": "Close Thu 31 Dec 2026 · open $56.30 · range $54.79–$56.77 · vol 57M",
+ "range_52w": "$36.87 – $142.35",
+ "returns": [
+  [
+   "1 week",
+   -4
+  ],
+  [
+   "1 month",
+   -11
+  ],
+  [
+   "3 months",
+   -54
+  ],
+  [
+   "1 year",
+   50
+  ]
+ ],
+ "short_term": {
+  "view": "Bearish",
+  "text": "Three lower closes and an intraday break of $55.4 point to a test of support early in January. A daily close below $55.4 would target $51. New-year buying could still bounce it; a close back above the 20-day ($56.57) would ease the pressure."
+ },
+ "long_term": {
+  "view": "Bearish",
+  "text": "Price is far below the 200-day ($89.04), and the 50-day ($62.07, still falling) is below the 200-day, a \"death cross\". The export law, effective today, limits Intel's China AI-chip upside. The bull case rests on 18A and 14A winning outside foundry customers and on data centre CPUs. Q4 results on 28 Jan are the next proof point."
+ },
+ "levels": {
+  "low": 50,
+  "high": 62,
+  "support": [
+   51,
+   55.4
+  ],
+  "resistance": [
+   59.3,
+   61.5
+  ],
+  "support_text": "$55.4 was pierced intraday but held at the close; below it is $51 (17–18 Dec lows).",
+  "resistance_text": "Resistance is $59.3, then $61.5."
+ },
+ "candle_note": "Thursday was red: open $56.30, high $56.77, low $54.79 (a two-week low), close $55.52 on 57M shares. That is three red days in a row, below the 5-day ($57.02) and 20-day ($56.57) averages.",
+ "averages": [
+  [
+   "5-day",
+   57.02
+  ],
+  [
+   "20-day",
+   56.57
+  ],
+  [
+   "50-day",
+   62.07
+  ],
+  [
+   "200-day",
+   89.04
+  ]
+ ],
+ "targets": [
+  [
+   "Street high",
+   150
+  ],
+  [
+   "Consensus",
+   87
+  ],
+  [
+   "BofA",
+   60
+  ],
+  [
+   "Cantor",
+   60
+  ],
+  [
+   "Wells Fargo",
+   50
+  ]
+ ],
+ "ratings": {
+  "Strong Buy": 1,
+  "Buy": 13,
+  "Hold": 28,
+  "Sell": 1
+ },
+ "fundamentals_period": "Q3 2026, reported 30 Oct",
+ "fundamentals": [
+  [
+   "Q3 revenue",
+   "$16.5B",
+   "Bullish"
+  ],
+  [
+   "Adjusted EPS (guide $0.38)",
+   "$0.52",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "44.1%",
+   "Neutral"
+  ],
+  [
+   "Q4 revenue guide",
+   "$15–16B",
+   "Neutral"
+  ],
+  [
+   "Foundry operating loss",
+   "−$1.9B",
+   "Bearish"
+  ],
+  [
+   "Outside foundry revenue",
+   "$411M",
+   "Bearish"
+  ],
+  [
+   "18A share of PC chip revenue",
+   "~33%",
+   "Bullish"
+  ]
+ ],
+ "fundamentals_note": "The Q4 guide includes about $300M lost to an incident at Fab 28 in Israel.",
+ "target_notes": [
+  {
+   "firm": "Cantor Fitzgerald (June call)",
+   "analyst": "C.J. Muse",
+   "rating": "Neutral",
+   "change": "Raised to $150 from $90 on 29 Jun 2026; cut to $60 on 16 Dec",
+   "date": "29 Jun 2026",
+   "note": "This $150 'Street high' looks out of date: Cantor, the firm behind it, cut its target to $60 on 16 Dec. Simply Wall St (26 Dec) lists Evercore ISI at $131 and New Street at $125, so the real current high is probably lower than $150.",
+   "why": [
+    "June: AI spending looked like a long multi-year chip cycle.",
+    "Muse saw Intel gaining in AI compute and CPU-led AI inference.",
+    "Tight wafer supply and US reshoring money were seen as helping Intel."
+   ],
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/06/29/wall-street-just-supersized-its-price-target-on-intel-is-the-stock-still-too-cheap-2/"
+  },
+  {
+   "firm": "Consensus (average of analysts)",
+   "analyst": "About 43 analysts",
+   "rating": "Mostly Hold (28 of 43)",
+   "change": "Falling as old, higher targets are cut",
+   "date": "Latest brief",
+   "note": "The brief now uses about $87 (fair-value estimate $86.81, down from $88.71). A different tracker on 23 Dec showed about $85. Averages move slowly, so they lag the recent cuts.",
+   "why": [
+    "Many targets were set in mid-2026 when Intel traded far higher.",
+    "Recent cuts (BofA, Cantor, Wells Fargo) are pulling the average down.",
+    "Only 14 of 43 analysts rate it Buy or Strong Buy."
+   ],
+   "source": "Simply Wall St via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-gets-fair-170757526.html"
+  },
+  {
+   "firm": "Bank of America",
+   "analyst": "Not named in the reports",
+   "rating": "Neutral",
+   "change": "Cut to $60 from $80",
+   "date": "14 Dec 2026",
+   "why": [
+    "The biggest recent cut among the targets tracked.",
+    "Reports say BofA is resetting expectations rather than chasing the falling price.",
+    "No detailed reasons were published."
+   ],
+   "source": "Tradingpedia",
+   "url": "https://www.tradingpedia.com/2026/12/15/intel-slides-as-target-cut-hits-fragile-technical-setup/"
+  },
+  {
+   "firm": "Cantor Fitzgerald",
+   "analyst": "C.J. Muse",
+   "rating": "Neutral",
+   "change": "Cut to $60 from $90",
+   "date": "16 Dec 2026",
+   "why": [
+    "Expects a choppy start to 2027 for chip stocks, then a strong recovery from Q2 2027.",
+    "Sees the 2026 sell-off as a mid-cycle correction.",
+    "Still believes AI infrastructure spending runs through 2028-2029."
+   ],
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/16/intel-climbs-3-despite-cantor-fitzgerald-cutting-its-price-target-to-60-from-90-as-chip-stocks-rally-on-trumps-china-talks/"
+  },
+  {
+   "firm": "Wells Fargo",
+   "analyst": "Joseph Quatrochi",
+   "rating": "Equal Weight",
+   "change": "Cut to $50 from $80",
+   "date": "17 Dec 2026",
+   "why": [
+    "Part of target cuts across 10 chip companies in its 2027 outlook.",
+    "Says chip stocks may keep bouncing, but it can see little into 2028.",
+    "No Intel-specific reason was given."
+   ],
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/17/intel-climbs-6-on-a-nikkei-report-of-a-toray-chip-packaging-deal-despite-wells-fargo-cutting-its-price-target-to-50/"
+  }
+ ],
+ "analyst_note": "The average fair-value estimate eased to $86.81 from $88.71. Several banks have cut targets sharply; others still back the data centre and foundry story. Recent targets: Wells Fargo $50, Cantor and BofA $60. Intel trades just below the $60 targets.",
+ "sources": "Yahoo Finance, Admiral Markets, 24/7 Wall St., Benzinga, JKN, IG News, GuruFocus, Invezz",
+ "my_view": {
+  "text": "The trend is still down and $55.4 is the first test of 2027. At $55.52 the stock is between the $50 and $60 December targets. The business case still waits on named foundry customers and the 28 Jan report.",
+  "points": [
+   "Could help: a named 14A customer, solid CES products, a better-than-feared Q4.",
+   "Could hurt: a close below $55.4, higher rates, AMD taking more server share.",
+   "A RosaicLabs deal would need scrutiny given Tan's ties to it."
+  ]
+ },
+ "zh": {
+  "short_headline": "2026年收于 $55.52，1980年以来最差季度",
+  "close_line": "12月31日（周四）收盘 · 开盘 $56.30 · 区间 $54.79–$56.77 · 成交 5700万股",
+  "headline": "新年快乐：2026年收官。英特尔年末收于 $55.52（-1.9%），盘中下探 $54.79，收盘略高于 $55.4 支撑。全年上涨约50%，但第四季下跌约54%。美股今日休市，出口法令生效。",
+  "tldr": "支撑承压。英特尔盘中短暂跌破 $55.4（最低 $54.79），收于 $55.52，低于5日（$57.02）和20日（$56.57）均线。日收盘跌破 $55.4 将打开 $51；守住则区间上看 $59.3。长期仍在50日（$62.07）和200日（$89.04）均线之下，偏空。",
+  "short_term_text": "连续三日收低，加上盘中跌破 $55.4，预示1月初将测试支撑。日收盘跌破 $55.4 目标看 $51。新年买盘仍可能带来反弹；重回20日均线（$56.57）之上可缓解压力。",
+  "long_term_text": "股价远低于200日均线（$89.04），50日均线（$62.07，仍在下行）在200日均线之下，形成“死亡交叉”。今日生效的出口法令限制了英特尔的中国AI芯片上行空间。看涨逻辑取决于18A和14A赢得外部代工客户以及数据中心CPU。1月28日第四季财报是下一个验证点。",
+  "support_text": "$55.4 盘中被击穿但收盘守住；其下为 $51（12月17–18日低点）。",
+  "resistance_text": "阻力位 $59.3，其次 $61.5。",
+  "candle_note": "周四收阴：开盘 $56.30，最高 $56.77，最低 $54.79（两周低点），收于 $55.52，成交5700万股。连续三根阴线，低于5日（$57.02）和20日（$56.57）均线。",
+  "news": [
+   {
+    "tag": "价格",
+    "title": "英特尔结束至少1980年以来最差季度",
+    "text": "英特尔2026年收于 $55.52，第四季从9月底的 $120.23 下跌约54%。大部分跌幅源于10月30日指引不及预期。全年仍上涨约50%。",
+    "detail": "为何重要：市场重新评估了愿意为转型支付的价格。",
+    "points": [
+     "第四季约 -54%。",
+     "2026全年约 +50%。",
+     "10月30日单日下跌28.6%。"
+    ]
+   },
+   {
+    "tag": "政策",
+    "title": "出口法令今日生效",
+    "text": "自1月1日起，每笔对华先进AI芯片销售都需许可证，并须至少提前15天通知国会。特朗普让该法案不经签字成为法律。",
+    "detail": "为何重要：它限制了英特尔在中国能做多少AI芯片生意。",
+    "points": [
+     "2027年1月1日起生效。",
+     "每笔对华先进AI芯片销售都需许可证。",
+     "须至少提前15天通知国会。"
+    ]
+   },
+   {
+    "tag": "公司",
+    "title": "现金流转正前，英特尔宜持有",
+    "text": "24/7 Wall St. 认为股价在 $55–60 区间的英特尔宜持有：转型需要明确的自由现金流信号，而CFO警告称随着资本开支上升，2027年自由现金流不太可能转正。",
+    "detail": "为何重要：自由现金流是投资逻辑中需要关注的要点之一。",
+    "points": [
+     "文章观点：持有。",
+     "需先看到明确的自由现金流信号。",
+     "CFO警告2027年自由现金流不太可能转正。",
+     "资本开支在上升。"
+    ]
+   },
+   {
+    "tag": "CEO",
+    "title": "陈立武称英特尔日后可能收购 RosaicLabs",
+    "text": "GuruFocus 报道，CEO 陈立武表示英特尔日后可能收购 RosaicLabs——一家有141名员工、近期融资约1.5亿美元的数据中心CPU初创公司。尚未公布任何交易。",
+    "detail": "为何重要：这或能加快英特尔CPU研发，但陈立武与该公司的私人关系可能引来审视。",
+    "points": [
+     "尚无交易或价格公布。",
+     "据报 RosaicLabs 的CEO是陈立武的多年好友和投资伙伴。",
+     "据报英特尔讨论过投资。",
+     "英特尔拒绝回答具体问题。"
+    ]
+   },
+   {
+    "tag": "对手",
+    "title": "SemiAnalysis：AMD 的 Venice 在AI代理服务器上可能胜过英特尔",
+    "text": "研究机构 SemiAnalysis 认为，AI代理带来的CPU需求被低估，AMD下一代 Venice 服务器芯片可能胜过英特尔和英伟达的产品。",
+    "detail": "为何重要：数据中心CPU是英特尔看涨逻辑的核心。",
+    "points": [
+     "这是研究机构的看法，并非英特尔或AMD的测试结果。",
+     "x86服务器出货份额：AMD 35.5%，英特尔 64.5%（Mercury Research）。",
+     "一年前为 27.8% 和 72.2%。",
+     "英特尔预计 Diamond Rapids 在2028年的贡献大于2027年。"
+    ]
+   },
+   {
+    "tag": "热点",
+    "title": "芯片股在利率压力下结束2026年",
+    "text": "美债收益率上升、12月美联储会议纪要暗示进一步加息，以及对AI支出的担忧，在12月31日压制了芯片股。美国银行认为该板块见底前可能再跌10–15%。",
+    "detail": "为何重要：英特尔当天下跌部分源于板块和利率因素。",
+    "points": [
+     "英特尔收跌1.86%，英伟达1.33%，AMD 1.41%。",
+     "标普500下跌0.90%。",
+     "盘前10年期美债收益率升破5.14%。",
+     "美银的10–15%是板块风险提示，并非针对英特尔的预测。"
+    ]
+   },
+   {
+    "tag": "热点",
+    "title": "英特尔CES发布会定于1月6日（马来西亚时间）",
+    "text": "英特尔确认将于当地时间1月5日下午3点在拉斯维加斯举行CES旗舰活动，即马来西亚时间1月6日早上7点。主题包括代理式AI和机器人，尚未公布任何产品。",
+    "detail": "为何重要：这是第四季财报前下一个产品消息窗口。",
+    "points": [
+     "马来西亚时间1月6日早上7点。",
+     "主题包括代理式AI和机器人。",
+     "尚未公布产品。",
+     "桌面版 Nova Lake 的时间未经证实。"
+    ]
+   }
+  ],
+  "unconfirmed": [
+   "各媒体对第四季表现的历史比较不一：有称1974年以来最差，有称1980年以来。1974年的说法似乎指单日最差，而非季度。",
+   "有爆料称英特尔因零部件成本取消了下一代 Xe4“Arc Druid”桌面显卡。英特尔未证实；消费级显卡业务占比很小。",
+   "英特尔据报讨论投资的初创公司未经官方证实，交易规模也未证实。在英特尔表态前应视为传闻报道。"
+  ],
+  "analyst_note": "平均公允价值估计从 $88.71 下调至 $86.81。多家银行大幅下调目标价，另一些仍看好数据中心和代工业务。近期目标价：富国 $50，Cantor 和美银 $60。股价略低于 $60 目标价。",
+  "fundamentals_period": "2026年第三季，10月30日公布",
+  "fundamentals_note": "第四季指引已计入以色列 Fab 28 工厂事故造成的约3亿美元损失。",
+  "catalysts": [
+   [
+    "1月4日 周一 晚上10:30",
+    "2027年首个交易日：$55.4 能否守住？（马来西亚时间）"
+   ],
+   [
+    "1月6日 周三 早上7:00",
+    "英特尔CES发布会（马来西亚时间）"
+   ],
+   [
+    "2027年1月12日",
+    "集体诉讼首席原告申请截止"
+   ],
+   [
+    "2027年1月28日",
+    "第四季财报；留意PC和中国业务指引"
+   ]
+  ],
+  "target_notes": [
+   {
+    "firm": "Cantor Fitzgerald（6月观点）",
+    "rating": "中性",
+    "change": "2026年6月29日从90美元上调至150美元；12月16日下调至60美元",
+    "date": "2026年6月29日",
+    "note": "这个150美元的“最高目标价”似乎已经过时：给出它的 Cantor 已在12月16日降到60美元。Simply Wall St（12月26日）列出 Evercore ISI 131美元、New Street 125美元，所以目前真正的最高价可能低于150美元。",
+    "why": [
+     "6月时：AI支出看起来是长期多年的芯片周期。",
+     "Muse 认为英特尔在AI算力和以CPU为主的AI推理上占优。",
+     "晶圆供应紧张和美国回流补贴被视为利好英特尔。"
+    ]
+   },
+   {
+    "firm": "共识价（分析师平均）",
+    "analyst": "约43位分析师",
+    "rating": "大多为持有（43位中28位）",
+    "change": "随着旧的较高目标价被下调而下降",
+    "date": "最新简报",
+    "note": "简报现采用约87美元（公允价值估计86.81美元，原88.71美元）。另一个跟踪网站12月23日显示约85美元。平均值变化慢，所以落后于近期下调。",
+    "why": [
+     "许多目标价是在2026年年中英特尔股价高得多时设定的。",
+     "近期下调（美银、Cantor、富国）正在拉低平均值。",
+     "43位分析师中只有14位给出买入或强力买入。"
+    ]
+   },
+   {
+    "firm": "美国银行",
+    "analyst": "报道未提及姓名",
+    "rating": "中性",
+    "change": "从80美元下调至60美元",
+    "date": "2026年12月14日",
+    "why": [
+     "是近期跟踪到的目标价中降幅最大的。",
+     "报道称美银是在重设预期，而不是追随股价下跌。",
+     "没有公布详细理由。"
+    ]
+   },
+   {
+    "firm": "Cantor Fitzgerald",
+    "rating": "中性",
+    "change": "从90美元下调至60美元",
+    "date": "2026年12月16日",
+    "why": [
+     "预计2027年初芯片股震荡，从2027年第二季开始强劲反弹。",
+     "认为2026年的下跌是周期中段的调整。",
+     "仍相信AI基础设施支出会持续到2028-2029年。"
+    ]
+   },
+   {
+    "firm": "富国银行",
+    "rating": "同等权重",
+    "change": "从80美元下调至50美元",
+    "date": "2026年12月17日",
+    "why": [
+     "是其2027年展望中对10家芯片公司目标价下调的一部分。",
+     "认为芯片股可能继续反弹，但对2028年的能见度很低。",
+     "没有给出针对英特尔的具体理由。"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "趋势仍向下，$55.4 是2027年的第一道考验。$55.52 处于12月给出的 $50 与 $60 目标价之间。基本面仍等待具名代工客户和1月28日财报。",
+   "points": [
+    "利好：公布具名14A客户、CES产品扎实、第四季好于担忧。",
+    "利空：收盘跌破 $55.4、利率走高、AMD继续抢占服务器份额。",
+    "鉴于陈立武与 RosaicLabs 的关系，相关交易需仔细审视。"
+   ]
+  }
+ },
+ "headline": "Happy New Year: 2026 is in the books. Intel ended the year at $55.52 (-1.9%), dipping to $54.79 before closing just above $55.4 support. It is up about 50% for the year but fell about 54% in Q4. US markets are closed today and the export law takes effect.",
+ "tldr": "Support is under pressure. Intel broke briefly below $55.4 (low $54.79) before closing at $55.52, below the 5-day ($57.02) and 20-day ($56.57) averages. A daily close below $55.4 would open $51; holding it keeps the range up to $59.3. Long term stays bearish below the 50-day ($62.07) and 200-day ($89.04) averages.",
+ "news": [
+  {
+   "tag": "Price",
+   "tone": "down",
+   "title": "Intel ends its worst quarter since at least 1980",
+   "text": "Intel closed 2026 at $55.52, down about 54% in Q4 from $120.23 at the end of September. Most of the drop followed the 30 Oct guidance miss. The year still finished up about 50%.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-having-worst-quarter-143733850.html",
+   "detail": "Why it matters: the market has reset what it will pay for the turnaround.",
+   "points": [
+    "Q4: about -54%.",
+    "2026 as a whole: about +50%.",
+    "The stock fell 28.6% on 30 Oct."
+   ]
+  },
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Export law takes effect today",
+   "text": "From 1 Jan, each advanced AI chip sale to China needs a licence, with at least 15 days' notice to Congress. Trump let the bill become law without his signature.",
+   "source": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/chip-export-bill-law-without-signature-chip-stocks",
+   "detail": "Why it matters: it limits how much AI-chip business Intel can do in China.",
+   "points": [
+    "In force from 1 Jan 2027.",
+    "A licence is needed for each advanced AI chip sale to China.",
+    "Congress gets at least 15 days' notice."
+   ]
+  },
+  {
+   "tag": "Company",
+   "tone": "neu",
+   "title": "Hold Intel until cash flow turns",
+   "text": "24/7 Wall St. argues Intel is a hold in the high $50s: the turnaround needs a clear free-cash-flow signal, and the CFO has warned positive free cash flow is unlikely in 2027 as capex climbs.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/30/hold-intel-at-57-even-warren-buffett-would-demand-one-specific-cash-flow-signal-before-turning-this-turnaround-into-a-core-position/",
+   "detail": "Why it matters: free cash flow is one of the things to watch in the thesis.",
+   "points": [
+    "The article's view is Hold.",
+    "It wants a clear free-cash-flow signal first.",
+    "The CFO warned positive free cash flow is unlikely in 2027.",
+    "Capital spending is rising."
+   ]
+  },
+  {
+   "tag": "CEO",
+   "tone": "am",
+   "title": "Tan says Intel could eventually buy RosaicLabs",
+   "text": "GuruFocus reports that CEO Lip-Bu Tan said Intel could eventually acquire RosaicLabs, a 141-person data centre CPU startup that recently raised about $150M. No deal has been announced.",
+   "source": "GuruFocus",
+   "url": "https://gurufocus.com/news/9276574/intc-intel-ceo-hints-at-acquiring-chip-startup-rosaiclabs",
+   "detail": "Why it matters: it could speed up Intel's CPU work, but Tan's personal ties to the startup may draw scrutiny.",
+   "points": [
+    "No deal or price is announced.",
+    "RosaicLabs' CEO is reported to be a longtime friend and investment partner of Tan.",
+    "Intel is reported to have discussed an investment.",
+    "Intel declined to answer specific questions."
+   ]
+  },
+  {
+   "tag": "Rivals",
+   "tone": "down",
+   "title": "SemiAnalysis: AMD's Venice could beat Intel in AI-agent servers",
+   "text": "Research firm SemiAnalysis says demand for CPUs from AI agents is underappreciated and AMD's next Venice server chip could outperform Intel's and Nvidia's offerings.",
+   "source": "GuruFocus",
+   "url": "https://gurufocus.com/news/9277132/amd-venice-cpus-may-beat-nvidia-intel-on-ai-agent-demand",
+   "detail": "Why it matters: data centre CPUs are central to Intel's bull case.",
+   "points": [
+    "This is a research firm's view, not a test result from Intel or AMD.",
+    "x86 server unit share: AMD 35.5%, Intel 64.5% (Mercury Research).",
+    "A year earlier it was 27.8% and 72.2%.",
+    "Intel expects Diamond Rapids to matter more in 2028 than 2027."
+   ]
+  },
+  {
+   "tag": "Hot",
+   "tone": "down",
+   "title": "Chip stocks ended 2026 under rate pressure",
+   "text": "Rising Treasury yields, December Fed minutes pointing to more rate rises and AI-spending worries weighed on chip stocks on 31 Dec. Bank of America suggests the group could fall another 10-15% before bottoming.",
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/",
+   "detail": "Why it matters: Intel's fall on the day was partly a sector and rate move.",
+   "points": [
+    "Intel closed down 1.86%, Nvidia 1.33% and AMD 1.41%.",
+    "The S&P 500 fell 0.90%.",
+    "The 10-year yield rose above 5.14% before the open.",
+    "BofA's 10-15% is a warning, not a forecast for Intel alone."
+   ]
+  },
+  {
+   "tag": "Hot",
+   "tone": "neu",
+   "title": "Intel's CES event is set for 6 Jan (Malaysia time)",
+   "text": "Intel has confirmed a flagship CES event in Las Vegas on 5 Jan at 3 PM local time, which is 7 AM on 6 Jan in Malaysia. It lists agentic AI and robotics among its themes and has named no product.",
+   "source": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/ces-2027-stocks-to-watch",
+   "detail": "Why it matters: it is the next chance for product news before Q4 results.",
+   "points": [
+    "6 Jan, 7 AM Malaysia time.",
+    "Themes include agentic AI and robotics.",
+    "No product is named yet.",
+    "Desktop Nova Lake timing is not confirmed."
+   ]
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "Headlines differ on how bad Q4 was: some say worst since 1974, others since 1980. The 1974 comparison appears to refer to Intel's worst single day, not a quarter.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64508163/intel-stock-worst-quarter-since-1974"
+  },
+  {
+   "text": "A leaker claims Intel has cancelled its next-gen Xe4 'Arc Druid' desktop GPUs because of component costs. Intel has not confirmed it; consumer GPUs are a minor business.",
+   "source": "IG News",
+   "url": "https://news.instant-gaming.com/en/articles/23796-intel-has-reportedly-canceled-its-next-generation-gpus-due-to-component-costs"
+  },
+  {
+   "text": "The startup Intel reportedly discussed investing in has not been officially confirmed, and neither has the deal size. Treat it as a report until Intel comments.",
+   "source": "JKN",
+   "url": "https://news.jkn.co.kr/editions/english/post/1213239"
+  }
+ ],
+ "catalysts": [
+  [
+   "Mon 4 Jan 10:30 PM",
+   "First session of 2027: does $55.4 hold? (Malaysia time)"
+  ],
+  [
+   "Wed 6 Jan 7:00 AM",
+   "Intel CES event (Malaysia time)"
+  ],
+  [
+   "12 Jan 2027",
+   "Lawsuit lead-plaintiff deadline"
+  ],
+  [
+   "28 Jan 2027",
+   "Q4 results; watch PC and China guidance"
+  ]
+ ]
+}
