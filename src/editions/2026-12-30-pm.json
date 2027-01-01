@@ -1,0 +1,499 @@
+{
+ "id": "2026-12-30-pm",
+ "date": "2026-12-30",
+ "session": "PM",
+ "short_headline": "Quiet day, nothing material new",
+ "edition": "Wed 30 Dec 2026 · PM",
+ "price": 57.5,
+ "change_pct": -1.6,
+ "close_line": "Close Tue 29 Dec 2026 · open $57.64 · range $57.23–$58.21 · vol 59M",
+ "range_52w": "$35.82 – $142.35",
+ "returns": [
+  [
+   "1 week",
+   -3
+  ],
+  [
+   "1 month",
+   0
+  ],
+  [
+   "3 months",
+   -50
+  ],
+  [
+   "1 year",
+   57
+  ]
+ ],
+ "short_term": {
+  "view": "Neutral",
+  "text": "After Monday's reversal, Tuesday's inside day shows indecision. Year-end tax-loss selling could still weigh. A close below $55.4 would point to $51; above $59.3 would open $61.5. Expect the next clear move in early January."
+ },
+ "long_term": {
+  "view": "Bearish",
+  "text": "Price is far below the 200-day ($88.93), and the 50-day ($63.50, still falling) is below the 200-day, a \"death cross\". The new export law limits Intel's China AI-chip upside. The bull case rests on 18A and 14A winning outside foundry customers, and Q4 results on 28 Jan are the next proof point."
+ },
+ "levels": {
+  "low": 50,
+  "high": 62,
+  "support": [
+   51,
+   55.4
+  ],
+  "resistance": [
+   59.3,
+   61.5
+  ],
+  "support_text": "$55.4 has held four times; a close below it would point to $51.",
+  "resistance_text": "A close above $59.3 would open $61.5."
+ },
+ "candle_note": "Tuesday was a small red \"inside day\" within Monday's range: open $57.64, high $58.21, low $57.23, close $57.50 on light volume (59M). It is slightly below the 5-day average ($57.58) and just above the 20-day ($57.12).",
+ "averages": [
+  [
+   "5-day",
+   57.58
+  ],
+  [
+   "20-day",
+   57.12
+  ],
+  [
+   "50-day",
+   63.5
+  ],
+  [
+   "200-day",
+   88.93
+  ]
+ ],
+ "targets": [
+  [
+   "Street high",
+   150
+  ],
+  [
+   "Consensus",
+   87
+  ],
+  [
+   "BofA",
+   60
+  ],
+  [
+   "Cantor",
+   60
+  ],
+  [
+   "Wells Fargo",
+   50
+  ]
+ ],
+ "ratings": {
+  "Strong Buy": 1,
+  "Buy": 13,
+  "Hold": 28,
+  "Sell": 1
+ },
+ "fundamentals_period": "Q3 2026, reported 30 Oct",
+ "fundamentals": [
+  [
+   "Q3 revenue",
+   "$16.5B",
+   "Bullish"
+  ],
+  [
+   "Adjusted EPS (guide $0.38)",
+   "$0.52",
+   "Bullish"
+  ],
+  [
+   "Gross margin",
+   "44.1%",
+   "Neutral"
+  ],
+  [
+   "Q4 revenue guide",
+   "$15–16B",
+   "Neutral"
+  ],
+  [
+   "Foundry operating loss",
+   "−$1.9B",
+   "Bearish"
+  ],
+  [
+   "Outside foundry revenue",
+   "$411M",
+   "Bearish"
+  ],
+  [
+   "18A share of PC chip revenue",
+   "~33%",
+   "Bullish"
+  ]
+ ],
+ "fundamentals_note": "The Q4 guide includes about $300M lost to an incident at Fab 28 in Israel.",
+ "target_notes": [
+  {
+   "firm": "Cantor Fitzgerald (June call)",
+   "analyst": "C.J. Muse",
+   "rating": "Neutral",
+   "change": "Raised to $150 from $90 on 29 Jun 2026; cut to $60 on 16 Dec",
+   "date": "29 Jun 2026",
+   "note": "This $150 'Street high' looks out of date: Cantor, the firm behind it, cut its target to $60 on 16 Dec. Simply Wall St (26 Dec) lists Evercore ISI at $131 and New Street at $125, so the real current high is probably lower than $150.",
+   "why": [
+    "June: AI spending looked like a long multi-year chip cycle.",
+    "Muse saw Intel gaining in AI compute and CPU-led AI inference.",
+    "Tight wafer supply and US reshoring money were seen as helping Intel."
+   ],
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/06/29/wall-street-just-supersized-its-price-target-on-intel-is-the-stock-still-too-cheap-2/"
+  },
+  {
+   "firm": "Consensus (average of analysts)",
+   "analyst": "About 43 analysts",
+   "rating": "Mostly Hold (28 of 43)",
+   "change": "Falling as old, higher targets are cut",
+   "date": "Latest brief",
+   "note": "The brief now uses about $87 (fair-value estimate $86.81, down from $88.71). A different tracker on 23 Dec showed about $85. Averages move slowly, so they lag the recent cuts.",
+   "why": [
+    "Many targets were set in mid-2026 when Intel traded far higher.",
+    "Recent cuts (BofA, Cantor, Wells Fargo) are pulling the average down.",
+    "Only 14 of 43 analysts rate it Buy or Strong Buy."
+   ],
+   "source": "Simply Wall St via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-gets-fair-170757526.html"
+  },
+  {
+   "firm": "Bank of America",
+   "analyst": "Not named in the reports",
+   "rating": "Neutral",
+   "change": "Cut to $60 from $80",
+   "date": "14 Dec 2026",
+   "why": [
+    "The biggest recent cut among the targets tracked.",
+    "Reports say BofA is resetting expectations rather than chasing the falling price.",
+    "No detailed reasons were published."
+   ],
+   "source": "Tradingpedia",
+   "url": "https://www.tradingpedia.com/2026/12/15/intel-slides-as-target-cut-hits-fragile-technical-setup/"
+  },
+  {
+   "firm": "Cantor Fitzgerald",
+   "analyst": "C.J. Muse",
+   "rating": "Neutral",
+   "change": "Cut to $60 from $90",
+   "date": "16 Dec 2026",
+   "why": [
+    "Expects a choppy start to 2027 for chip stocks, then a strong recovery from Q2 2027.",
+    "Sees the 2026 sell-off as a mid-cycle correction.",
+    "Still believes AI infrastructure spending runs through 2028-2029."
+   ],
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/16/intel-climbs-3-despite-cantor-fitzgerald-cutting-its-price-target-to-60-from-90-as-chip-stocks-rally-on-trumps-china-talks/"
+  },
+  {
+   "firm": "Wells Fargo",
+   "analyst": "Joseph Quatrochi",
+   "rating": "Equal Weight",
+   "change": "Cut to $50 from $80",
+   "date": "17 Dec 2026",
+   "why": [
+    "Part of target cuts across 10 chip companies in its 2027 outlook.",
+    "Says chip stocks may keep bouncing, but it can see little into 2028.",
+    "No Intel-specific reason was given."
+   ],
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/17/intel-climbs-6-on-a-nikkei-report-of-a-toray-chip-packaging-deal-despite-wells-fargo-cutting-its-price-target-to-50/"
+  }
+ ],
+ "analyst_note": "The average fair-value estimate eased to $86.81 from $88.71. Several banks have cut targets sharply; others still back the data centre and foundry story. Recent targets: Wells Fargo $50, Cantor and BofA $60. Intel trades just below the $60 targets.",
+ "sources": "Yahoo Finance, Benzinga, Admiral Markets, GlobeNewswire, 24/7 Wall St., HeyGoTrade",
+ "my_view": {
+  "text": "Nothing here changes the view. At $57.50 the stock sits near the three December targets of $50–60 from analysts with neutral ratings, so the most recent calls see it as roughly fairly priced until the foundry and AI-chip plans are proven. The $87 average and $150 high look stale.",
+  "points": [
+   "Could push targets up: named 14A foundry customers, China AI-chip orders surviving the new rules, a better-than-feared Q4 on 28 Jan.",
+   "Could push them down: strict enforcement of the export law, a bigger foundry loss, weak free cash flow, or margins below the 38% Q4 guide.",
+   "Thin year-end trading makes moves this week a poor guide to the trend."
+  ]
+ },
+ "zh": {
+  "short_headline": "平静的一天，无重大新消息",
+  "close_line": "12月29日（周二）收盘 · 开盘 $57.64 · 区间 $57.23–$58.21 · 成交 5900万股",
+  "headline": "平静的一天，无重大新消息。自晨间简报后美股没有新的交易时段，股价仍是周二收盘价 $57.50。仅有的新内容是律所关于1月12日集体诉讼截止日的提醒。",
+  "tldr": "平静的停顿。英特尔在 $57.23–$58.21 窄幅交易，收于 $57.50，仍略高于20日均线（$57.12）。区间为 $55.4 支撑至 $59.3 阻力；突破需要放量，1月前可能性不大。长期仍在50日（$63.50）和200日（$88.93）均线之下，偏空。",
+  "short_term_text": "周一反转之后，周二的内包日显示犹豫。年末节税抛售仍可能施压。收盘跌破 $55.4 将指向 $51；站上 $59.3 将打开 $61.5。预计下一个明确走势在1月初。",
+  "long_term_text": "股价远低于200日均线（$88.93），50日均线（$63.50，仍在下行）在200日均线之下，形成“死亡交叉”。新出口法令限制了英特尔的中国AI芯片上行空间。看涨逻辑取决于18A和14A能否赢得外部代工客户，1月28日的第四季财报是下一个验证点。",
+  "support_text": "$55.4 已守住四次；收盘跌破将指向 $51。",
+  "resistance_text": "收盘站上 $59.3 将打开 $61.5。",
+  "candle_note": "周二是一根小阴线“内包日”，未超出周一区间：开盘 $57.64，最高 $58.21，最低 $57.23，收于 $57.50，成交清淡（5900万股）。略低于5日均线（$57.58），略高于20日均线（$57.12）。",
+  "news": [
+   {
+    "tag": "价格",
+    "title": "出口规定盖过中国订单，英特尔下滑",
+    "text": "周二开盘前英特尔下跌约1.75%至 $57.41，因美国收紧芯片出口规定，盖过了潜在220亿美元的中国销售机会。收盘于 $57.50。",
+    "detail": "为何重要：政策风险仍在主导走势。",
+    "points": [
+     "当日收跌1.6%。",
+     "成交清淡，为5500万股。",
+     "潜在的中国销售未经英特尔证实。"
+    ]
+   },
+   {
+    "tag": "政策",
+    "title": "出口法令1月1日生效",
+    "text": "特朗普让《出口管制现代化法案》不经签字成为法律。自1月1日起，每笔对华先进AI芯片销售都需许可证，并须至少提前15天通知国会。",
+    "detail": "为何重要：它限制了英特尔在中国能做多少AI芯片生意。",
+    "points": [
+     "2027年1月1日生效。",
+     "每笔对华先进AI芯片销售都需许可证。",
+     "须至少提前15天通知国会。"
+    ]
+   },
+   {
+    "tag": "公司",
+    "title": "更多集体诉讼提醒",
+    "text": "12月29日多家律师事务所提醒投资者：针对英特尔10月30日大跌（-28.6%至 $65.76）的证券集体诉讼，申请担任首席原告的截止日为2027年1月12日。",
+    "detail": "为何重要：这是法律层面的压力，但这些提醒没有新事实。",
+    "points": [
+     "案件针对10月30日的股价下跌。",
+     "首席原告申请截止：2027年1月12日。",
+     "多家律所于12月29日发出提醒。"
+    ]
+   },
+   {
+    "tag": "对手",
+    "title": "报道称台积电拟涨价并加收附加费",
+    "text": "业界报道称，台积电可能在2027年初将最先进制程涨价5–10%，并对部分高性能运算订单加收附加费。台积电对价格不予置评。",
+    "detail": "为何重要：台积电产能变贵或有利于英特尔代工的招揽，但这是我们的解读，原文未提及。",
+    "points": [
+     "据报涨幅：先进制程5–10%。",
+     "附加费针对超出既有承诺的高性能运算订单。",
+     "台积电未证实。",
+     "估计产能利用率约97%。"
+    ]
+   },
+   {
+    "tag": "对手",
+    "title": "周二芯片股集体下跌",
+    "text": "投资者从半导体股撤出，AMD下跌1.48%，英伟达下跌1.23%，美光下跌4.54%。英特尔下跌1.61%。",
+    "detail": "为何重要：英特尔的下跌更像板块走势，而非自身消息所致。",
+    "points": [
+     "AMD收于 $476.95。",
+     "美光在所列个股中跌幅最大。",
+     "原因包括出口法令和债券收益率上升。",
+     "10年期美债收益率收于5.07%。"
+    ]
+   }
+  ],
+  "unconfirmed": [
+   "报道称中国科技公司承诺购买超过200万颗 Crescent Island AI芯片（160亿至220亿美元）。英特尔尚未证实，新的许可规定也可能限制交付。",
+   "鉴于特朗普“细节由我决定”的说法，规则执行的严格程度尚不清楚。目前任何放松都只是猜测。"
+  ],
+  "analyst_note": "平均公允价值估计从 $88.71 下调至 $86.81。多家银行大幅下调目标价，另一些仍看好数据中心和代工业务。近期目标价：富国 $50，Cantor 和美银 $60。股价略低于 $60 目标价。",
+  "fundamentals_period": "2026年第三季，10月30日公布",
+  "fundamentals_note": "第四季指引已计入以色列 Fab 28 工厂事故造成的约3亿美元损失。",
+  "catalysts": [
+   [
+    "12月30日 周三 晚上10:30",
+    "2026年倒数第二个美股交易日（马来西亚时间）"
+   ],
+   [
+    "12月31日 周四",
+    "季度和年度收官（1980年以来最差季度）"
+   ],
+   [
+    "2027年1月1日 周五",
+    "出口法令生效；美股休市"
+   ],
+   [
+    "2027年1月12日",
+    "集体诉讼首席原告申请截止"
+   ],
+   [
+    "2027年1月28日",
+    "第四季财报；留意PC和中国业务指引"
+   ]
+  ],
+  "target_notes": [
+   {
+    "firm": "Cantor Fitzgerald（6月观点）",
+    "rating": "中性",
+    "change": "2026年6月29日从90美元上调至150美元；12月16日下调至60美元",
+    "date": "2026年6月29日",
+    "note": "这个150美元的“最高目标价”似乎已经过时：给出它的 Cantor 已在12月16日降到60美元。Simply Wall St（12月26日）列出 Evercore ISI 131美元、New Street 125美元，所以目前真正的最高价可能低于150美元。",
+    "why": [
+     "6月时：AI支出看起来是长期多年的芯片周期。",
+     "Muse 认为英特尔在AI算力和以CPU为主的AI推理上占优。",
+     "晶圆供应紧张和美国回流补贴被视为利好英特尔。"
+    ]
+   },
+   {
+    "firm": "共识价（分析师平均）",
+    "analyst": "约43位分析师",
+    "rating": "大多为持有（43位中28位）",
+    "change": "随着旧的较高目标价被下调而下降",
+    "date": "最新简报",
+    "note": "简报现采用约87美元（公允价值估计86.81美元，原88.71美元）。另一个跟踪网站12月23日显示约85美元。平均值变化慢，所以落后于近期下调。",
+    "why": [
+     "许多目标价是在2026年年中英特尔股价高得多时设定的。",
+     "近期下调（美银、Cantor、富国）正在拉低平均值。",
+     "43位分析师中只有14位给出买入或强力买入。"
+    ]
+   },
+   {
+    "firm": "美国银行",
+    "analyst": "报道未提及姓名",
+    "rating": "中性",
+    "change": "从80美元下调至60美元",
+    "date": "2026年12月14日",
+    "why": [
+     "是近期跟踪到的目标价中降幅最大的。",
+     "报道称美银是在重设预期，而不是追随股价下跌。",
+     "没有公布详细理由。"
+    ]
+   },
+   {
+    "firm": "Cantor Fitzgerald",
+    "rating": "中性",
+    "change": "从90美元下调至60美元",
+    "date": "2026年12月16日",
+    "why": [
+     "预计2027年初芯片股震荡，从2027年第二季开始强劲反弹。",
+     "认为2026年的下跌是周期中段的调整。",
+     "仍相信AI基础设施支出会持续到2028-2029年。"
+    ]
+   },
+   {
+    "firm": "富国银行",
+    "rating": "同等权重",
+    "change": "从80美元下调至50美元",
+    "date": "2026年12月17日",
+    "why": [
+     "是其2027年展望中对10家芯片公司目标价下调的一部分。",
+     "认为芯片股可能继续反弹，但对2028年的能见度很低。",
+     "没有给出针对英特尔的具体理由。"
+    ]
+   }
+  ],
+  "my_view": {
+   "text": "目前没有改变看法的理由。$57.50 接近三个12月给出的 $50–60 目标价（评级均为中性），说明最新观点认为，在代工和AI芯片计划得到验证之前，股价大致合理。$87 的平均价和 $150 的最高价看来已过时。",
+   "points": [
+    "可能推高目标价：公布具名的14A代工客户、中国AI芯片订单在新规下得以保留、1月28日第四季业绩好于担忧。",
+    "可能压低目标价：出口法令严格执行、代工亏损扩大、自由现金流疲弱，或毛利率低于第四季38%的指引。",
+    "年末交易清淡，本周的波动不能很好地反映趋势。"
+   ]
+  }
+ },
+ "headline": "Quiet day, nothing material new. There is no new US session since the morning brief, so the price is still Tuesday's close of $57.50. The only new items are more law-firm reminders about the 12 Jan class-action deadline.",
+ "tldr": "A quiet pause. Intel traded in a narrow $57.23–$58.21 range and closed at $57.50, still just above its 20-day average ($57.12). The range is $55.4 support to $59.3 resistance; a breakout needs volume, which is unlikely until January. Long term stays bearish below the 50-day ($63.50) and 200-day ($88.93) averages.",
+ "news": [
+  {
+   "tag": "Price",
+   "tone": "down",
+   "title": "Intel slipped as export rules overshadow China orders",
+   "text": "Intel fell about 1.75% before Tuesday's open to $57.41, as tighter US chip export rules overshadowed a potential $22B China sales opportunity. It closed at $57.50.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64472542/whats-going-on-with-intel-stock-tuesday-13",
+   "detail": "Why it matters: policy risk is still setting the tone.",
+   "points": [
+    "Closed down 1.6% on the day.",
+    "Volume was light at 55M.",
+    "The potential China sales are not confirmed by Intel."
+   ]
+  },
+  {
+   "tag": "Policy",
+   "tone": "down",
+   "title": "Export law takes effect on 1 Jan",
+   "text": "Trump let the Export Controls Modernization Act become law without his signature. From 1 Jan, each advanced AI chip sale to China needs a licence, with at least 15 days' notice to Congress.",
+   "source": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/chip-export-bill-law-without-signature-chip-stocks",
+   "detail": "Why it matters: it limits how much AI-chip business Intel can do in China.",
+   "points": [
+    "Effective 1 Jan 2027.",
+    "A licence is needed for each advanced AI chip sale to China.",
+    "Congress gets at least 15 days' notice."
+   ]
+  },
+  {
+   "tag": "Company",
+   "tone": "down",
+   "title": "More class-action reminders",
+   "text": "On 29 Dec several law firms reminded investors of the securities class action over Intel's 30 Oct drop (-28.6% to $65.76). The deadline to ask to be lead plaintiff is 12 Jan 2027.",
+   "source": "GlobeNewswire",
+   "url": "https://globenewswire.com/news-release/2026/12/29/3428264/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-intel-corporation-of-class-action-lawsuit-and-upcoming-deadlines-intc.html",
+   "detail": "Why it matters: a legal overhang, though these reminders add no new facts.",
+   "points": [
+    "The case is about the 30 Oct share drop.",
+    "Lead-plaintiff deadline: 12 Jan 2027.",
+    "Several firms sent reminders on 29 Dec."
+   ]
+  },
+  {
+   "tag": "Rivals",
+   "tone": "am",
+   "title": "TSMC reported planning higher prices and a surcharge",
+   "text": "Industry reports say TSMC could raise prices on its most advanced processes by 5-10% in early 2027 and add a surcharge on some high-performance computing orders. TSMC does not comment on pricing.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/29/heres-who-pays-if-the-worlds-biggest-chipmaker-hikes-prices-10-in-2027/",
+   "detail": "Why it matters: dearer TSMC capacity could help Intel Foundry's pitch, though that is our reading and not the article's.",
+   "points": [
+    "Reported rise: 5-10% on leading-edge processes.",
+    "The surcharge is on HPC orders beyond existing commitments.",
+    "Not confirmed by TSMC.",
+    "Estimated utilisation is about 97%."
+   ]
+  },
+  {
+   "tag": "Rivals",
+   "tone": "down",
+   "title": "Chip stocks slid together on Tuesday",
+   "text": "AMD fell 1.48%, Nvidia 1.23% and Micron 4.54% as investors rotated out of semiconductor shares. Intel fell 1.61%.",
+   "source": "HeyGoTrade",
+   "url": "https://www.heygotrade.com/en/news/amd-amd-stock-news-december-30-2026/",
+   "detail": "Why it matters: Intel's drop looks like a sector move more than its own news.",
+   "points": [
+    "AMD closed at $476.95.",
+    "Micron had the largest fall of those cited.",
+    "The export law and higher bond yields were cited.",
+    "The 10-year Treasury yield ended at 5.07%."
+   ]
+  }
+ ],
+ "unconfirmed": [
+  {
+   "text": "Reports say Chinese tech firms committed to buy over 2 million Crescent Island AI chips ($16-22B). Intel hasn't confirmed this, and the new licence rules may limit deliveries.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64472542/whats-going-on-with-intel-stock-tuesday-13"
+  },
+  {
+   "text": "How strictly the rules will be enforced is unclear, given Trump's \"details are up to me\" remark. Any easing is speculation for now.",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+  }
+ ],
+ "catalysts": [
+  [
+   "Wed 30 Dec 10:30 PM",
+   "Second-to-last US session of 2026 (Malaysia time)"
+  ],
+  [
+   "Thu 31 Dec",
+   "Quarter and year end (worst quarter since 1980)"
+  ],
+  [
+   "Fri 1 Jan 2027",
+   "Export law takes effect; US markets closed"
+  ],
+  [
+   "12 Jan 2027",
+   "Lawsuit lead-plaintiff deadline"
+  ],
+  [
+   "28 Jan 2027",
+   "Q4 results; watch PC and China guidance"
+  ]
+ ]
+}
